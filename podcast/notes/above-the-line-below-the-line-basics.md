@@ -1,6 +1,6 @@
 ---
 post: above-the-line-below-the-line-basics
-title: "Above the line vs below the line marketing, explained"
+title: "Above the line vs below the line marketing (ATL vs BTL)"
 chapters:
   - title: "Cold open"
     at: "Above the line, below the line"
@@ -14,6 +14,10 @@ chapters:
     at: "Does any of this apply in business"
   - title: "Through the line"
     at: "Which brings us to through the line"
+  - title: "How to split the budget"
+    at: "So how much should go on each"
+  - title: "A worked launch"
+    at: "The article has a worked example"
   - title: "Digital sits on both sides"
     at: "Now, digital"
   - title: "Owned, paid and earned, and AI"
@@ -29,10 +33,12 @@ chapters:
 A Manual Focus Basics episode. James and Hannah explain above the line
 (mass-media advertising that builds memory), below the line (direct, targeted
 activity that prompts action) and through the line (both, under one idea).
-They cover where the terms come from and the origin story they couldn't
-verify, why digital sits on both sides of the line, what Binet and Field's
-IPA work says about short-term metrics, how the split looks in B2B, and who
-should own the balance between memory and action.
+They cover the accounting-line explanation for the names and the origin story
+they couldn't verify. They work through Binet and Field's 60:40 split between
+brand and activation, with B2B nearer 46:54, then run a hypothetical £100,000
+energy gel launch across both lines. They also cover why digital sits on both
+sides of the line, from connected TV and retail media to AI assistants, and
+who should own the balance between memory and action.
 
 ## Get AI on this
 
