@@ -1,6 +1,6 @@
 ---
 post: pr-101-basics
-title: "PR 101, a basics guide to public relations"
+title: "PR 101, public relations basics for beginners"
 chapters:
   - title: "Cold open"
     at: "PR is the part of marketing"
@@ -14,8 +14,10 @@ chapters:
     at: "So what makes something worth covering"
   - title: "What journalists want in a pitch"
     at: "Then let's talk about the pitch"
-  - title: "Are press releases dead?"
+  - title: "Press releases and how to write one"
     at: "Do journalists still want press releases"
+  - title: "A worked example"
+    at: "There's a worked example too"
   - title: "AI on both sides of the inbox"
     at: "So, AI. The same survey"
   - title: "Measuring PR"

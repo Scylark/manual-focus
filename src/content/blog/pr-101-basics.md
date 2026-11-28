@@ -48,6 +48,9 @@ sources:
   - title: "Muck Rack's 2026 State of Journalism report finds 82% of journalists use AI"
     url: "https://www.globenewswire.com/news-release/2026/03/19/3259178/0/en/muck-rack-s-2026-state-of-journalism-report-finds-82-of-journalists-use-ai.html"
     publisher: "Muck Rack"
+  - title: "Purple Cow"
+    url: "https://www.penguin.co.uk/books/54880/purple-cow-by-godin-seth/9780141924861"
+    publisher: "Penguin"
   - title: "The PESO Model breakdown"
     url: "https://spinsucks.com/communication/peso-model-breakdown/"
     publisher: "Spin Sucks"
@@ -102,7 +105,7 @@ PR mostly works through earned media. The Basics guide to [owned vs paid vs earn
 
 Journalists cover what is new and relevant to their readers. That usually means original data or a genuine change such as a launch. A sharp opinion from someone senior with real expertise works too.
 
-If nobody outside the company would mention it to a friend, a press release won't change that. Our view at Manual Focus is that most PR problems are really product or story problems. The first job is to find something worth saying before anyone writes a pitch.
+Seth Godin's [Purple Cow](https://www.penguin.co.uk/books/54880/purple-cow-by-godin-seth/9780141924861) argues that only remarkable products and ideas get noticed. The same test applies to a story. If nobody outside the company would mention it to a friend, a press release won't change that. Our view at Manual Focus is that most PR problems are really product or story problems. The first job is to find something worth saying before anyone writes a pitch.
 
 ## How do you write a press release?
 
