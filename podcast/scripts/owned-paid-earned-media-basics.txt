@@ -28,6 +28,14 @@ HANNAH: And the AI-era version of owned?
 
 JAMES: That was the argument in the owned channels piece. The website should behave like a product that ships and tests every week, not something you rebuild every few years. And it has to be the clearest, most citable source on the questions your customers ask, because AI answers are reading it too. The lifecycle journey builder and the subscription and membership playbooks in The Lens show how to turn an owned audience into repeat revenue.
 
+HANNAH: People always ask for examples of owned media done well, so the article names a few.
+
+JAMES: Go on.
+
+HANNAH: Red Bull runs its own media company, with a film studio and The Red Bulletin magazine. Strava publishes a Year in Sport report every December from its own data, and the twelfth one came out last year. Rapha has its own journal of long features and films. Patagonia makes documentaries.
+
+JAMES: And for most smaller brands the most valuable one is much less glamorous. It's the email newsletter. None of those examples started with a big budget. They started with a reason for people to come back.
+
 HANNAH: Then paid.
 
 JAMES: Paid is attention on demand. Its strength is control over timing and reach. You can be in front of a chosen audience tomorrow. Its weakness is that the reach stops when the money stops. It's also where the above-the-line and below-the-line split mostly lives, from mass television to tightly targeted retargeting, which is our other Basics episode on channels.
@@ -39,6 +47,10 @@ JAMES: There is, and it's important in the UK. Rule two point one of the CAP Cod
 HANNAH: That's a line some brands would like to blur.
 
 JAMES: [dryly] It's a line the regulator would like you not to. And on how paid works now, the paid channels piece we published in April covers how the platforms' bidding agents run most of the auction, and what they reward. Creative volume, clean data and a strong landing page.
+
+HANNAH: Where does influencer marketing sit? People get that one wrong.
+
+JAMES: If the brand pays or gives something in return, it's paid. The ASA's guide for influencers is clear that those posts have to be obviously identifiable as ads, with a label like Ad. A creator who mentions you unprompted and unpaid, that's earned.
 
 HANNAH: So earned. That's the one that feels least controllable.
 
@@ -60,10 +72,6 @@ HANNAH: Gini Dietrich created it and launched it with her book Spin Sucks in twe
 
 JAMES: And media planners mostly stick with three. Either works, as long as the team uses one consistently.
 
-HANNAH: I can see why PR people like the fourth type, though. A comment thread under your post behaves differently from your own post, and differently again from a journalist's article.
-
-JAMES: It does. It's faster, less controllable and much closer to word of mouth. If your team spends a lot of time there, PESO probably fits better.
-
 HANNAH: I'd add one thing on rented. The platform can change the rules whenever it likes.
 
 JAMES: That's the risk in one sentence. You can spend years building a following on a platform and then watch its reach fall when the platform decides to show fewer brand posts. Which is another argument for treating every social profile as a way to bring people back to something you own, rather than as the destination.
@@ -71,6 +79,14 @@ JAMES: That's the risk in one sentence. You can spend years building a following
 HANNAH: And how do you measure each of the three? I'd assume they can't share one scorecard.
 
 JAMES: They can't, and trying to is how earned and owned lose budget arguments. Owned is best measured by the audience you can reach again, subscribers, logged-in users, returning visitors. Paid by cost per result against the objective. And earned by the quality of the coverage and who's citing you, including whether AI answers describe the brand accurately. Then you review the three together, because each one feeds the others.
+
+HANNAH: The article has a worked example of how they feed each other. It's hypothetical. A UK cycling clothing brand that wants to grow its email list before a spring range launch.
+
+JAMES: Talk me through it.
+
+HANNAH: For the first month, social ads promote a free winter riding guide, the same guide goes to three cycling titles, and the guide itself sits on the brand's site behind an email sign-up. In month two they retarget people who read it but didn't sign up, and pitch a story on winter kit to the titles that replied. In month three they cut any ad with no sign-ups and launch the spring range to the list first.
+
+JAMES: And the point is that every paid and earned piece ends on an owned page. When the paid budget stops, the list is still there.
 
 HANNAH: So how should the three work together?
 
