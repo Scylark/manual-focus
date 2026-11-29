@@ -5,9 +5,9 @@ updated: 2026-11-28
 tags: ["basics", "brand", "marketing-strategy"]
 description: "Public relations explained for beginners. Compare the CIPR and PRSA definitions, then use the press release outline and pitch checklist."
 podcast:
-  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/pr-101-basics.mp3"
-  duration: 746
-  bytes: 8952730
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/pr-101-basics-20261129074049.mp3"
+  duration: 859
+  bytes: 10304097
   published: 2026-10-17
 howToName: "How to pitch a story to a journalist"
 howToSteps:

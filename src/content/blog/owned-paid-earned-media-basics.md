@@ -5,9 +5,9 @@ updated: 2026-11-28
 tags: ["basics", "marketing-strategy", "go-to-market"]
 description: "Owned media is what you control while paid media is attention you buy. Earned media is what others say about you. See named examples plus how to measure each."
 podcast:
-  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/owned-paid-earned-media-basics.mp3"
-  duration: 729
-  bytes: 8750229
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/owned-paid-earned-media-basics-20261129074025.mp3"
+  duration: 813
+  bytes: 9760541
   published: 2026-10-17
 howToName: "How to audit your owned, paid and earned media mix"
 howToSteps:

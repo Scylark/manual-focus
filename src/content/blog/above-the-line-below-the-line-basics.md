@@ -5,9 +5,9 @@ updated: 2026-11-28
 tags: ["basics", "marketing-strategy", "go-to-market"]
 description: "ATL builds awareness through mass media while BTL prompts action through targeted channels. Includes a budget split guide plus a worked £100k launch."
 podcast:
-  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/above-the-line-below-the-line-basics.mp3"
-  duration: 724
-  bytes: 8687849
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/above-the-line-below-the-line-basics-20261129074002.mp3"
+  duration: 839
+  bytes: 10066487
   published: 2026-10-17
 howToName: "How to plan a through-the-line campaign"
 howToSteps:
