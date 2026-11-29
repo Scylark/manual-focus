@@ -6,7 +6,11 @@ JAMES: Let's. What is public relations?
 
 HANNAH: The clearest definition is the one from the Chartered Institute of Public Relations, the professional body here in the UK. They describe it as the discipline which looks after reputation, with the aim of earning understanding and support and influencing opinion and behaviour. And they add that it's the planned and sustained effort to establish and maintain goodwill and mutual understanding between an organisation and its publics.
 
-JAMES: There are two words in there I'd underline.
+JAMES: And the Americans put it differently.
+
+HANNAH: They do. The Public Relations Society of America adopted its wording in twenty twelve. It calls PR a strategic communication process that builds mutually beneficial relationships between organisations and their publics. So the UK definition leads on reputation, and the American one leads on relationships.
+
+JAMES: There are two words in the CIPR one I'd underline.
 
 HANNAH: Go on.
 
@@ -68,6 +72,14 @@ HANNAH: Do journalists still want press releases, then? I'd half assumed they we
 
 JAMES: They're not dead, they've just changed jobs. A release is still a useful record of news, the thing a journalist can check facts against and link to. What's dead is the mass mail-out, the same release sent to a list of a few thousand addresses. The survey numbers on beat are the reason.
 
+HANNAH: The article has the order most releases follow. A headline that states the news, a dateline, then a first paragraph saying who did what, when and where. Detail after that, one quote that adds an opinion, notes to editors and a contact.
+
+JAMES: And my test is the first paragraph. If it doesn't make sense on its own, the release isn't ready.
+
+HANNAH: There's a worked example too, and it's hypothetical. A small UK running shoe brand whose sales data shows trail running growing fastest outside the big cities.
+
+JAMES: That's a story, because it's new and it's specific. So the team lists the regional reporters and running titles that covered trail running this year, and each pitch leads with that reporter's own region. The release goes on the brand's own newsroom as the record. Then they track coverage in those titles, and branded search after it lands.
+
 HANNAH: And that's where the earned-media pitch generator playbook in The Lens comes in.
 
 JAMES: It does the matching and the drafting. A person still decides what goes out and to whom.
@@ -93,9 +105,9 @@ HANNAH: How should a team measure PR? That's always been the hard part.
 
 JAMES: Count outcomes, not volume. Coverage in the outlets your audience actually reads. How much of that coverage carries your key messages. Branded search after coverage lands. Referral traffic. And now, whether AI assistants describe your brand accurately. What I'd avoid is advertising value equivalents, which put a price on coverage as if it were bought space.
 
-HANNAH: Why avoid them?
+HANNAH: And the industry agrees. AMEC, the measurement body, updated the Barcelona Principles to version four in June twenty twenty-five. They ask for clear, measurable objectives, and they say outright that advertising value equivalents shouldn't be used, which has been their position since the first version in twenty ten. AMEC's framework runs from objectives through outputs to what it calls out-takes, outcomes and impact. Coverage is only an output.
 
-JAMES: Because they say nothing about whether anyone's opinion changed. A large number that measures the wrong thing is worse than a small one that measures the right thing. Which, if you remember the CIPR definition, is the whole job. Influencing opinion and behaviour.
+JAMES: Right, because a number like that says nothing about whether anyone's opinion changed. A large number that measures the wrong thing is worse than a small one that measures the right thing. Which, if you remember the CIPR definition, is the whole job. Influencing opinion and behaviour.
 
 HANNAH: So what can we hand over to AI?
 
@@ -115,7 +127,7 @@ JAMES: Common mistakes, then.
 
 HANNAH: From the article. Mass pitching people whose beat doesn't fit. Writing a release before checking there's a story. And measuring the pile of clippings rather than whether it reached the right audience.
 
-JAMES: And one of mine. Starting PR in a crisis. Reputation is built in the quiet months, through relationships and a steady record of saying useful things. If the first time a journalist hears from you is when something's gone wrong, you've started too late.
+JAMES: And one of mine. Starting PR in a crisis. Reputation is built in the quiet months, through relationships and a steady record of saying useful things. If the first time a journalist hears from you is when something's gone wrong, you've started too late. Have a holding statement template ready, a short first response that says what you know, what you're doing and when you'll say more.
 
 HANNAH: That's the best argument for the "planned and sustained" part of the definition I've heard.
 
