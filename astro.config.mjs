@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import reportChrome from './integrations/report-chrome.mjs';
 import { readdirSync, readFileSync } from 'node:fs';
 
 const SITE = 'https://manual-focus.co.uk';
@@ -63,6 +64,8 @@ export default defineConfig({
     format: 'directory',
   },
   integrations: [
+    // Static reports get the site header and footer after the build (integrations/report-chrome.mjs).
+    reportChrome(),
     sitemap({
       // Static research reports in public/ aren't Astro pages, so list the
       // indexable ones here. The gravel report is noindex and stays out.
