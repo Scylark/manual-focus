@@ -34,6 +34,7 @@ for (const path of ['/rider-panel/method/']) unlistedUrls.add(`${SITE}${path}`);
 const reportLastmod = new Map([
   [`${SITE}/reports/ai-shortlist-indoor-cycling/`, '2026-10-19'],
   [`${SITE}/reports/rider-panel/`, '2026-11-10'],
+  [`${SITE}/reports/ai-black-friday-2026/`, '2026-11-30'],
 ]);
 
 // lastmod for Lens playbooks (updatedAt ?? publishedAt), keyed by URL.
@@ -65,7 +66,7 @@ export default defineConfig({
     sitemap({
       // Static research reports in public/ aren't Astro pages, so list the
       // indexable ones here. The gravel report is noindex and stays out.
-      customPages: [`${SITE}/reports/ai-shortlist-indoor-cycling/`, `${SITE}/reports/rider-panel/`],
+      customPages: [`${SITE}/reports/ai-shortlist-indoor-cycling/`, `${SITE}/reports/rider-panel/`, `${SITE}/reports/ai-black-friday-2026/`],
       filter: (page) => !unlistedUrls.has(page),
       serialize(item) {
         const date = blogLastmod.get(item.url) ?? lensLastmod.get(item.url) ?? reportLastmod.get(item.url);
