@@ -2,12 +2,12 @@
 title: "How big was Black Friday 2026 for cycling and running brands?"
 date: 2026-11-30
 tags: ["ai", "endurance-sports", "marketing-strategy"]
-description: "UK Google searches for black friday held level in Black Friday week 2026. Searches for sports brands' own deals fell 22%. We also asked six AI engines."
+description: "UK searches for black friday held level in the four weeks to Black Friday 2026. Searches for sports brands' deals fell 19%. We also asked six AI engines."
 faq:
   - question: "How big was Black Friday 2026 in the UK?"
-    answer: "About as big as 2025. Google Trends put UK searches for “black friday” on its own, across every kind of product, at −2% in Black Friday week 2026 against the same week in 2025. In a Manual Focus study of cycling and running kit, UK Google searches for nine sports brands' Black Friday deals, such as “nike black friday”, fell by a median 22% over the same weeks."
+    answer: "About as big as 2025. Google Trends put UK searches for “black friday” on its own, across every kind of product, at −5% over the four weeks to Black Friday 2026 against the same weeks of 2025. In a Manual Focus study of cycling and running kit, UK Google searches for nine sports brands' Black Friday deals, such as “nike black friday”, fell by a median 19% over the same weeks."
   - question: "How should a brand judge its Black Friday 2026 performance?"
-    answer: "Compare your Black Friday week traffic with the same week in 2025, then set it against your category's figure. In Black Friday week 2026 UK Google searches for cycling and running products, such as “smart trainer”, were close to level at a median −8%. Helmet searches rose 10%. Bike computer and running watch searches fell by more than a fifth. If searches for your brand with black friday fell by less than 22%, you beat the typical sports brand."
+    answer: "Compare your traffic over the four weeks to Black Friday with the same weeks of 2025, then set it against your category's figure. UK Google searches for cycling and running products, such as “smart trainer”, were level at a median −8%. Helmet and jacket searches held level. Smart trainer and running watch searches fell by about a fifth. If searches for your brand with black friday fell by less than 19%, you beat the typical sports brand."
   - question: "Which retailer does AI recommend for Black Friday in the UK?"
     answer: "In the Manual Focus study of 6,048 AI answers collected on 30 November 2026, Sigma Sports was the retailer named most often. It appeared in 44% of answers to Black Friday questions about cycling and running kit. Amazon followed at 37%. Sigma Sports was also the retail website the engines linked to most, in 26% of answers."
   - question: "Do AI engines warn shoppers about fake Black Friday deals?"
@@ -24,39 +24,39 @@ sources:
     publisher: "DataForSEO"
 ---
 
-UK Google searches for “black friday” on its own, across every kind of product, held level in Black Friday week 2026. They were down 2% on 2025. Searches for sports brands' own deals, such as “nike black friday”, fell by a median 22%. We also asked six AI engines 336 shopping questions about cycling and running kit.
+UK Google searches for “black friday” on its own, across every kind of product, held level in the four weeks to Black Friday 2026. They were down 5% on 2025. Searches for sports brands' own deals, such as “nike black friday”, fell by a median 19%. We also asked six AI engines 336 shopping questions about cycling and running kit.
 
 ## Key takeaways
 
-- UK Google searches for “black friday” on its own, across every kind of product, were down 2% in Black Friday week 2026 against the same week in 2025.
-- Searches for sports brands' Black Friday deals, such as “nike black friday”, fell by a median 22%. Searches for five big retailers' deals, such as “amazon black friday”, fell by a median 11%.
+- UK Google searches for “black friday” on its own, across every kind of product, were down 5% over the four weeks to Black Friday 2026 against the same weeks of 2025.
+- Searches for sports brands' Black Friday deals, such as “nike black friday”, fell by a median 19%. Searches for five big retailers' deals, such as “amazon black friday”, fell by a median 18%.
 - On 30 November 2026 we asked six AI engines the same shopping questions with and without Black Friday. With it, 66% of answers quoted a discount. Without it, 18% did.
 - AI named Sigma Sports most often, in 44% of answers to our Black Friday questions about cycling and running kit. It was also the retailer whose website AI linked to most.
 - AI linked to the websites of the brands it named most in only 4% of answers.
 
 ## How big was Black Friday 2026?
 
-Google publishes November's monthly search counts in December. Google Trends already covers Black Friday week, 22 to 28 November 2026. It shows how much more or less people searched for something in one week than in another. We set each search against Black Friday week 2025, 23 to 29 November.
+Google publishes November's monthly search counts in December. Google Trends already covers the four weeks to Black Friday, 1 to 28 November 2026. We added up those four weeks for each search and set them against the same four weeks of 2025, 2 to 29 November. Brands start their sales on different days, so one week alone would penalise any brand whose sale moved.
 
-For scale, Google counted 1.5 million UK searches for “black friday” in November 2025. That search covers every kind of product. In Black Friday week 2026 it was down 2% on the same week last year. They searched less for the sports brands we tracked. Searches that pair a sports brand with black friday, such as “nike black friday”, fell by a median 22%. Searches that pair one of five big retailers with it, such as “amazon black friday”, fell by a median 11%. The five are Amazon · Halfords · Sports Direct · John Lewis · Decathlon. Searches for “john lewis black friday” bucked that, up 21%.
+For scale, Google counted 1.5 million UK searches for “black friday” in November 2025. Over the four weeks to Black Friday 2026 it was down 5% on the same weeks last year. Searches that pair a sports brand with black friday, such as “nike black friday”, fell by a median 19%. Searches that pair one of five big retailers with it, such as “amazon black friday”, fell by a median 18%. The five are Amazon · Halfords · Sports Direct · John Lewis · Decathlon. Searches for “john lewis black friday” bucked that, up 20%.
 
 | Category | Searches for the product, such as “smart trainer” | Searches for brands' Black Friday deals, such as “garmin black friday” |
 |---|---|---|
-| Smart trainers | −8% | −61%, Zwift only |
-| Bike computers | −22% | too few searches to measure |
-| Cycling helmets | +10% | too few searches to measure |
-| Winter cycling jackets | +3% | too few searches to measure |
-| Running watches | −24% | −29% |
-| Running shoes | – | −22% |
-| All categories together | −8%, middle of 9 terms | −22%, middle of 9 brands |
+| Smart trainers | −21% | −27%, Zwift only |
+| Bike computers | −14% | too few searches to measure |
+| Cycling helmets | +3% | too few searches to measure |
+| Winter cycling jackets | 0% | too few searches to measure |
+| Running watches | −23% | −27% |
+| Running shoes | – | −18% |
+| All categories together | −8%, middle of 9 terms | −19%, middle of 9 brands |
 
-Each figure compares Black Friday week 2026 with Black Friday week 2025. Few shoppers search for a cycling brand with black friday. In November 2025 Google counted 720 UK searches for “wahoo black friday”, against 49,500 for “nike black friday”. That is too few to measure a change, so for cycling brands the product column is the figure to use. The brand column covers 9 sports brands, each with at least 2,000 UK searches with black friday in November 2025. They are Garmin · Zwift · Apple Watch · Nike · Adidas · Asics · Hoka · New Balance · On Running. Running watches covers Garmin and Apple Watch. Running shoes covers the six running brands. A median is the middle figure when the terms are put in order. Searches for running shoes spiked from 22 November for no clear reason, so we left them out until Google's monthly figures confirm it.
+Each figure compares the four weeks to Black Friday 2026, 1 to 28 November, with the same four weeks of 2025. Few shoppers search for a cycling brand with black friday. In November 2025 Google counted 720 UK searches for “wahoo black friday”, against 49,500 for “nike black friday”. That is too few to measure a change, so for cycling brands the product column is the figure to use. The brand column covers 9 sports brands, each with at least 2,000 UK searches with black friday in November 2025. They are Garmin · Zwift · Apple Watch · Nike · Adidas · Asics · Hoka · New Balance · On Running. Running watches covers Garmin and Apple Watch. Running shoes covers the six running brands. A median is the middle figure in a list. Searches for running shoes spiked from 22 November for no clear reason, so we left them out until Google's monthly figures confirm it.
 
 ## How should your brand have performed?
 
-Start with your category's row in the table. Helmet brands had a rising market, with searches for helmets up 10%. Bike computer and running watch brands faced a market down by about a fifth. Compare your Black Friday week traffic with the same week in 2025. If your change is better than your category's figure, you outperformed search demand.
+Start with your category's row in the table. Helmet and jacket brands had a level market. Smart trainer and running watch brands faced a market down by about a fifth. Compare your traffic over the four weeks to Black Friday with the same weeks of 2025. If your change is better than your category's figure, you outperformed search demand.
 
-Then check searches for your own brand. In Google Trends, set the region to the United Kingdom and search your brand name with black friday. Compare 22 to 28 November 2026 with 23 to 29 November 2025. A fall of less than 22% means you beat the typical sports brand. Cycling brands should treat that as a rough guide, because most of the nine brands counted are running brands. Treat any change under 10% as level, because Google Trends moves by a few points between readings.
+Then check searches for your own brand. In Google Trends, set the region to the United Kingdom and search your brand name with black friday. Compare 1 to 28 November 2026 with 2 to 29 November 2025. A fall of less than 19% means you beat the typical sports brand. Cycling brands should treat that as a rough guide, because most of the nine brands counted are running brands. Treat any change under 10% as level, because Google Trends moves by a few points between readings.
 
 ## What did we ask the AI engines?
 
@@ -120,7 +120,7 @@ Only 15% of AI answers to our Black Friday questions warned shoppers to check a 
 
 Our view at Manual Focus is that Black Friday is now won on the pages AI reads before the day. Four steps follow from the data.
 
-- Judge your Black Friday week against the change in searches for your category, not only against your own figure from last year.
+- Judge your four weeks to Black Friday against the change in searches for your category, not only against your own figure from last year.
 - Publish one Black Friday page each year, with the year in its address.
 - Get your products into the cycling and running media roundups that AI cites.
 - Measure Google and AI separately. [Manual Focus Light Meter](/blog/manual-focus-light-meter-ai-visibility/) does both.
