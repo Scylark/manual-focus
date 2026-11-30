@@ -8,7 +8,7 @@ HANNAH: Above the line, or ATL, is advertising in mass media that reaches a whol
 
 JAMES: And where do the names come from? People always ask.
 
-HANNAH: The usual explanation is a literal line in a marketing budget. Mass-media advertising sat above it, and the other promotional costs went below it. The Cambridge Business English Dictionary now defines above-the-line as advertising on television, in newspapers, on the internet and so on, rather than other ways of telling people about a company. Its below-the-line entry covers things like trade shows and direct mail, which communicate more directly with customers and cost less than television and newspaper advertising.
+HANNAH: Honestly, nobody's documented it. The explanation you'll hear most is an accounting line in agency billing. The mass media that paid the agency a commission sat above it, and everything else the agency arranged sat below it. These days the Cambridge Business English Dictionary just defines the terms by the kind of media, which is the sensible way to use them.
 
 JAMES: You'll also read that the terms started at one particular company in one particular year.
 
@@ -36,9 +36,7 @@ HANNAH: Does any of this apply in business-to-business marketing? It sounds very
 
 JAMES: It applies, the mix just looks different. In most business-to-business teams, below the line is the bulk of the budget. Trade shows, events, direct outreach, email, the sales team's own materials. Above the line is often small or missing altogether, and that's usually the gap. If nobody in the market has heard of you before your salesperson calls, every deal starts from cold.
 
-HANNAH: So the same memory and action split, just weighted the other way. Which is interesting, because I'd have guessed the jargon belonged to consumer brands and big television budgets.
-
-JAMES: It's a fair guess, and a common one, but the idea travels well beyond that. And for a business-to-business team, above the line might well be broad-reach online video or a sponsorship rather than television, which is where the digital blur comes in. We'll get to that.
+HANNAH: So the same memory and action split, just weighted the other way.
 
 HANNAH: Which brings us to through the line.
 
@@ -56,10 +54,29 @@ HANNAH: The last one sounds like the hard part.
 
 JAMES: It is, because the two sets of numbers move at different speeds. The response numbers arrive in days, the brand numbers in months. If you review them separately, the fast numbers win every argument.
 
+HANNAH: So how much should go on each? That's the question I'd actually want answered.
 
-JAMES: It did. Now, digital. This is where people get confused.
+JAMES: [thoughtfully] It's the one the research is best on. Les Binet and Peter Field looked at hundreds of campaigns for the IPA, in a report called The Long and the Short of It. The biggest effects came when roughly sixty per cent of the budget went on brand building and forty on activation.
+
+HANNAH: And their presentation makes the timing point too. Brand effects build slowly and last, activation effects arrive fast and fade. For business-to-business they did a later report with the LinkedIn B-to-B Institute, and the best balance there was nearer forty-six per cent brand to fifty-four activation.
+
+JAMES: Brand building isn't quite the same as above the line, because a targeted channel can build memory too. But in practice most of the brand money ends up in broad-reach media. And the authors are clear the ratio moves by category. A new brand nobody's heard of needs more above the line.
+
+HANNAH: The article has a worked example, and it's hypothetical. A UK sports nutrition brand with a hundred thousand pounds to launch a new energy gel in the spring.
+
+JAMES: Go on.
+
+HANNAH: Fifty-five thousand above the line, on online video for reach across the UK and posters near three big spring events. Thirty-five thousand below the line, on sampling at those same events, a discount code for email subscribers and shop displays in forty retailers. And ten thousand on making one idea and one tagline that runs through every piece.
+
+JAMES: And the above-the-line share sits a little under sixty because the brand already has a customer list worth activating. The bit I like is that the posters and the sampling meet at the same events, so each one makes the other easier to recognise.
+
+JAMES: Now, digital. This is where people get confused.
 
 HANNAH: Because digital sits on both sides. A homepage takeover on a national news site, or a broad online video buy, behaves like above the line. A search ad, a retargeting ad or a personalised email behaves like below the line. Paid social could be either, depending on how tightly you target it.
+
+JAMES: And some of the newer channels sit right across the line.
+
+HANNAH: Connected TV is the obvious one, a television ad delivered to a chosen household. Retail media is another, targeted ads inside a retailer's own site at the moment someone's buying. And then AI assistants, which recommend brands with no media buy at all. Our study of which indoor cycling brands AI recommends found it leaned heavily on what cycling media had written.
 
 JAMES: So the line hasn't disappeared, it just doesn't follow the media any more.
 
@@ -111,7 +128,7 @@ HANNAH: [laughs] Which is a very Basics note to end on.
 
 JAMES: So the takeaway. Above the line builds memory, below the line prompts action, through the line joins them, and every channel, digital included, should know which job it's doing.
 
-HANNAH: And the article has the comparison table, with how each one's measured and where each one goes wrong.
+HANNAH: And the article has the comparison table, the budget split and the worked launch.
 
 JAMES: It's on manual-focus dot co dot uk. Follow Manual Focus in Apple Podcasts, Spotify or wherever you listen to get the rest of the Basics series as it comes out. And if you'd like help balancing brand and response spend in your own plan, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
 
