@@ -4,6 +4,11 @@ date: 2026-11-30
 image: /images/og/black-friday-2026.png
 tags: ["ai", "endurance-sports", "marketing-strategy"]
 description: "UK searches for black friday held level in the four weeks to Black Friday 2026. Searches for sports brands' deals fell 19%. We also asked six AI engines."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/how-big-was-black-friday-2026.mp3"
+  duration: 438
+  bytes: 5254105
+  published: 2026-11-30
 faq:
   - question: "How big was Black Friday 2026 in the UK?"
     answer: "About as big as 2025. Google Trends put UK searches for “black friday” on its own, across every kind of product, at −5% over the four weeks to Black Friday 2026 against the same weeks of 2025. In a Manual Focus study of cycling and running kit, UK Google searches for nine sports brands' Black Friday deals, such as “nike black friday”, fell by a median 19% over the same weeks."

@@ -1,0 +1,71 @@
+JAMES: UK searches for black friday held level this year, but searches for sports brands' own Black Friday deals fell by a median nineteen per cent. If you sell cycling or running kit, that's the figure to judge your November against. I'm James Vickers, this is Manual Focus, and Hannah's with me to go through our own Black Friday study.
+
+HANNAH: Hi James. It's two studies in one. Search data on how big Black Friday was, and six thousand and forty-eight AI answers on where it sent shoppers.
+
+JAMES: [calmly] Start with the size of it.
+
+HANNAH: Google's November figures don't arrive until December, but Google Trends already covers the four weeks to Black Friday. So we set the first to the twenty-eighth of November against the same four weeks last year. Four weeks, because brands start their sales on different days, and one week alone penalises any brand whose sale moved. Black friday on its own was down five per cent, which is level.
+
+JAMES: And the brands?
+
+HANNAH: Nine sports brands had enough searches to measure, things like nike black friday, and their median fell nineteen per cent. Five big retailers fell by a median eighteen, though John Lewis went up twenty.
+
+JAMES: [thoughtfully] And the products themselves?
+
+HANNAH: Mixed. Across nine product searches, like smart trainer, the median was down eight per cent. Helmets were up three and winter jackets were flat, while smart trainers and running watches fell by about a fifth.
+
+JAMES: There's a catch for cycling brands, though.
+
+HANNAH: Hardly anyone searches a cycling brand with black friday. Last November Google counted seven hundred and twenty UK searches for wahoo black friday, against forty-nine thousand five hundred for nike black friday. That's too few to measure a change, so a cycling brand should use the product figure.
+
+JAMES: So how should a marketing director read their own Black Friday?
+
+HANNAH: Compare your traffic over the four weeks with the same weeks last year, and set that against your category. Fall by less than your category did and you beat the market, even if you're down. Then check your brand with black friday in Google Trends for the UK. A fall under nineteen per cent beats the typical sports brand, and anything under ten per cent counts as level, because Trends moves a few points between readings.
+
+JAMES: [dryly] A kinder conversation with the board than a red number on its own. Now the AI half. Up front, I've worked with Wahoo and Wattbike, I was on the founding team at RGT Cycling, and I work with Ribble Cycles now. Light Meter runs the same method whoever it's measuring.
+
+HANNAH: Light Meter is our tool for measuring what AI recommends. It put three hundred and thirty-six UK shopping questions across six categories, from smart trainers to running shoes, to ChatGPT, Gemini, Google AI Mode, AI Overviews, Perplexity and Claude, three times each, on the thirtieth of November.
+
+JAMES: What did the Black Friday wording change?
+
+HANNAH: Ten questions in each category went in twice, once with Black Friday and once without. With it, sixty-six per cent of answers quoted a discount. Without it, eighteen. The leading brand kept first place in five of the six categories, but below it brands moved. JetBlack fell from sixty to twenty-nine per cent of smart trainer answers.
+
+JAMES: And which shops did AI send people to?
+
+HANNAH: Sigma Sports, named in forty-four per cent of Black Friday answers, with Amazon on thirty-seven. Sigma was also the retail site AI linked to most, and more than half of those links went to its Black Friday pages. None of the Amazon links did.
+
+JAMES: [thoughtfully] That only partly fits the Lightspeed study we covered in October, where AI picked the national chain over a smaller rival up to ninety-four per cent of the time.
+
+HANNAH: Partly is right. Four of our six categories are cycling kit, which helps a cycling specialist, and Amazon still led for running watches.
+
+JAMES: What about the brands' own websites?
+
+HANNAH: Barely there. The five brands AI named most in each category got a link in four per cent of answers. AI linked to review sites and retailers instead.
+
+JAMES: Which matches what we found a few weeks ago on indoor cycling, where BikeRadar's smart trainer guide turned up in fifty-five per cent of smart trainer answers. And fake deals?
+
+HANNAH: Only fifteen per cent of Black Friday answers told shoppers to check a deal was real. And thirty-nine per cent of the Google Shopping listings we saw put a higher earlier price next to the current one, though the listings can't tell us whether anyone was ever charged it.
+
+JAMES: Our view at Manual Focus is that Black Friday is now won on the pages AI reads before the day. So Get AI on this, starting with the benchmark against your category.
+
+HANNAH: Give it your weekly traffic for the four weeks, this year and last, your Google Trends export for your brand with black friday, and the category figures from the article. It hands back your change against the market, with anything under ten per cent marked level.
+
+JAMES: Then the cycling and running roundups that AI cites.
+
+HANNAH: That needs an AI that can browse. Give it your product list and it finds the UK buyer's guides for your categories and tells you which ones leave you out. Deciding who to pitch stays with a person.
+
+JAMES: And the Black Friday page itself. The article says one a year, with the year in its address.
+
+HANNAH: Give it a crawl of your site and it lists every Black Friday page you've got, then drafts the plan for one page a year. The prompts are in the show notes.
+
+JAMES: So what don't we know yet?
+
+HANNAH: Google's monthly figures in December will give these four-week numbers a firmer check. Running shoe searches spiked from the twenty-second of November for no clear reason, so we've left them out until then. And public search data rounds small numbers, so a brand that wants figures built on its own sales needs its own data.
+
+JAMES: [thoughtfully] So the takeaway. The market held up but most categories didn't, so judge your four weeks against your category before you judge them against last year. Every figure is in the full article and the interactive report on manual-focus dot co dot uk, with a few easter eggs we didn't write up.
+
+HANNAH: Worth a dig.
+
+JAMES: Follow Manual Focus in Apple Podcasts, Spotify or wherever you listen, and the next episode will find you. And if you want to work through what this November means for your own brand, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Happy hunting.
