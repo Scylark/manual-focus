@@ -79,7 +79,7 @@ Light Meter, the Manual Focus tool that measures what AI recommends, put each qu
 - Perplexity
 - Claude
 
-Each question was asked three times of each engine on 30 November 2026, which gave 6,048 answers. Each category had 30 Black Friday questions that named no brand. Ten of them were also asked without Black Friday. Every number is in our [interactive Black Friday report](/reports/ai-black-friday-2026/).
+Each question was asked three times of each engine on 30 November 2026, which gave 6,048 answers. Every number is in our [interactive Black Friday report](/reports/ai-black-friday-2026/), along with easter eggs in the answers that we didn't write up.
 
 James Vickers, who runs Manual Focus, has worked with Wahoo and Wattbike. He was on the founding team at RGT Cycling. He works with Ribble Cycles now. Light Meter uses the same method whoever is measured.
 
@@ -126,7 +126,9 @@ Our view at Manual Focus is that Black Friday is now won on the pages AI reads b
 - Get your products into the cycling and running media roundups that AI cites.
 - Measure Google and AI separately. [Manual Focus Light Meter](/blog/manual-focus-light-meter-ai-visibility/) does both.
 
-Adobe forecast that visits to US retail websites from AI tools would rise 130% this holiday season. We covered [what Adobe's forecast means for Black Friday](/blog/adobe-ai-shopping-forecast-black-friday/) in September.
+These figures come from public search data, which rounds small numbers. For figures built around your own products and sales, [talk to us](/contact/?offer=black-friday-study).
+
+We covered [Adobe's forecast of a 130% rise in AI visits to US retail sites](/blog/adobe-ai-shopping-forecast-black-friday/) in September.
 
 ## Further reading
 
