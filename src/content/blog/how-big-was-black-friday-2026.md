@@ -1,6 +1,7 @@
 ---
 title: "How big was Black Friday 2026 for cycling and running brands?"
 date: 2026-11-30
+image: /images/og/black-friday-2026.png
 tags: ["ai", "endurance-sports", "marketing-strategy"]
 description: "UK searches for black friday held level in the four weeks to Black Friday 2026. Searches for sports brands' deals fell 19%. We also asked six AI engines."
 faq:
