@@ -5,9 +5,9 @@ image: /images/og/black-friday-2026.png
 tags: ["ai", "endurance-sports", "marketing-strategy"]
 description: "UK searches for black friday held level in the four weeks to Black Friday 2026. Searches for sports brands' deals fell 19%. We also asked six AI engines."
 podcast:
-  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/how-big-was-black-friday-2026.mp3"
-  duration: 438
-  bytes: 5254105
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/how-big-was-black-friday-2026-20261130174601.mp3"
+  duration: 446
+  bytes: 5350027
   published: 2026-11-30
 faq:
   - question: "How big was Black Friday 2026 in the UK?"

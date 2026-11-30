@@ -34,7 +34,7 @@ JAMES: And which shops did AI send people to?
 
 HANNAH: Sigma Sports, named in forty-four per cent of Black Friday answers, with Amazon on thirty-seven. Sigma was also the retail site AI linked to most, and more than half of those links went to its Black Friday pages. None of the Amazon links did.
 
-JAMES: [thoughtfully] That only partly fits the Lightspeed study we covered in October, where AI picked the national chain over a smaller rival up to ninety-four per cent of the time.
+JAMES: [thoughtfully] That only partly fits a study we covered in October from Lightspeed, the retail software company, which is no relation to our Light Meter. Across North American shopping questions, AI picked the national chain over a smaller rival up to ninety-four per cent of the time when it answered without searching the web.
 
 HANNAH: Partly is right. Four of our six categories are cycling kit, which helps a cycling specialist, and Amazon still led for running watches.
 
