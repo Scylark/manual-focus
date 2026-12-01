@@ -8,6 +8,11 @@ export interface MenuItem {
 
 export const reports: MenuItem[] = [
   {
+    href: '/reports/google-rank-vs-ai/',
+    title: 'Google rank and AI',
+    line: 'How often AI cites what ranks on Google, across 14,113 answers',
+  },
+  {
     href: '/reports/ai-black-friday-2026/',
     title: 'Black Friday 2026',
     line: 'UK search demand and what six AI engines told shoppers',
