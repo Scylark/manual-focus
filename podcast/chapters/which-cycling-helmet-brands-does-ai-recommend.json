@@ -1,0 +1,51 @@
+{
+  "version": "1.2.0",
+  "title": "Which cycling helmet brands does AI recommend in the UK?",
+  "podcastName": "Manual Focus",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 23.9,
+      "title": "How we ran the study"
+    },
+    {
+      "startTime": 72.3,
+      "title": "Who AI recommends"
+    },
+    {
+      "startTime": 114.7,
+      "title": "Models and buying moments"
+    },
+    {
+      "startTime": 171.5,
+      "title": "Safety questions"
+    },
+    {
+      "startTime": 206.4,
+      "title": "How the engines differ"
+    },
+    {
+      "startTime": 239.5,
+      "title": "Where AI gets its answers"
+    },
+    {
+      "startTime": 278.9,
+      "title": "A month later"
+    },
+    {
+      "startTime": 315.5,
+      "title": "Get AI on this"
+    },
+    {
+      "startTime": 371.7,
+      "title": "What we don't know"
+    },
+    {
+      "startTime": 399.2,
+      "title": "The takeaway"
+    }
+  ]
+}

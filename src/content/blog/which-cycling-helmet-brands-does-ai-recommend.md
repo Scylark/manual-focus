@@ -3,6 +3,11 @@ title: "Which cycling helmet brands does AI recommend in the UK?"
 date: 2026-12-01
 tags: ["ai", "endurance-sports", "marketing-strategy"]
 description: "Six AI engines answered 288 UK helmet questions. Giro leads road and commuter helmets. Fox leads mountain bike helmets. Cycling media supplies most sources."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/which-cycling-helmet-brands-does-ai-recommend.mp3"
+  duration: 451
+  bytes: 5407705
+  published: 2026-12-01
 faq:
   - question: "Which cycling helmet brand does AI recommend in the UK?"
     answer: "AI names Giro more than any other helmet brand. In the Manual Focus study of 27 October 2026, six AI engines named Giro in 61% of answers to unbranded UK road helmet questions and in 43% of commuter answers. Specialized came second in both categories. Every engine put Giro first for road helmets. The Giro Aries was the most named road model."
