@@ -37,6 +37,7 @@ const reportLastmod = new Map([
   [`${SITE}/reports/rider-panel/`, '2026-11-10'],
   [`${SITE}/reports/ai-black-friday-2026/`, '2026-11-30'],
   [`${SITE}/reports/the-gravel-opportunity/`, '2026-10-14'],
+  [`${SITE}/reports/ai-shortlist-cycling-helmets/`, '2026-12-01'],
 ]);
 
 // lastmod for Lens playbooks (updatedAt ?? publishedAt), keyed by URL.
@@ -70,7 +71,7 @@ export default defineConfig({
     sitemap({
       // Static research reports in public/ aren't Astro pages, so list the
       // indexable ones here.
-      customPages: [`${SITE}/reports/ai-shortlist-indoor-cycling/`, `${SITE}/reports/rider-panel/`, `${SITE}/reports/ai-black-friday-2026/`, `${SITE}/reports/the-gravel-opportunity/`],
+      customPages: [`${SITE}/reports/ai-shortlist-indoor-cycling/`, `${SITE}/reports/rider-panel/`, `${SITE}/reports/ai-black-friday-2026/`, `${SITE}/reports/the-gravel-opportunity/`, `${SITE}/reports/ai-shortlist-cycling-helmets/`],
       filter: (page) => !unlistedUrls.has(page),
       serialize(item) {
         const date = blogLastmod.get(item.url) ?? lensLastmod.get(item.url) ?? reportLastmod.get(item.url);

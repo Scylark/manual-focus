@@ -18,6 +18,11 @@ export const reports: MenuItem[] = [
     line: 'A product launch tested in a simulated world of 500 AI agents',
   },
   {
+    href: '/reports/ai-shortlist-cycling-helmets/',
+    title: 'Cycling helmets',
+    line: 'Which helmet brands six AI engines recommend, from 5,184 answers',
+  },
+  {
     href: '/reports/ai-shortlist-indoor-cycling/',
     title: 'Indoor cycling brands',
     line: 'Which brands six AI engines recommend, from 5,562 answers',
