@@ -1,5 +1,6 @@
 ---
 import { url } from '../utils/paths';
+import { reports } from '../data/reports';
 interface Props {
   hideUntilScroll?: boolean;
 }
@@ -8,6 +9,7 @@ const navLinks = [
   { href: url('/about'), label: 'About' },
   { href: url('/services'), label: 'Services' },
   { href: url('/light-meter'), label: 'Light Meter' },
+  { href: url('/reports/'), label: 'Reports', menu: reports },
   { href: url('/lens'), label: 'The Lens' },
   { href: url('/blog'), label: 'Blog' },
   { href: url('/faq'), label: 'FAQ' },
@@ -37,7 +39,33 @@ const currentPath = Astro.url.pathname;
 
     <div class="nav-menu" id="nav-menu">
       <ul class="nav-links">
-        {navLinks.map(link => (
+        {navLinks.map(link => link.menu ? (
+          <li class="nav-dropdown" data-nav-dropdown>
+            <button
+              type="button"
+              class:list={['nav-link', 'nav-dropdown-toggle', { 'is-active': currentPath.startsWith(link.href) }]}
+              aria-expanded="false"
+              aria-controls="nav-reports"
+            >
+              {link.label}
+              <svg class="nav-dropdown-caret" viewBox="0 0 10 6" aria-hidden="true">
+                <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="nav-dropdown-panel" id="nav-reports">
+              <ul class="nav-dropdown-list">
+                {link.menu.map(item => (
+                  <li>
+                    <a href={url(item.href)} class="nav-dropdown-link">
+                      <span class="nav-dropdown-title">{item.title}</span>
+                      <span class="nav-dropdown-line">{item.line}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </li>
+        ) : (
           <li>
             <a
               href={link.href}
@@ -184,12 +212,15 @@ const currentPath = Astro.url.pathname;
     white-space: nowrap;
   }
 
-  /* Six links only just fit between the desktop breakpoint and 1200px,
-     so the spacing tightens a little there. Wider screens are unchanged. */
+  /* Seven items only just fit between the desktop breakpoint and 1200px,
+     so the spacing tightens there and the search button drops its ⌘K
+     hint, as it does on smaller screens. Wider screens are unchanged. */
   @media (min-width: 1024px) and (max-width: 1199px) {
     .nav-menu { gap: 1.5rem; }
-    .nav-links { gap: 1.25rem; }
+    .nav-links { gap: 1.1rem; }
     .nav-link { letter-spacing: 0.15em; }
+    .nav-search-kbd { display: none; }
+    .nav-search { padding: 0.45rem 0.55rem; }
   }
 
   .nav-link::after {
@@ -212,6 +243,76 @@ const currentPath = Astro.url.pathname;
   .nav-link:hover::after,
   .nav-link.is-active::after {
     transform: scaleX(1);
+  }
+
+  /* Reports menu. The button opens a panel of report links that hangs
+     from the header's bottom edge. The panel's top padding fills the gap
+     between the button and that edge, so a mouse can cross it. */
+  .nav-dropdown {
+    position: relative;
+  }
+  .nav-dropdown-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    line-height: inherit;
+  }
+  .nav-dropdown-caret {
+    width: 0.55rem;
+    height: auto;
+    transition: transform 0.2s ease;
+  }
+  .nav-dropdown.is-open .nav-dropdown-toggle {
+    color: var(--color-text);
+  }
+  .nav-dropdown.is-open .nav-dropdown-caret {
+    transform: rotate(180deg);
+  }
+  .nav-dropdown-panel {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding-top: 1.55rem;
+  }
+  .nav-dropdown.is-open .nav-dropdown-panel {
+    display: block;
+  }
+  .nav-dropdown-list {
+    list-style: none;
+    width: 22rem;
+    padding: 0.5rem 0;
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-line);
+    box-shadow: 0 24px 48px -28px var(--color-shadow-warm);
+  }
+  .nav-dropdown-link {
+    display: block;
+    padding: 0.8rem 1.25rem;
+    text-decoration: none;
+    color: var(--color-text);
+    transition: background-color 0.2s ease;
+  }
+  .nav-dropdown-link:hover,
+  .nav-dropdown-link:focus-visible {
+    background-color: var(--color-bg-alt);
+  }
+  .nav-dropdown-title {
+    display: block;
+    font-size: 0.95rem;
+    line-height: 1.3;
+  }
+  .nav-dropdown-line {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: var(--color-text-secondary);
   }
 
   .nav-cta {
@@ -240,6 +341,18 @@ const currentPath = Astro.url.pathname;
       display: flex;
     }
 
+    /* The open menu is taller than a phone screen, and the header is fixed,
+       so the menu scrolls inside itself to reach the last items. */
+    .nav-menu {
+      max-height: calc(100vh - 4.5rem);
+      max-height: calc(100dvh - 4.5rem);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+    }
+    .nav-menu > * {
+      flex-shrink: 0;
+    }
+
     .nav-links {
       flex-direction: column;
       align-items: center;
@@ -249,6 +362,46 @@ const currentPath = Astro.url.pathname;
     .nav-links .nav-link {
       display: block;
       padding: 0.9rem 1.5rem;
+    }
+
+    /* In the mobile menu the reports open in place, under their button. */
+    .nav-dropdown {
+      text-align: center;
+    }
+    .nav-links .nav-dropdown-toggle {
+      display: inline-flex;
+    }
+    .nav-dropdown-panel {
+      position: static;
+      transform: none;
+      padding-top: 0;
+    }
+    .nav-dropdown-list {
+      width: auto;
+      max-width: 22rem;
+      margin: 0 auto;
+      padding: 0 0 0.5rem;
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+    }
+    .nav-dropdown-list {
+      padding-top: 0.5rem;
+    }
+    .nav-dropdown-link {
+      padding: 0.6rem 1rem;
+      color: var(--color-text-secondary);
+    }
+    .nav-dropdown-link:hover,
+    .nav-dropdown-link:focus-visible {
+      color: var(--color-text);
+      background-color: transparent;
+    }
+    .nav-dropdown-title {
+      font-size: 0.85rem;
+    }
+    .nav-dropdown-line {
+      display: none;
     }
   }
 
@@ -323,6 +476,61 @@ const currentPath = Astro.url.pathname;
 </style>
 
 <script>
+  // Reports menu. A click or tap toggles it, and a mouse also opens it on
+  // hover on desktop. Escape, a click elsewhere or focus leaving it closes it.
+  document.querySelectorAll<HTMLElement>('[data-nav-dropdown]').forEach((dropdown) => {
+    const button = dropdown.querySelector<HTMLButtonElement>('.nav-dropdown-toggle');
+    if (!button) return;
+    const desktop = window.matchMedia('(min-width: 1024px) and (hover: hover)');
+    let hoverTimer: number | undefined;
+    let openedByHover = false;
+    const isOpen = () => dropdown.classList.contains('is-open');
+    const setOpen = (open: boolean) => {
+      dropdown.classList.toggle('is-open', open);
+      button.setAttribute('aria-expanded', String(open));
+      if (!open) openedByHover = false;
+    };
+
+    button.addEventListener('click', () => {
+      // A click straight after a hover opened the menu keeps it open.
+      if (openedByHover) {
+        openedByHover = false;
+        return;
+      }
+      setOpen(!isOpen());
+    });
+    dropdown.addEventListener('pointerenter', (e) => {
+      if (e.pointerType !== 'mouse' || !desktop.matches) return;
+      clearTimeout(hoverTimer);
+      if (!isOpen()) {
+        setOpen(true);
+        openedByHover = true;
+      }
+    });
+    dropdown.addEventListener('pointerleave', (e) => {
+      if (e.pointerType !== 'mouse' || !desktop.matches) return;
+      hoverTimer = window.setTimeout(() => setOpen(false), 200);
+    });
+    // Escape closes this menu before the mobile menu's own Escape handler runs.
+    dropdown.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && isOpen()) {
+        e.stopPropagation();
+        setOpen(false);
+        button.focus();
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && isOpen() && !dropdown.contains(document.activeElement)) setOpen(false);
+    });
+    dropdown.addEventListener('focusout', (e) => {
+      const next = e.relatedTarget as Node | null;
+      if (next && !dropdown.contains(next)) setOpen(false);
+    });
+    document.addEventListener('click', (e) => {
+      if (isOpen() && !dropdown.contains(e.target as Node)) setOpen(false);
+    });
+  });
+
   const toggle = document.querySelector('.nav-toggle');
   const menu = document.getElementById('nav-menu');
 
