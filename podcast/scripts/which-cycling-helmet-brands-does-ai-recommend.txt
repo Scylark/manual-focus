@@ -1,0 +1,67 @@
+JAMES: Ask an AI which road helmet to buy and the first name you'll probably hear is Giro. That comes from our second AI Shortlist study, and it matters to any brand whose buyers research online first. I'm James Vickers, this is Manual Focus, and Hannah's here with the numbers.
+
+HANNAH: Hi James. Our Light Meter put two hundred and eighty-eight UK helmet questions to six AI engines on the twenty-seventh of October, three times each. That's five thousand one hundred and eighty-four answers, from ChatGPT, Gemini, Perplexity, Claude and Google's two AI surfaces. Questions like "best budget MTB helmet that is still safe".
+
+JAMES: Quick disclosure. I've worked at Wahoo and Wattbike, I was on the founding team at RGT Cycling, and I work with Ribble Cycles now. Ribble doesn't sell its own helmets, and it turns up as a cited shop in two of those answers. No brand paid for this or saw it first.
+
+HANNAH: And the headline numbers only use the two hundred and forty-eight questions that don't name a brand.
+
+JAMES: So who's on the shortlist?
+
+HANNAH: For road helmets, Giro, named in sixty-one per cent of answers, and every engine put it first. Specialized is second on forty-nine. For mountain bike helmets it's Fox on fifty-one per cent, ahead of Giro on forty-two. Five engines put Fox first, but Google's AI Mode went with Giro.
+
+JAMES: And commuting?
+
+HANNAH: Giro again, on forty-three per cent, which is the lowest winning score in the study. And on Google's AI Overviews, Abus is named more often than Giro, twenty-seven per cent to twenty-two.
+
+JAMES: [thoughtfully] So the commuter shortlist is the one that's still open. What about individual helmets?
+
+HANNAH: The Giro Aries is the most named road helmet, in thirty-one per cent of road answers. The Fox Speedframe leads mountain bike on thirty-two. The Specialized Align leads commuter on nineteen. Specialized has two of the top three road models and the top two commuter models, even though it's second on brand mentions.
+
+JAMES: Does the leader change with the question?
+
+HANNAH: It does. On road helmets, Specialized leads the performance questions on eighty-seven per cent, ahead of Giro on sixty-seven. Giro leads fit and comfort on eighty-two. And specialists win the narrow questions. Closca appears in sixty-seven per cent of answers about folding helmets, and Lumos, which builds lights into its helmets, leads the visibility questions on forty-six. Those segments only have a handful of questions each.
+
+JAMES: Safety is the question every helmet buyer asks. What does AI lean on there?
+
+HANNAH: One lab, mostly. Safety was the biggest buying moment in the study, and the engines mentioned Virginia Tech's helmet ratings in fifty-five per cent of those answers. That's the lab that scores helmets in impact tests. But they linked to the lab's own ratings site in only twenty-four per cent. And MIPS, the rotational protection system, came up in eighty-two per cent of all the answers in the study.
+
+JAMES: [dryly] So the rating travels further than the link. Do the engines agree with each other?
+
+HANNAH: At the top, mostly. Below it, they behave like different shops. Claude names about four and a half brands per answer, against roughly three for the rest. Van Rysel, Decathlon's own brand, appears in thirty-three per cent of Claude's road answers and eleven per cent of Google AI Mode's.
+
+JAMES: [calmly] Our view at Manual Focus is that a challenger helmet brand should treat each engine as its own channel. Claude already names a brand like Van Rysel three times as often as AI Mode does. So where's the AI getting all this from?
+
+HANNAH: Cycling media. BikeRadar was cited in a quarter of answers, more than any other site, and Cyclingnews in nineteen per cent. Editorial sites supplied about half the citations for road and mountain bike questions. Commuter questions pulled more from shops, with retailers on a fifth of citations and Tredz the most cited shop.
+
+JAMES: That's the same pattern as our indoor cycling study in October, where BikeRadar's smart trainer guide turned up in fifty-five per cent of smart trainer answers. So a place in the right buyer's guide reaches riders twice.
+
+HANNAH: There's one more check we ran, because this data is five weeks old.
+
+JAMES: Did the answers hold?
+
+HANNAH: At the top, yes. On the thirtieth of November our Black Friday study asked the same engines ten similar helmet questions, without any Black Friday wording. Giro was still named most, in seventy-three per cent of answers, with Specialized second on fifty-eight. Further down, MET and Van Rysel moved up and POC slipped. Ten questions is a small set, so that's a reason to measure again rather than a trend.
+
+JAMES: So, Get AI on this. Start with the buyer's guides that AI cites.
+
+HANNAH: That needs an AI that can browse. Give it your helmet range and it finds the UK buyer's guides for each type of helmet, then tells you which leave you out or have your details wrong. Deciding who to approach stays with a person.
+
+JAMES: Then the safety evidence on your own product pages.
+
+HANNAH: Give it a crawl of your helmet pages and your list of test results, and it checks each page states the rating and the test date plainly, then drafts the missing lines. Someone who knows the test standards signs those off.
+
+JAMES: And a monthly check on the questions that matter most.
+
+HANNAH: Set it as a monthly routine. Give it your ten most important buying questions, it asks them each month and logs which brands and which sites come back, with any change from last month flagged. The prompts are in the show notes.
+
+JAMES: What don't we know yet?
+
+HANNAH: This counts whether AI names a brand, not whether it praises it, and not whether anyone buys. Logged-in users with their own history may see different answers. Perplexity and Claude were measured through their APIs, which can differ from their apps. And it's a snapshot from late October, with a smaller check at the end of November, so anyone tracking this properly needs the same questions asked again.
+
+JAMES: [thoughtfully] So the takeaway. For helmets, AI's shortlist is built from cycling media and safety ratings, so that's where a helmet brand's work goes. Every brand, model and question is in the article and the interactive report on manual-focus dot co dot uk.
+
+HANNAH: The model tables are worth a look.
+
+JAMES: If this was useful, follow Manual Focus on Spotify, Apple Podcasts or your usual app, so the next study turns up without you looking for it. And if you'd like to know where your own brand sits, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James.
