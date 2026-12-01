@@ -1,20 +1,32 @@
 ---
 import { url } from '../utils/paths';
-import { reports } from '../data/reports';
+import { reports, type MenuItem } from '../data/reports';
 interface Props {
   hideUntilScroll?: boolean;
 }
 const { hideUntilScroll = false } = Astro.props;
-const navLinks = [
-  { href: url('/about'), label: 'About' },
-  { href: url('/services'), label: 'Services' },
-  { href: url('/light-meter'), label: 'Light Meter' },
-  { href: url('/reports/'), label: 'Reports', menu: reports },
-  { href: url('/lens'), label: 'The Lens' },
-  { href: url('/blog'), label: 'Blog' },
-  { href: url('/faq'), label: 'FAQ' },
+
+// Three menus, then two plain links. A menu's button is marked active when
+// the current page is one of its items.
+const tools: MenuItem[] = [
+  { href: '/light-meter/', title: 'Light Meter', line: 'See which brands six AI engines recommend in your category' },
+  { href: '/rider-panel/', title: 'Rider Panel', line: 'Test a launch on 500 simulated riders before you spend' },
+  { href: '/lens/', title: 'The Lens', line: 'Marketing skills and playbooks for Claude' },
+];
+const about: MenuItem[] = [
+  { href: '/about/', title: 'About Manual Focus', line: 'A Sheffield marketing agency for endurance and sports brands' },
+  { href: '/services/', title: 'Services', line: 'How you can hire us, from fractional CMO to fixed-price builds' },
+];
+type NavItem = { label: string; href?: string; id?: string; menu?: MenuItem[] };
+const navItems: NavItem[] = [
+  { label: 'Tools', id: 'tools', menu: tools },
+  { label: 'Reports', id: 'reports', menu: reports },
+  { label: 'About', id: 'about', menu: about },
+  { label: 'Blog', href: '/blog/' },
+  { label: 'FAQs', href: '/faq/' },
 ];
 const currentPath = Astro.url.pathname;
+const isCurrent = (href: string) => currentPath.startsWith(url(href));
 ---
 <header class:list={['nav-header', { 'is-visible': !hideUntilScroll }]} data-hide-until-scroll={hideUntilScroll ? 'true' : undefined}>
   <nav class="nav container" aria-label="Main navigation">
@@ -39,24 +51,28 @@ const currentPath = Astro.url.pathname;
 
     <div class="nav-menu" id="nav-menu">
       <ul class="nav-links">
-        {navLinks.map(link => link.menu ? (
+        {navItems.map(link => link.menu ? (
           <li class="nav-dropdown" data-nav-dropdown>
             <button
               type="button"
-              class:list={['nav-link', 'nav-dropdown-toggle', { 'is-active': currentPath.startsWith(link.href) }]}
+              class:list={['nav-link', 'nav-dropdown-toggle', { 'is-active': link.menu.some(item => isCurrent(item.href)) }]}
               aria-expanded="false"
-              aria-controls="nav-reports"
+              aria-controls={`nav-menu-${link.id}`}
             >
               {link.label}
               <svg class="nav-dropdown-caret" viewBox="0 0 10 6" aria-hidden="true">
                 <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </button>
-            <div class="nav-dropdown-panel" id="nav-reports">
+            <div class="nav-dropdown-panel" id={`nav-menu-${link.id}`}>
               <ul class="nav-dropdown-list">
                 {link.menu.map(item => (
                   <li>
-                    <a href={url(item.href)} class="nav-dropdown-link">
+                    <a
+                      href={url(item.href)}
+                      class="nav-dropdown-link"
+                      aria-current={isCurrent(item.href) ? 'page' : undefined}
+                    >
                       <span class="nav-dropdown-title">{item.title}</span>
                       <span class="nav-dropdown-line">{item.line}</span>
                     </a>
@@ -68,8 +84,8 @@ const currentPath = Astro.url.pathname;
         ) : (
           <li>
             <a
-              href={link.href}
-              class:list={['nav-link', { 'is-active': currentPath.startsWith(link.href) }]}
+              href={url(link.href!)}
+              class:list={['nav-link', { 'is-active': isCurrent(link.href!) }]}
             >
               {link.label}
             </a>
@@ -212,15 +228,12 @@ const currentPath = Astro.url.pathname;
     white-space: nowrap;
   }
 
-  /* Seven items only just fit between the desktop breakpoint and 1200px,
-     so the spacing tightens there and the search button drops its ⌘K
-     hint, as it does on smaller screens. Wider screens are unchanged. */
+  /* The spacing tightens a little between the desktop breakpoint and
+     1200px. Wider screens are unchanged. */
   @media (min-width: 1024px) and (max-width: 1199px) {
     .nav-menu { gap: 1.5rem; }
-    .nav-links { gap: 1.1rem; }
+    .nav-links { gap: 1.25rem; }
     .nav-link { letter-spacing: 0.15em; }
-    .nav-search-kbd { display: none; }
-    .nav-search { padding: 0.45rem 0.55rem; }
   }
 
   .nav-link::after {
@@ -397,6 +410,9 @@ const currentPath = Astro.url.pathname;
       color: var(--color-text);
       background-color: transparent;
     }
+    .nav-dropdown-link[aria-current='page'] {
+      color: var(--color-text);
+    }
     .nav-dropdown-title {
       font-size: 0.85rem;
     }
@@ -522,7 +538,13 @@ const currentPath = Astro.url.pathname;
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && isOpen() && !dropdown.contains(document.activeElement)) setOpen(false);
     });
+    // On desktop, tabbing out of a menu closes it. In the mobile menu the
+    // lists open in place, so closing one on focusout would shift the next
+    // button out from under the finger before its tap lands. There, opening
+    // another menu or tapping elsewhere closes it instead.
+    const wide = window.matchMedia('(min-width: 1024px)');
     dropdown.addEventListener('focusout', (e) => {
+      if (!wide.matches) return;
       const next = e.relatedTarget as Node | null;
       if (next && !dropdown.contains(next)) setOpen(false);
     });
