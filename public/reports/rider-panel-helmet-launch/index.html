@@ -1191,7 +1191,7 @@ function mkCard(x, m) {
   function loop(t) {
     const dt = Math.min(50, t - (last || t)); last = t;
     if (visible && !drag) {
-      const free = t > idleAt && sel < 0, goal = free && !reduce ? AUTO : 0;
+      const free = t > idleAt && sel < 0 && hover < 0, goal = free && !reduce ? AUTO : 0;
       spin += (goal - spin) * (1 - Math.exp(-dt / (free ? 1200 : 450)));
       if (Math.abs(spin) > 1e-7) { yaw += spin * dt; dirty = true; }
       if (free && !reduce) { const pg = PITCH0 + Math.sin(t * .00021) * .16; pitch += (pg - pitch) * (1 - Math.exp(-dt / 1500)); dirty = true; }
