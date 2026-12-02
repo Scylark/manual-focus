@@ -8,6 +8,11 @@ export interface MenuItem {
 
 export const reports: MenuItem[] = [
   {
+    href: '/reports/ai-vs-athletes-2026/',
+    title: 'Athletes and AI',
+    line: 'Whether AI recommends the kit athletes actually use, from 720 answers',
+  },
+  {
     href: '/reports/rider-panel-helmet-launch/',
     title: 'Rider Panel helmet launch',
     line: 'How the trade and 1,000 simulated cyclists respond to a new helmet',

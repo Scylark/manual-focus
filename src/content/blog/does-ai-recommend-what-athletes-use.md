@@ -1,7 +1,6 @@
 ---
 title: "Does AI recommend what athletes actually use?"
 date: 2026-12-02
-unlisted: true
 tags: ["ai", "endurance-sports", "marketing-strategy"]
 description: "Strava says the ASICS Novablast was 2026's most logged running shoe. 76% of AI answers on everyday shoes named it. We tested Strava's other claims too."
 faq:
