@@ -39,3 +39,10 @@ Press releases for the sake of them, round-up "X best of Y" link bait, generic o
 Earned channels still work, and what earns coverage hasn't changed. Real opinions, real data, real partnerships, distributed at speed, with AI helping you operate the surface around them (research, drafting, monitoring, repurposing) without diluting the substance. (The five-point workflow for that production layer is broken down in [five practical ways to improve content production with AI](/blog/five-ways-improve-content-production-ai/).)
 
 The brands losing earned right now are the ones using AI to automate the wrong layer. They've automated the substance and left the workflow human, which is exactly backwards.
+
+## Further reading
+
+- [PR 101](/blog/pr-101-basics/), the Basics guide to public relations
+- [Owned vs paid vs earned media](/blog/owned-paid-earned-media-basics/), for where earned media fits in the mix
+- [Owned channels in the AI era](/blog/owned-channels-website-to-platform/), on running a website like a product
+- [Paid channels in the AI era](/blog/paid-channels-bidding-agents/), on what bidding agents reward

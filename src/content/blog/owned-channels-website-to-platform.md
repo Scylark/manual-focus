@@ -35,3 +35,9 @@ Strategy decides what to test, production ships the variant fast with AI as the 
 You probably don't need a bigger website team, you need a tighter loop and the right tools wired into the workflow. Most brands already have the components, they're just not connected.
 
 Start with one piece of the funnel. Pick the most important conversion surface, set up the rapid test loop on that page first, measure what changes, and then scale the pattern outwards. That's how owned channels stop being a brochure and start being a platform.
+
+## Further reading
+
+- [Owned vs paid vs earned media](/blog/owned-paid-earned-media-basics/), the Basics guide with named owned media examples
+- [Paid channels in the AI era](/blog/paid-channels-bidding-agents/), on what bidding agents reward
+- [Earned channels in the AI era](/blog/earned-channels-pr-in-the-ai-era/), on earning coverage when journalists use AI
