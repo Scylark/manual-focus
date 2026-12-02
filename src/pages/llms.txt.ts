@@ -32,6 +32,7 @@ export async function GET(context: APIContext) {
     `- [Light Meter](${site}/light-meter/): AI visibility studies that show which brands AI recommends`,
     `- [Light Meter Rider Panel](${site}/rider-panel/): market research that tests a product launch in a simulated world of AI agents before it happens`,
     `- [Rider Panel first study](${site}/reports/rider-panel/): 500 simulated UK cyclists who will shop for an indoor trainer this winter react to a new smart trainer launch`,
+    `- [Rider Panel helmet launch study](${site}/reports/rider-panel-helmet-launch/): a new helmet brand's launch tested on 1,000 simulated UK cyclists and 14 market agents who decide how the trade responds`,
     `- [About](${site}/about/): James Vickers and the Foundry collective`,
     `- [FAQ](${site}/faq/): how engagements work`,
     `- [Book a free working session](${site}/contact/)`,
