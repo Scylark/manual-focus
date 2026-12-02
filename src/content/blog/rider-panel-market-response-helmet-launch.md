@@ -70,7 +70,7 @@ In the weak-rating market everything matched plan A until July, when the rating 
 
 The editor of the buyer's guide on a big cycling site left Ferrow out in all three decisions, saying "I can't recommend one that scores well below them". The online specialist stopped stocking it. The bike shop owner dropped it over "the risk to my name if a customer asks why I sold a 2 star helmet". No rival brand did anything.
 
-We assume AI assistants name a helmet only once the buyer's guides they cite include it, because our [study of AI helmet answers](/blog/which-cycling-helmet-brands-does-ai-recommend/) found cycling media supplied about half their citations. So once the guide drops Ferrow, AI answers never mention it.
+We assume AI assistants name a helmet only once the buyer's guides they cite include it, because our [study of AI helmet answers](/blog/which-cycling-helmet-brands-does-ai-recommend/) found cycling media supplied about half the citations for road and mountain bike helmet questions. So once the guide drops Ferrow, AI answers never mention it.
 
 | Shoppers out of 1,000 who | 4-star rating (plan A) | 2-star rating | Difference |
 |---|---|---|---|
@@ -83,7 +83,7 @@ The gap in reach is far bigger than chance, though two buyers are too few to cal
 
 ## Does a higher price help a new brand?
 
-Not here. Plan B drew almost the same response from the trade. Each plan sold to the same two shoppers on the first run. So every shopper who came across Ferrow shopped a second time. Plan B sold to the same two again, while plan A sold to three more.
+Not here. Plan B drew almost the same response from the trade. Each plan sold to the same two shoppers on the first run, too few to judge, so every shopper who came across Ferrow shopped a second time. Plan B sold to the same two again, while plan A sold to three more.
 
 One of the three, a 35-year-old builder in Cambridge, chose the Giro Agilis in plan B because it was "the same price as the new Ferrow". At £105 he bought the Arc on one of his two runs. The Agilis sells for £115 and beat Ferrow more often than any other helmet. A lean this strong would turn up by chance about 1 time in 8, so plan A leads without proof.
 
