@@ -1,0 +1,67 @@
+JAMES: On Black Friday, more than half of the AI agents shopping on retailers' websites were the same product, Meta's Muse. It had launched in the UK four days earlier, so if you run a UK shop, some of those visitors may well have been yours. I'm James Vickers, this is Manual Focus, and Hannah's here to separate what Meta has said from what the traffic data shows.
+
+HANNAH: Hi James. Two different sources, and they don't always line up, so that's the right place to start.
+
+JAMES: [calmly] Meta first. What did it launch?
+
+HANNAH: Muse is Meta's personal AI agent. You tell it what you need, it searches, compares and buys on your behalf, and every user gets their own virtual computer in the cloud for it to work on. Meta announced it for UK adults on the twenty-third of November. It's on iPhone, Android, the web and inside WhatsApp, and it's free, with paid plans for heavier use.
+
+JAMES: And the retailers?
+
+HANNAH: Fifteen UK launch partners. Marks and Spencer, Sainsbury's, Ocado, ASOS, Currys, Argos, JD Sports, easyJet, Trainline and a handful more. With some, you link your account so Muse can repeat your usual shop. With the others, Muse just finds its way around the website. Meta hasn't said which partner works which way.
+
+JAMES: Then Black Friday.
+
+HANNAH: Jérôme Segura, who runs threat research at DataDome, a bot security company, posted early figures on LinkedIn on the thirtieth. Across the retailers DataDome protects, AI agent traffic grew forty-seven per cent against the days before the sales, and human traffic grew twenty-eight. Agent requests to checkout pages went up seventy-seven per cent. And Muse alone made up fifty-three per cent of the AI agent traffic on retail sites.
+
+JAMES: [thoughtfully] That's one product making up more than half the agent traffic. What should a head of ecommerce worry about first?
+
+HANNAH: Whether Muse can get through the door. DataDome's October report found ninety-nine point three per cent of the Muse requests it sampled came from cloud and data-centre networks, and that Muse doesn't identify itself as an AI agent. A lot of bot rules treat exactly that kind of traffic as suspicious.
+
+JAMES: So a real customer, using Muse, gets a challenge page and goes elsewhere.
+
+HANNAH: And the retailer may never know a sale was attempted. It's the same problem we covered in mid-November with ChatGPT Wallet, when OpenAI told merchants their bot detection could block its agent at checkout. Muse is a second agent to plan for, and Meta puts this one inside WhatsApp.
+
+JAMES: [dryly] So the security team just became part of the Christmas trading plan.
+
+HANNAH: They have. And it isn't only partners. Muse runs a browser, so it can visit any shop a user sends it to. Being off the list doesn't keep you out of the traffic.
+
+JAMES: What about paid social? Meta's the one building this.
+
+HANNAH: That's the surprising part. Meta's launch post says conversations with Muse, and the data in each user's virtual computer, aren't shared with Meta's advertising systems. So someone chatting to Muse about your trainers doesn't feed an audience you can target.
+
+JAMES: Which means the visits won't look like anything your ad reporting recognises.
+
+HANNAH: Right. And there's a fairness question for smaller brands. When we looked at Lightspeed's study at the end of September, AI assistants picked national chains over smaller rivals up to ninety-four per cent of the time. Meta's UK partners are mostly national chains.
+
+JAMES: [calmly] Our view is that UK retailers should treat Muse as a live sales channel this Christmas. Let the agent sessions reach checkout, measure what comes through, and only then decide whether to chase Meta for a connector. Did the regulators say anything?
+
+HANNAH: Both did, on the twenty-fourth. The ICO, the data protection regulator, said Meta agreed to a voluntary monitoring and reporting scheme. The CMA said Meta changed its terms to be fairer to consumers after the CMA raised concerns, and it opened a form for shoppers to report problems with any AI agent.
+
+JAMES: Right. So what do you hand over? Get AI on this. First job, walk your own checkout the way an agent would, and list everything that stops it.
+
+HANNAH: Give it the URLs from a product page to the order confirmation, and a browsing-capable AI will go through the journey and come back with every CAPTCHA, forced sign-up, cookie wall and pop-up, page by page, ranked by how likely each one is to stop an agent. Someone on your team still places the real test order through Muse.
+
+JAMES: Second, find the agent sessions in your analytics.
+
+HANNAH: Export a few weeks of checkout sessions with the network, source and whether there was an earlier visit. Ask your AI to flag the ones that look like agents, data-centre networks with no ad click and no history, and to give you a weekly count. Set it as a weekly routine through December, so the trend builds itself.
+
+JAMES: [thoughtfully] And third, the product pages.
+
+HANNAH: Paste in your top fifty product pages and ask which ones hide stock, the Christmas delivery cut-off or the returns policy behind a pop-up or a tab. It comes back with a table, page by page, and the line of plain text each page is missing. The prompts are in the show notes.
+
+JAMES: What don't we know?
+
+HANNAH: Quite a lot. DataDome's figures come from a LinkedIn post, not the full report, which it says is coming with Cyber Monday added. They cover only DataDome's own customers, the baseline is unnamed days before the sales, and they don't say which countries are in there. Checkout requests aren't orders, so nobody knows how many Muse sessions turned into sales. DataDome sells bot protection, and it hasn't said how it spots an agent that doesn't announce itself.
+
+JAMES: And Meta?
+
+HANNAH: No UK user numbers, no prices for the paid plans, and nothing on how Muse picks a retailer when you don't name one.
+
+JAMES: [calmly] So the takeaway. Before the last Christmas order date, find out whether your security rules are turning Muse away, and start counting the sessions that get through. The full article, with a grid of what to check depending on how Muse reaches you, is on manual-focus dot co dot uk.
+
+HANNAH: The grid's the bit I'd print out.
+
+JAMES: If you'd like the next one to arrive on its own, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want a hand getting your own site ready for shopping agents, book a free working session at manual-focus dot co dot uk. That's us for today, Hannah.
+
+HANNAH: See you next time, James.
