@@ -1622,5 +1622,53 @@
     "score": 2,
     "decision": "skipped-low-impact",
     "slug": null
+  },
+  {
+    "run_date": "2026-12-02",
+    "story": "Google adds clicks and CTR from AI Overviews and AI Mode to Search Console globally (1 December 2026), plus query groups, AI impression share and property groups, two days before the CMA 3 December deadline",
+    "primary_source": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+    "score": 9,
+    "decision": "published",
+    "slug": "search-console-ai-clicks-ctr-seo-teams"
+  },
+  {
+    "run_date": "2026-12-02",
+    "story": "Google merges Preferred Sources and Discover Follows into Favorites and opens Search profiles worldwide (1 December 2026), folded into the published post",
+    "primary_source": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-02",
+    "story": "Google expands AI Mode agentic checkout from the US to Australia and India (SER 1 December), not the UK",
+    "primary_source": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-02",
+    "story": "Google Ads documents an agency and third-party partner verification requirement (SER 1 December)",
+    "primary_source": "https://www.seroundtable.com/google-ads-agency-and-third-party-partner-verification-requirement-42652.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-02",
+    "story": "Google Ads adds Featured Actions (SER 1 December)",
+    "primary_source": "https://www.seroundtable.com/google-ads-featured-actions-42655.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-02",
+    "story": "Google Search history setting lets users opt out of AI training (already scored 1 December)",
+    "primary_source": "https://www.seroundtable.com/ai-training-google-search-history-42645.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
   }
 ]
