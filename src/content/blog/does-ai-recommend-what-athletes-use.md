@@ -114,7 +114,7 @@ Our view at Manual Focus is that brands should work on both channels people trus
 
 AI answers change day to day. Logged-in users may see different ones. Strava's figures are global, while our AI answers and searches are from the UK. Ten questions per category gives wide ranges. Google's search counts are rounded estimates.
 
-This study isn't affiliated with or endorsed by Strava. Disclosure: James Vickers previously worked at Wahoo and Wattbike. He was on the founding team at RGT Cycling, which Wahoo acquired. Manual Focus currently works with Wattbike. No brand paid for or saw this research before publication.
+This study isn't affiliated with or endorsed by Strava. Disclosure: James Vickers previously worked at Wahoo and Wattbike. He was on the founding team at RGT Cycling, which Wahoo acquired. No brand paid for or saw this research before publication.
 
 ## Further reading
 
