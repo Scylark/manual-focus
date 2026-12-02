@@ -3,6 +3,11 @@ title: "The Rider Panel now tests how the market responds to a launch"
 date: 2026-12-02
 tags: ["ai", "endurance-sports", "go-to-market"]
 description: "The Rider Panel now simulates how rival brands and the trade respond to a launch. In a helmet test a weak safety rating halved a new brand's reach."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/rider-panel-market-response-helmet-launch.mp3"
+  duration: 431
+  bytes: 5176051
+  published: 2026-12-02
 faq:
   - question: "What is the Rider Panel?"
     answer: "The Rider Panel is the market research part of Light Meter, the research tool from Manual Focus. It tests a product launch on simulated customers before a brand spends money on it. Version two, released on 2 December 2026, adds 14 market agents who play rival brands and the trade. They decide how to respond to a launch before 1,000 simulated UK cyclists go shopping in the market those decisions created."
