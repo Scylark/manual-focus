@@ -952,33 +952,66 @@ function mkCard(x, m) {
     if (ROLE[k]) {
       const d = ROLE[k][m].d;
       if (m === "W" && ["specialist_buyer", "bike_shop_owner", "guide_editor"].includes(k)) return "off";
-      return ["no response", "decline", "no coverage"].includes(d) ? "none" : "on";
+      // In the weak-rating market a role can decide on no more coverage in July after reaching shoppers in spring
+      if (["no response", "decline", "no coverage"].includes(d)) return people.some(r => r[SI[m]] && SCENE.routes[r[SI[m]][0]][3] === k) ? "on" : "none";
+      return "on";
     }
     if (k === "amazon" && m === "B") return "none";
     if (k === "ai" && m === "W") return "off";
     return "on";
   }
-  // ---- positions: Ferrow at the centre, the team around it, the ring, then a shell of shoppers grouped by riding type
-  const nodes = [{ t: "ferrow", p: [0, 0, 0] }];
-  TEAM.forEach((tm, i) => { const a = i / 3 * Math.PI * 2 + .4; nodes.push({ t: "team", i, p: [Math.cos(a) * .14, (i - 1) * .05, Math.sin(a) * .14] }); });
-  const agentIx = {};
-  AG.forEach(([k, l, f], i) => { const a = i / AG.length * Math.PI * 2; agentIx[k] = nodes.length; nodes.push({ t: "agent", k, l, f, p: [Math.cos(a) * .64, Math.sin(a * 2) * .06, Math.sin(a) * .64] }); });
-  const segN = SEGS.map((_, s) => people.filter(r => r[4] === s).length);
-  const segDir = SEGS.map((_, s) => { const az = s / SEGS.length * Math.PI * 2 + .3, el = (s % 2 ? -1 : 1) * .38; return [Math.cos(el) * Math.cos(az), Math.sin(el), Math.cos(el) * Math.sin(az)]; });
+  // ---- positions. Ferrow sits at the centre with its team. The 18 agents sit in a band around it, spread evenly by a
+  // Fibonacci spiral squashed towards the middle. Each shopper who came across Ferrow clusters just outside the agent that reached them first, nearer
+  // the centre the closer they came to buying. Everyone else sits on an even outer shell. Switching market moves the
+  // shoppers whose first route changed.
+  const GA = Math.PI * (3 - Math.sqrt(5));
+  const fib = (i, n, off = 0) => { const y = 1 - 2 * (i + .5) / n, r = Math.sqrt(1 - y * y), a = i * GA + off; return [Math.cos(a) * r, y, Math.sin(a) * r]; };
   const norm = v => { const l = Math.hypot(...v); return v.map(x => x / l); };
   const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
   const hash = id => { let h = 2166136261; for (const c of id) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };
-  const seen = SEGS.map(() => 0), firstIx = nodes.length;
+  const R_AGENT = .42, R_SHELL = .95;
+  const nodes = [{ t: "ferrow", p: [0, 0, 0] }];
+  TEAM.forEach((tm, i) => { const a = i / 3 * Math.PI * 2 + .4; nodes.push({ t: "team", i, p: [Math.cos(a) * .1, (i - 1) * .04, Math.sin(a) * .1] }); });
+  const agentIx = {}, agentDir = {};
+  AG.forEach(([k, l, f], i) => { const q = fib(i, AG.length, .9), la = Math.asin(q[1]) * .5, h = Math.hypot(q[0], q[2]), d = [q[0] / h * Math.cos(la), Math.sin(la), q[2] / h * Math.cos(la)]; agentDir[k] = d; agentIx[k] = nodes.length; nodes.push({ t: "agent", k, l, f, p: d.map(x => x * R_AGENT) }); });
   const order = people.map((r, j) => j).sort((a, b) => hash(people[a][0]) - hash(people[b][0]));
-  const shopIx = new Array(people.length);
-  for (const j of order) {
-    const s = people[j][4], c = segDir[s], u = norm(cross(c, Math.abs(c[1]) > .9 ? [1, 0, 0] : [0, 1, 0])), v = cross(c, u);
-    const k = seen[s]++, n = segN[s], cap = .62 * Math.sqrt(n / 289), r = cap * Math.sqrt((k + .5) / n), ph = k * 2.39996;
-    const R = 1 + (hash(people[j][0] + "r") - .5) * .1, cr = Math.cos(r), sr = Math.sin(r);
-    const d = [0, 1, 2].map(x => cr * c[x] + sr * (Math.cos(ph) * u[x] + Math.sin(ph) * v[x]));
-    shopIx[j] = nodes.length; nodes.push({ t: "shopper", j, p: d.map(x => x * R) });
+  const shell = new Array(people.length);
+  order.forEach((j, q) => { shell[j] = fib(q, people.length).map(x => x * R_SHELL); });
+  function targets(m) {
+    const si = SI[m], out = shell.slice(), groups = {};
+    for (const j of order) { const s = people[j][si]; if (s) (groups[SCENE.routes[s[0]][3]] ||= []).push(j); }
+    for (const [k, js] of Object.entries(groups)) {
+      const c = agentDir[k], u = norm(cross(c, Math.abs(c[1]) > .9 ? [1, 0, 0] : [0, 1, 0])), v = cross(c, u);
+      js.forEach((j, q) => {
+        const s = people[j][si], ang = .095 * Math.sqrt(q + .5), ph = q * GA, ca = Math.cos(ang), sa = Math.sin(ang);
+        const R = (s[3] >= 0 ? .6 : s[2] ? .7 : .78) + (hash(people[j][0] + "r") - .5) * .05;
+        out[j] = [0, 1, 2].map(x => (ca * c[x] + sa * (Math.cos(ph) * u[x] + Math.sin(ph) * v[x])) * R);
+      });
+    }
+    return out;
   }
-  const SEGL = ["Commuters", "Fitness road riders", "Leisure and family riders", "Club and sportive riders", "Racers and triathletes", "Mountain bikers"];
+  const shopIx = new Array(people.length), start = targets("A");
+  people.forEach((r, j) => { shopIx[j] = nodes.length; nodes.push({ t: "shopper", j, p: start[j].slice(), p0: start[j], p1: start[j], dl: hash(r[0] + "d") * 350 }); });
+  let animAt = -1;
+  const ease = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+  function moveTo(m) {
+    const T = targets(m);
+    people.forEach((_, j) => { const n = nodes[shopIx[j]]; n.p0 = n.p.slice(); n.p1 = T[j]; });
+    animAt = reduce ? -1 : -2; // starts on the next frame, on the frame clock
+    if (reduce) people.forEach((_, j) => { const n = nodes[shopIx[j]]; n.p = n.p1.slice(); });
+  }
+  function step(t) {
+    if (animAt === -1) return false;
+    if (animAt === -2) animAt = t;
+    let busy = false;
+    for (const j of order) {
+      const n = nodes[shopIx[j]], k = Math.max(0, Math.min(1, (t - animAt - n.dl) / 900)), e = ease(k);
+      if (k < 1) busy = true;
+      for (let x = 0; x < 3; x++) n.p[x] = n.p0[x] + (n.p1[x] - n.p0[x]) * e;
+    }
+    if (!busy) animAt = -1;
+    return true;
+  }
 
   let col = {};
   function readCol() {
@@ -986,13 +1019,16 @@ function mkCard(x, m) {
     col = { fam: FAMC.map(g), ink: g("--ink"), ink2: g("--ink-2"), ink3: g("--ink-3"), nothing: g("--nothing"), accent: g("--accent"), bg: g("--bg") };
     dirty = true;
   }
-  let W = 0, H = 0, dpr = 1, yaw = .7, pitch = -.42, zoom = 1, auto = !reduce, mode = "A", hover = -1, sel = -1, dirty = true, visible = false, last = 0;
+  // Turning: a slow spin with a gentle tilt, paused while someone is pointing at it, dragging it or reading a card.
+  // A drag leaves some spin behind, which settles back to the slow turn a couple of seconds after they let go.
+  const PITCH0 = -.42, AUTO = .00016;
+  let W = 0, H = 0, dpr = 1, yaw = .7, pitch = PITCH0, zoom = 1, spin = 0, idleAt = 0, mode = "A", hover = -1, sel = -1, dirty = true, visible = false, last = 0;
   readCol();
   new MutationObserver(readCol).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   function size() { const b = box.getBoundingClientRect(); dpr = Math.min(window.devicePixelRatio || 1, 2); W = b.width; H = b.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); dirty = true; }
   const scr = new Array(nodes.length);
   function project() {
-    const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch), S = Math.min(W * (W < 600 ? .4 : .34), H * .44) * zoom, D = 3.4;
+    const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch), S = Math.min(W * (W < 600 ? .44 : .38), H * .47) * zoom, D = 3.4;
     for (let i = 0; i < nodes.length; i++) {
       const [x0, y0, z0] = nodes[i].p, x = x0 * cy - z0 * sy, z = x0 * sy + z0 * cy, y = y0 * cp - z * sp, z2 = y0 * sp + z * cp, f = D / (D + z2);
       scr[i] = [W / 2 + x * f * S, H / 2 - y * f * S, z2, f];
@@ -1024,11 +1060,11 @@ function mkCard(x, m) {
       const n = nodes[i], [x, y, z, f] = scr[i], dep = near(z);
       if (n.t === "shopper") {
         const s = people[n.j][si];
-        if (!s) { ctx.globalAlpha = .85 * dep; ctx.fillStyle = col.nothing; ctx.beginPath(); ctx.arc(x, y, 1.8 * f, 0, 7); ctx.fill(); }
+        if (!s) { ctx.globalAlpha = .7 * dep; ctx.fillStyle = col.nothing; ctx.beginPath(); ctx.arc(x, y, 1.6 * f, 0, 7); ctx.fill(); }
         else {
           const c = col.fam[SCENE.routes[s[0]][2]], bought = s[3] >= 0;
           ctx.globalAlpha = dep; ctx.fillStyle = c; ctx.beginPath(); ctx.arc(x, y, (bought ? 4.2 : s[2] ? 3 : 2.1) * f, 0, 7); ctx.fill();
-          if (bought) { ctx.strokeStyle = col.ink; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.arc(x, y, 7 * f, 0, 7); ctx.stroke(); labels.push([x, y - 11, people[n.j][1].split(" ")[0] + " bought the Arc", 600, col.ink]); }
+          if (bought) { ctx.strokeStyle = col.ink; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.arc(x, y, 7 * f, 0, 7); ctx.stroke(); labels.push([x, y - 11, people[n.j][1].split(" ")[0] + " bought the Arc", 600, col.ink, false, false, z, false, 1]); }
         }
         if (i === hover || i === sel) { ctx.globalAlpha = 1; ctx.strokeStyle = col.ink; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(x, y, 6 * f, 0, 7); ctx.stroke(); }
       } else if (n.t === "agent") {
@@ -1038,28 +1074,22 @@ function mkCard(x, m) {
         else if (st === "off") { ctx.strokeStyle = col.accent; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.arc(x, y, 5.5 * f, 0, 7); ctx.stroke(); }
         else { ctx.fillStyle = col.nothing; ctx.beginPath(); ctx.arc(x, y, 4.5 * f, 0, 7); ctx.fill(); }
         if (i === hover || i === sel) { ctx.strokeStyle = col.ink; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(x, y, 9 * f, 0, 7); ctx.stroke(); }
-        labels.push([x, y - 11 * f, n.l, 500, st === "none" ? col.ink3 : st === "off" ? col.accent : col.ink, st === "off", false, z, i === hover || i === sel]);
+        labels.push([x, y - 11 * f, n.l, 500, st === "none" ? col.ink3 : st === "off" ? col.accent : col.ink, st === "off", false, z, i === hover || i === sel, st === "none" ? 3 : 2]);
       } else if (n.t === "team") {
         ctx.globalAlpha = 1; ctx.fillStyle = col.ink2; ctx.beginPath(); ctx.arc(x, y, 3.5 * f, 0, 7); ctx.fill();
-        if (i === hover || i === sel) labels.push([x, y - 9, TEAM[n.i][0], 500, col.ink]);
+        if (i === hover || i === sel) labels.push([x, y - 9, TEAM[n.i][0], 500, col.ink, false, false, z, true, 0]);
       } else {
         ctx.globalAlpha = 1; ctx.fillStyle = col.accent; ctx.shadowColor = col.accent; ctx.shadowBlur = reduce ? 0 : 18; ctx.beginPath(); ctx.arc(x, y, 9 * f, 0, 7); ctx.fill(); ctx.shadowBlur = 0;
-        labels.push([x, y + 20 * f, mode === "B" ? "Ferrow Arc, £115" : "Ferrow Arc, £105", 700, col.ink]);
+        labels.push([x, y + 20 * f, mode === "B" ? "Ferrow Arc, £115" : "Ferrow Arc, £105", 700, col.ink, false, false, z, false, 0]);
       }
     }
-    // riding-type labels float just outside the shell
-    const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch), S = Math.min(W * (W < 600 ? .4 : .34), H * .44) * zoom;
-    segDir.forEach((d, s) => {
-      const p = d.map(v => v * 1.14), x = p[0] * cy - p[2] * sy, z = p[0] * sy + p[2] * cy, y = p[1] * cp - z * sp, z2 = p[1] * sp + z * cp, f = 3.4 / (3.4 + z2);
-      if (z2 < .4) labels.push([W / 2 + x * f * S, H / 2 - y * f * S, `${SEGL[s]} ${segN[s]}`, 400, col.ink3, false, true]);
-    });
     const fam = getComputedStyle(document.body).fontFamily, placed = [];
-    labels.sort((a, b) => (b[8] ? 1 : 0) - (a[8] ? 1 : 0) || (a[7] ?? -9) - (b[7] ?? -9));
+    labels.sort((a, b) => (b[8] ? 1 : 0) - (a[8] ? 1 : 0) || a[9] - b[9] || a[7] - b[7]);
     for (let [x, y, t, wgt, c, strike, mono, z] of labels) {
       ctx.globalAlpha = z != null ? Math.max(.45, Math.min(1, 1.1 - z * .45)) : 1; ctx.font = mono ? `500 10px ${getComputedStyle(document.documentElement).getPropertyValue("--f-mono")}` : `${wgt} ${W < 600 ? 10.5 : 11.5}px ${fam}`;
       const tw = ctx.measureText(mono ? t.toUpperCase() : t).width;
       x = Math.max(tw / 2 + 4, Math.min(W - tw / 2 - 4, x));
-      if (placed.some(([px, py, pw]) => Math.abs(px - x) < (pw + tw) / 2 + 4 && Math.abs(py - y) < 13)) continue;
+      if (placed.some(([px, py, pw]) => Math.abs(px - x) < (pw + tw) / 2 + 4 && Math.abs(py - y) < 15)) continue;
       placed.push([x, y, tw]);
       ctx.textAlign = "center"; ctx.textBaseline = "middle";
       ctx.lineJoin = "round"; ctx.lineWidth = 4; ctx.strokeStyle = col.bg; ctx.strokeText(mono ? t.toUpperCase() : t, x, y);
@@ -1117,7 +1147,7 @@ function mkCard(x, m) {
   cv.addEventListener("pointerdown", e => {
     pts.set(e.pointerId, [e.clientX, e.clientY]);
     if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch0 = Math.hypot(a[0] - b[0], a[1] - b[1]); zoom0 = zoom; }
-    drag = { x: e.clientX, y: e.clientY, yaw, pitch }; moved = false; auto = false;
+    drag = { x: e.clientX, y: e.clientY, yaw, pitch, t: performance.now(), v: 0 }; moved = false; spin = 0; idleAt = Infinity;
     cv.setPointerCapture?.(e.pointerId); cv.classList.add("dragging");
   });
   cv.addEventListener("pointermove", e => {
@@ -1128,12 +1158,15 @@ function mkCard(x, m) {
       if (drag) {
         const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
         if (Math.abs(dx) + Math.abs(dy) > 4) moved = true;
-        yaw = drag.yaw + dx * .008; if (e.pointerType === "mouse") pitch = Math.max(-1.3, Math.min(1.3, drag.pitch + dy * .006));
+        const ny = drag.yaw + dx * .008, now = performance.now();
+        if (now > drag.t) { drag.v = drag.v * .5 + (ny - yaw) / (now - drag.t) * .5; drag.t = now; }
+        yaw = ny; if (e.pointerType === "mouse") pitch = Math.max(-1.3, Math.min(1.3, drag.pitch + dy * .006));
         dirty = true; tip.style.opacity = 0; return;
       }
     }
     const i = hit(e.clientX - b.left, e.clientY - b.top);
     if (i !== hover) { hover = i; dirty = true; }
+    if (e.pointerType === "mouse") idleAt = Math.max(idleAt, performance.now() + 1500);
     if (i < 0) { tip.style.opacity = 0; cv.style.cursor = ""; return; }
     cv.style.cursor = "pointer";
     tip.innerHTML = describe(i); tip.style.left = Math.min(W - 260, e.clientX - b.left + 12) + "px"; tip.style.top = (e.clientY - b.top + 12) + "px"; tip.style.opacity = 1;
@@ -1141,23 +1174,29 @@ function mkCard(x, m) {
   const end = e => {
     const was = pts.has(e.pointerId); pts.delete(e.pointerId); cv.classList.remove("dragging");
     if (was && !moved && e.type === "pointerup") { const b = cv.getBoundingClientRect(); select(hit(e.clientX - b.left, e.clientY - b.top)); }
-    if (!pts.size) drag = null;
+    if (!pts.size) { if (drag && moved && !reduce && performance.now() - drag.t < 80) spin = Math.max(-.006, Math.min(.006, drag.v)); drag = null; idleAt = performance.now() + 2500; }
   };
   cv.addEventListener("pointerup", end); cv.addEventListener("pointercancel", end);
   cv.addEventListener("mouseleave", () => { hover = -1; tip.style.opacity = 0; dirty = true; });
-  cv.addEventListener("wheel", e => { if (!(e.ctrlKey || e.metaKey)) return; e.preventDefault(); zoom = clampZ(zoom * Math.exp(-e.deltaY * .002)); auto = false; dirty = true; }, { passive: false });
+  cv.addEventListener("wheel", e => { if (!(e.ctrlKey || e.metaKey)) return; e.preventDefault(); zoom = clampZ(zoom * Math.exp(-e.deltaY * .002)); idleAt = performance.now() + 2500; dirty = true; }, { passive: false });
   $("kg-in").addEventListener("click", () => { zoom = clampZ(zoom * 1.25); dirty = true; });
   $("kg-out").addEventListener("click", () => { zoom = clampZ(zoom / 1.25); dirty = true; });
-  $("kg-fit").addEventListener("click", () => { zoom = 1; yaw = .7; pitch = -.42; auto = !reduce; select(-1); });
+  $("kg-fit").addEventListener("click", () => { zoom = 1; yaw = .7; pitch = PITCH0; spin = 0; idleAt = 0; select(-1); });
   $("kg-mk").querySelectorAll("[data-m]").forEach(b => b.addEventListener("click", () => {
     mode = b.dataset.m; $("kg-mk").querySelectorAll("[data-m]").forEach(x => x.setAttribute("aria-pressed", x === b));
-    count(); if (sel >= 0) select(sel); dirty = true;
+    count(); moveTo(mode); if (sel >= 0) select(sel); dirty = true;
   }));
   if ("IntersectionObserver" in window) new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) { dirty = false; draw(); } }).observe(box); else visible = true;
   window.addEventListener("resize", size);
   function loop(t) {
     const dt = Math.min(50, t - (last || t)); last = t;
-    if (visible && auto) { yaw += dt * .00012; dirty = true; }
+    if (visible && !drag) {
+      const free = t > idleAt && sel < 0, goal = free && !reduce ? AUTO : 0;
+      spin += (goal - spin) * (1 - Math.exp(-dt / (free ? 1200 : 450)));
+      if (Math.abs(spin) > 1e-7) { yaw += spin * dt; dirty = true; }
+      if (free && !reduce) { const pg = PITCH0 + Math.sin(t * .00021) * .16; pitch += (pg - pitch) * (1 - Math.exp(-dt / 1500)); dirty = true; }
+    }
+    if (visible && step(t)) dirty = true;
     if (visible && dirty) { dirty = false; draw(); }
     requestAnimationFrame(loop);
   }
