@@ -1,5 +1,5 @@
 ---
-title: "Grok Bot vs Hermes Agent, a guide for UK marketing teams"
+title: "Grok Bot vs Hermes Agent, which suits a UK marketing team?"
 date: 2026-09-24
 updated: 2026-11-11
 tags: ["ai", "productivity", "marketing-strategy"]

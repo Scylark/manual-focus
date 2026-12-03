@@ -100,9 +100,9 @@ The brands that win paid in the AI era won't necessarily spend more. They'll hav
 ## Further reading
 
 - [Our basics guide to the three media types](/blog/owned-paid-earned-media-basics/), on where paid fits beside the other two
+- [Above the line vs below the line marketing](/blog/above-the-line-below-the-line-basics/), for splitting budget between brand and activation
 - [Owned channels in the AI era](/blog/owned-channels-website-to-platform/), on the landing pages your bidding agent sends traffic to
 - [Earned channels in the AI era](/blog/earned-channels-pr-in-the-ai-era/), the second post in this series
 - [What Google Ads channel prioritisation means for paid teams](/blog/google-ads-channel-prioritisation-paid-teams/), on Google's new controls over where budget goes
-- [Paid-search bidding agent](/lens/demand/paid-search-bidding-agent/), a playbook for bidding on margin
 
 For help setting the goals your bidding agents work towards, see our [services page](/services/).

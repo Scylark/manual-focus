@@ -102,7 +102,7 @@ In indoor cycling, Wahoo's smart trainer rate of 83% has a range of 79% to 87%, 
 
 The sources tell you where to do the work. In indoor cycling, editorial sites supplied 56% of citations for trainers, 53% for smart bikes and 51% for apps, led by BikeRadar, Cyclingnews and Cycling Weekly. Reddit, YouTube and forums supplied 3% to 5%. Brand websites mattered most for apps, at 30% of citations.
 
-For most brands in that category the job is earned media, getting into the buyer's guides the engines quote, more than rewriting their own pages. The [earned media pitch generator](/lens/content/earned-media-pitch-generator/) and our piece on [earned channels when journalists also use AI](/blog/earned-channels-pr-in-the-ai-era/) cover how to go after those placements.
+For most brands in that category the job is [earned media](/blog/owned-paid-earned-media-basics/), getting into the buyer's guides the engines quote, more than rewriting their own pages. The [earned media pitch generator](/lens/content/earned-media-pitch-generator/) and our piece on [earned channels when journalists also use AI](/blog/earned-channels-pr-in-the-ai-era/) cover how to go after those placements.
 
 ## What can you order?
 

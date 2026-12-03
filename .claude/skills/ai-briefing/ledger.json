@@ -776,6 +776,54 @@
     "slug": null
   },
   {
+    "run_date": "2026-10-23",
+    "story": "Three studies (Marie Haynes 21 October, The SEO Works benchmark to August 2026, Kevin Indig Growth Memo 19 October) find AI assistants send 0.62% to 2.6% of Google organic traffic, convert 1.18x to 4.5x organic but 0.67x paid, and show no reliable link from AI visibility to direct or branded traffic (SER roundup 22 October)",
+    "primary_source": "https://www.mariehaynes.com/geo-is-a-distraction/",
+    "score": 7,
+    "decision": "published",
+    "slug": "ai-referral-traffic-studies-geo-budget"
+  },
+  {
+    "run_date": "2026-10-23",
+    "story": "Walmart launches Agent Gateway, an MCP server letting approved AI agents search inventory and buy on Walmart and Sam's Club, with Agent Profiles and spending limits next month (TechCrunch 21 October, US)",
+    "primary_source": "https://techcrunch.com/2026/10/21/while-amazon-blocks-ai-agents-walmart-rolls-out-the-welcome-mat/",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-10-23",
+    "story": "Google Ads customer lifecycle goals updates before the holidays, high value mode in Shopping, wider retention goals and percentage multipliers (SER 22 October)",
+    "primary_source": "https://www.seroundtable.com/google-ads-customer-lifecycle-goals-update-42358.html",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-10-23",
+    "story": "LinkedIn job title, industry and seniority targeting available for CTV buys through Google DV360 in the US (22 October)",
+    "primary_source": "https://ppc.land/linkedin-job-title-targeting-reaches-google-dv360-ctv-buys-in-the-us/",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-10-23",
+    "story": "Will Critchlow says Search Console now shows AI visibility data (X post, no Google announcement found)",
+    "primary_source": "https://x.com/willcritchlow/status/2112909269565665722",
+    "score": 5,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-10-23",
+    "story": "OpenAI frontier models and Codex coming to Google Cloud Model Garden and Marketplace (21 October)",
+    "primary_source": "https://openai.com/index/openai-models-google-cloud/",
+    "score": 3,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
     "run_date": "2026-10-24",
     "story": "SISTRIX citation worthiness study (22 October) compares 48,527 cited pages with uncited pages from the same domains, 96,418 URLs across ChatGPT, AI Mode and AI Overviews in DACH, finds table of contents 1.7, Article schema 1.6, no measurable effect from llms.txt",
     "primary_source": "https://www.sistrix.com/blog/citation-worthiness-study/",
@@ -1132,6 +1180,590 @@
     "story": "OpenAI to merge ChatGPT's Chat and Work tabs for select users (TechCrunch 2 November, no OpenAI post)",
     "primary_source": "https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/",
     "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-05",
+    "story": "Microsoft adds an Agent Activity dashboard and agent simulation assessments to its free Clarity analytics, and extends Brand Agents product discovery into Copilot, Bing and MSN (4 November 2026)",
+    "primary_source": "https://clarity.microsoft.com/blog/clarity-connects-agents-LLMs-people/",
+    "score": 7,
+    "decision": "published",
+    "slug": "microsoft-clarity-agent-analytics-marketers"
+  },
+  {
+    "run_date": "2026-11-05",
+    "story": "EU Advocate General Szpunar's opinion in C-250/25 Like Company v Google (3 November) says chatbot answers can infringe press publishers' rights, training falls under the TDM exception and robots.txt opt-outs count",
+    "primary_source": "https://ppc.land/googles-gemini-can-infringe-press-rights-in-2-ways-eu-court-adviser-says/",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-05",
+    "story": "Google AI Mode shows up to four ads in one response (SER 4 November, from a Search Engine Watch screenshot, no Google announcement)",
+    "primary_source": "https://www.seroundtable.com/google-ai-mode-four-ads-42443.html",
+    "score": 5,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-05",
+    "story": "Reddit begins testing ads in its search results (TechCrunch and Search Engine Land, 3 November)",
+    "primary_source": "https://techcrunch.com/2026/11/03/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount/",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-05",
+    "story": "OpenAI releases ChatGPT Images 2.6 with animated GIFs, reusable reference images and two API models (4 November)",
+    "primary_source": "https://community.openai.com/t/images-upgraded-introducing-chatgpt-images-2-6/1412901",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-05",
+    "story": "Supermetrics extends its Claude integration to create and edit paused campaigns on six ad platforms (3 November press release)",
+    "primary_source": "https://www.prnewswire.com/news-releases/supermetrics-advances-marketing-ai-from-analysis-to-approved-campaign-action-through-claude-302927039.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-12",
+    "story": "OpenAI launches Businesses in ChatGPT in beta (10 November 2026), Business Hub profile claiming with mention, click and discovery topic insights wherever ChatGPT is available, and Business Agents for eligible US ecommerce and online service businesses, sponsorable as ChatGPT Ads destinations",
+    "primary_source": "https://openai.com/index/introducing-businesses-chatgpt/",
+    "score": 9,
+    "decision": "published",
+    "slug": "businesses-in-chatgpt-business-hub-brands"
+  },
+  {
+    "run_date": "2026-11-12",
+    "story": "Google November 2026 core update begins rolling out (Search Status Dashboard, 10 November)",
+    "primary_source": "https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-12",
+    "story": "ChatGPT visual ads rolling out (Search Engine Land, 11 November)",
+    "primary_source": "https://www.seroundtable.com/recap-11-11-2026-42509.html",
+    "score": 6,
+    "decision": "skipped-duplicate",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-12",
+    "story": "Gemini 4 Carbon available to subscribers in Google AI Mode (11 November)",
+    "primary_source": "https://www.seroundtable.com/recap-11-11-2026-42509.html",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-12",
+    "story": "Google Ads pay-per-lead goals terms requiring advertiser opt-in (Search Engine Land, 11 November)",
+    "primary_source": "https://www.seroundtable.com/recap-11-11-2026-42509.html",
+    "score": 5,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-12",
+    "story": "Google shows definition AI Overviews fully expanded by default (SER 11 November, no Google confirmation)",
+    "primary_source": "https://www.seroundtable.com/google-expanding-definitions-42514.html",
+    "score": 5,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-13",
+    "story": "Google makes Gemini 4 Hydrogen available globally in Google Search for all users on 12 November 2026, calling it the biggest model upgrade to Search yet, with wider query fan-out and more links",
+    "primary_source": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+    "score": 9,
+    "decision": "published",
+    "slug": "gemini-4-hydrogen-google-search-seo-teams"
+  },
+  {
+    "run_date": "2026-11-13",
+    "story": "ChatGPT Ads renames Autobid to intelligent bidding, adds Target CPA and Target CPC, retires Max Bid and Max CPC on 1 January 2027 (weekly email, SER 12 November)",
+    "primary_source": "https://help.openai.com/en/articles/20001634-bidding-strategies-and-how-pricing-works-in-chatgpt-ads",
+    "score": 7,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-13",
+    "story": "Google Search Central adds a help page on identifying Google Search traffic in analytics and server logs (SER 12 November), folded into the Hydrogen post",
+    "primary_source": "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-13",
+    "story": "Search Console generative AI performance report undercounted impressions 9 to 11 November 2026 because of a logging error, folded into the Hydrogen post",
+    "primary_source": "https://support.google.com/webmasters/answer/6211453?hl=en",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-13",
+    "story": "Google appears to place source icons at the bottom of AI Overviews (SER 11 November, no Google confirmation)",
+    "primary_source": "https://www.seroundtable.com/google-ai-overview-source-icons-bottom-42519.html",
+    "score": 4,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-13",
+    "story": "Google launches the Gemini Decisions API for fast yes or no, multiple-choice and scoring calls (12 November)",
+    "primary_source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+    "score": 3,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-17",
+    "story": "Google expands Ask Maps, the Gemini chat in Google Maps, to 30 European countries including the UK on 16 November 2026, adding itineraries, saved-list search and US-first appointment finding that calls businesses",
+    "primary_source": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+    "score": 8,
+    "decision": "published",
+    "slug": "google-ask-maps-uk-local-marketing"
+  },
+  {
+    "run_date": "2026-11-17",
+    "story": "Sierra releases Personal Agent Protocol (Poppy) 1.0 on 13 November 2026, enabled for every Shopify merchant and checked first by Meta's Muse on every site",
+    "primary_source": "https://sierra.ai/blog/releasing-poppy",
+    "score": 7,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-17",
+    "story": "Google Search Analytics API adds branded query classification, web multimodal search type and multi-country and multi-device filters (Search Central, 16 November)",
+    "primary_source": "https://developers.google.com/search/blog/2026/11/search-analytics-api-update",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-17",
+    "story": "ChatGPT Business Agent builder seen in Business Hub, gradual US-first rollout (SER first look 16 November, no OpenAI source)",
+    "primary_source": "https://www.seroundtable.com/openai-chatgpt-business-agent-42536.html",
+    "score": 5,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-17",
+    "story": "Google AI Mode drops the Gemini label and rolls out Gemini 4 Carbon to Pro subscribers (SER 16 November)",
+    "primary_source": "https://www.seroundtable.com/google-ai-mode-drops-gemini-label-42540.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-17",
+    "story": "ChatGPT tests web results and See more search result formats (SER 16 November, test only)",
+    "primary_source": "https://www.seroundtable.com/chatgpt-search-result-tests-42537.html",
+    "score": 4,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-11",
+    "story": "Follow-up to the AI Shortlist indoor cycling study, which websites AI cites, by page and engine",
+    "primary_source": "https://manual-focus.co.uk/reports/ai-shortlist-indoor-cycling/",
+    "score": null,
+    "decision": "published-on-demand",
+    "slug": "which-websites-does-ai-cite-indoor-cycling"
+  },
+  {
+    "run_date": "2026-11-20",
+    "story": "Microsoft Advertising confirms ads in Bing AI Overviews in all markets except China (19 November 2026), served through existing campaigns including Performance Max and AI Max with no separate set-up",
+    "primary_source": "https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november",
+    "score": 8,
+    "decision": "published",
+    "slug": "bing-ai-overviews-ads-paid-search"
+  },
+  {
+    "run_date": "2026-11-20",
+    "story": "OpenAI launches GPT-6.2 Astra and GPT-6.2 Sol in ChatGPT Work, Codex and the API (17 November 2026), Astra API price 20% lower",
+    "primary_source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-20",
+    "story": "Google introduces Gemini 4 Neon (18 November 2026) in the Gemini API, Gemini app for AI Pro and Ultra and Antigravity, not in Search",
+    "primary_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-20",
+    "story": "Microsoft Advertising rolls out its biggest automated bidding upgrade in a decade, 10% more conversion value per click for tROAS and Max Conversion Value (18 November 2026)",
+    "primary_source": "https://about.ads.microsoft.com/en/blog/post/november-2026/building-the-next-generation-of-automated-bidding-at-microsoft-advertising",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-20",
+    "story": "Google rolls out a collapsible sidebar of recent AI searches on the desktop homepage globally (Robby Stein on X, 19 November 2026)",
+    "primary_source": "https://x.com/rmstein/status/2123500235930640844",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-20",
+    "story": "Google hotel listings add Continue on Google to book inside AI Mode (SER 19 November 2026, no Google source)",
+    "primary_source": "https://www.seroundtable.com/google-hotel-continue-on-google-42568.html",
+    "score": 4,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-15",
+    "story": "OpenAI launches ChatGPT Wallet on 13 November 2026 so agents in ChatGPT Work, Codex and dots can pay on merchants' existing checkouts with user approval, network tokens and Web Bot Auth signed cloud browser visits",
+    "primary_source": "https://developers.openai.com/commerce/guides/accept-payments",
+    "score": 8,
+    "decision": "published",
+    "slug": "chatgpt-wallet-agent-checkout-ecommerce"
+  },
+  {
+    "run_date": "2026-11-15",
+    "story": "ChatGPT Ads weekly update renames Autobid intelligent bidding, adds Target CPA and Target CPC, Max Bid and Max CPC retire 1 January 2027 (SER 12 November)",
+    "primary_source": "https://help.openai.com/en/articles/20001634-bidding-strategies-and-how-pricing-works-in-chatgpt-ads",
+    "score": 7,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-15",
+    "story": "Yahoo Scout becomes first licensee of the Internet Licensing Collective, paying publishers for content used in AI answers (SER 13 November)",
+    "primary_source": "https://internetcollective.org/press/ilc-launch-2026",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-15",
+    "story": "Google tests dropping AI Mode from the search bar and Ask Anything (SER 13 November, no Google confirmation)",
+    "primary_source": "https://www.seroundtable.com/google-dropping-ai-mode-again-42534.html",
+    "score": 4,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-15",
+    "story": "AI-generated images return in some Google AI Overviews (SER 13 November, no Google confirmation)",
+    "primary_source": "https://www.seroundtable.com/google-ai-overviews-ai-generated-images-back-42532.html",
+    "score": 4,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-15",
+    "story": "Jensen Huang leaves Nvidia, Colette Kress interim CEO (TechCrunch 12 to 14 November)",
+    "primary_source": "https://techcrunch.com/2026/11/12/jensen-huang-is-out-at-nvidia-who-is-colette-kress-his-interim-replacement/",
+    "score": 2,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-18",
+    "story": "SparkToro analyses 118,163 ChatGPT prompts from 12,321 US Verso panel users (Jan to Oct 2026), finding 6.9% researched a brand to buy from vs 15%+ of Google queries, and 12.1% of responses named a brand (17 November 2026)",
+    "primary_source": "https://sparktoro.com/blog/we-analyzed-11800-chatgpt-prompts-from-12000-users-to-answer-how-do-americans-use-ai-tools-in-2026/",
+    "score": 7,
+    "decision": "published",
+    "slug": "sparktoro-chatgpt-prompts-study-ai-visibility"
+  },
+  {
+    "run_date": "2026-11-18",
+    "story": "Google publishes a help document on allowing Google-Agent traffic through CDNs, firewalls and bot detection (17 November 2026)",
+    "primary_source": "https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-18",
+    "story": "Google Ads publishes a Search Journey Awareness help document describing journey-aware Smart Bidding for Search campaigns (SER 17 November)",
+    "primary_source": "https://support.google.com/google-ads/answer/18867814?hl=en",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-18",
+    "story": "Performance Max brand guidelines add visual style references for AI-generated ad images (SER 17 November)",
+    "primary_source": "https://www.seroundtable.com/google-ads-brand-guidelines-add-visual-guidelines-42538.html",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-18",
+    "story": "Siri AI daily usage limits and fees reported for iOS 27.3 (AppleInsider 16 November, no Apple source opened)",
+    "primary_source": "https://appleinsider.com/articles/26/11/16/siri-ai-daily-usage-limits-and-fees-will-launch-with-ios-273",
+    "score": 4,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-18",
+    "story": "Google AI Overview sponsored ads show the advertiser name below title and description (Search Engine Watch, no Google source)",
+    "primary_source": "https://searchenginewatch.com/google-ai-overview-sponsored-ads-now-show-advertiser-name-below-title-and-description/",
+    "score": 4,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-25",
+    "story": "Google pre-announces the December 2026 core update (24 November 2026), its first advance notice under the CMA fair ranking conduct requirement, alongside a new Search ranking hub, Search Console feedback route and updated generative AI attribution and control docs",
+    "primary_source": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+    "score": 8,
+    "decision": "published",
+    "slug": "google-pre-announced-core-update-ranking-hub"
+  },
+  {
+    "run_date": "2026-11-25",
+    "story": "Google AI Mode can connect to Google Drive and Wallet for personalised answers, with context carried between Gemini and AI Mode (TechCrunch 23 November)",
+    "primary_source": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-25",
+    "story": "OpenAI rolls GPT-6.2 Sol out as the ChatGPT chat model for paid tiers, citing better product recommendations (23 November)",
+    "primary_source": "https://www.macrumors.com/2026/11/23/openai-gpt-6-2-sol-chatgpt/",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-25",
+    "story": "Canva MCP becomes generally available with new REST APIs and CLI so agents can create editable designs",
+    "primary_source": "https://www.canva.com/newsroom/news/canva-mcp-update/",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-25",
+    "story": "Google documents previously undocumented crawlers and fetchers (SER 23 November)",
+    "primary_source": "https://www.seroundtable.com/googlebots-additions-42604.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-25",
+    "story": "Anthropic launches Claude Ship, agents that review and approve code changes",
+    "primary_source": "https://www.zdnet.com/innovation/claude-ship-code-how-to-try/",
+    "score": 3,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-30",
+    "story": "Google has until 3 December 2026 to comply with the CMA publisher conduct requirement, under which the CMA expects AI Overview and AI Mode impressions, clicks and CTR in a platform such as Search Console and SER reports (29 November, anonymous source) click data is coming to the generative AI report",
+    "primary_source": "https://www.gov.uk/find-digital-markets-measures/google-search-publisher-conduct-requirement",
+    "score": 7,
+    "decision": "published",
+    "slug": "cma-deadline-ai-overview-click-data"
+  },
+  {
+    "run_date": "2026-11-30",
+    "story": "ChatGPT Ads to enable third-party partner app access by default (Search Engine Land, 27 November)",
+    "primary_source": "https://searchengineland.com/chatgpt-ads-to-enable-third-party-partner-app-access-by-default-503031",
+    "score": 5,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-30",
+    "story": "Google Ads Search Insights tool surfaces rising and declining trends for a topic or category (SER 27 November)",
+    "primary_source": "https://www.seroundtable.com/google-ads-search-insights-42626.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-30",
+    "story": "Microsoft Advertising ads appear in Copilot responses, Microsoft says they have served since 2024 (SER 27 November)",
+    "primary_source": "https://www.seroundtable.com/microsoft-advertising-ads-in-copilot-42629.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-30",
+    "story": "Google AI Mode accepts up to 10 image uploads per query and adds an Ask a follow up button to image results (SER 27 November)",
+    "primary_source": "https://www.seroundtable.com/google-ai-mode-multiple-images-42620.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-30",
+    "story": "OpenAI countersuit accuses Apple of unlawfully pressuring vendors (TechCrunch 28 November)",
+    "primary_source": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "score": 2,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-01",
+    "story": "DataDome reports Meta's Muse made up 53% of AI agent traffic on its retail sites over Black Friday (30 November 2026), agent traffic up 47% vs human 28%, checkout requests up 77%, a week after Meta launched Muse in the UK with 15 retail and travel partners (23 to 24 November)",
+    "primary_source": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+    "score": 8,
+    "decision": "published",
+    "slug": "meta-muse-black-friday-agent-traffic-retailers"
+  },
+  {
+    "run_date": "2026-12-01",
+    "story": "Apple adds news publishers with source links to Siri AI answers (30 November 2026), beta, not in the EU",
+    "primary_source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-01",
+    "story": "Business Insider reports an internal Google document plans Search as a personal knowledge agent from 2027 (SER 30 November), Google declined to comment",
+    "primary_source": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html",
+    "score": 5,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-01",
+    "story": "Google adds a setting to keep Search Services History while opting out of generative AI training (30 November 2026), rolling out globally over coming months",
+    "primary_source": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-01",
+    "story": "Anthropic delays pretraining of its next frontier model by at least six weeks to January 2027 (30 November)",
+    "primary_source": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "score": 3,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-01",
+    "story": "AWS launches AI agent office apps, Quick Docs in preview in December, Sheets and Slides in January 2027 (The Decoder 1 December)",
+    "primary_source": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+    "score": 3,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-02",
+    "story": "Google adds clicks and CTR from AI Overviews and AI Mode to Search Console globally (1 December 2026), plus query groups, AI impression share and property groups, two days before the CMA 3 December deadline",
+    "primary_source": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+    "score": 9,
+    "decision": "published",
+    "slug": "search-console-ai-clicks-ctr-seo-teams"
+  },
+  {
+    "run_date": "2026-12-02",
+    "story": "Google merges Preferred Sources and Discover Follows into Favorites and opens Search profiles worldwide (1 December 2026), folded into the published post",
+    "primary_source": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-02",
+    "story": "Google expands AI Mode agentic checkout from the US to Australia and India (SER 1 December), not the UK",
+    "primary_source": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-02",
+    "story": "Google Ads documents an agency and third-party partner verification requirement (SER 1 December)",
+    "primary_source": "https://www.seroundtable.com/google-ads-agency-and-third-party-partner-verification-requirement-42652.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-02",
+    "story": "Google Ads adds Featured Actions (SER 1 December)",
+    "primary_source": "https://www.seroundtable.com/google-ads-featured-actions-42655.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-02",
+    "story": "Google Search history setting lets users opt out of AI training (already scored 1 December)",
+    "primary_source": "https://www.seroundtable.com/ai-training-google-search-history-42645.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-27",
+    "story": "OpenAI opens ChatGPT Business Agents to ecommerce and online service businesses outside the US (update note 19 November 2026), and Sponsored Business Agents roll out in Ads Manager to advertisers outside the US (OpenAI ads email, SER 25 November), no per-chat charge",
+    "primary_source": "https://openai.com/index/introducing-businesses-chatgpt/",
+    "score": 7,
+    "decision": "published",
+    "slug": "chatgpt-business-agents-outside-us-uk-brands"
+  },
+  {
+    "run_date": "2026-11-27",
+    "story": "ChatGPT Ads adds Reach, Frequency and seven more audience metrics, a Learn more CTA on single image ads and hide-sale-price option (SER 25 November, OpenAI email, not on OpenAI help pages)",
+    "primary_source": "https://www.seroundtable.com/chatgpt-ads-updates-42623.html",
+    "score": 5,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-27",
+    "story": "Walmart and Meta bring Black Friday deals to the Muse AI agent, Amazon and Meta reportedly in talks to lift the Muse block (TechCrunch 24 and 25 November)",
+    "primary_source": "https://techcrunch.com/category/artificial-intelligence/",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-27",
+    "story": "OpenAI says it has no plans for prompt-level ChatGPT Ads reports (SEJ 25 November)",
+    "primary_source": "https://www.searchenginejournal.com/openai-isnt-planning-prompt-level-reports-for-chatgpt-ads/599126/",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-27",
+    "story": "Google documents Pageburst, an ads renderer that ignores robots.txt, and 11 other existing bots (SEJ 25 November)",
+    "primary_source": "https://www.searchenginejournal.com/google-adds-pageburst-11-other-existing-bots-to-its-crawler-docs/599120/",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-11-27",
+    "story": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work (TechCrunch 25 November)",
+    "primary_source": "https://techcrunch.com/category/artificial-intelligence/",
+    "score": 3,
     "decision": "skipped-low-impact",
     "slug": null
   }
