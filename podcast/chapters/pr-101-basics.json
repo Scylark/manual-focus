@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "title": "PR 101, a basics guide to public relations",
+  "title": "PR 101, public relations basics for beginners",
   "podcastName": "Manual Focus",
   "chapters": [
     {
@@ -8,47 +8,51 @@
       "title": "Cold open"
     },
     {
-      "startTime": 43.6,
+      "startTime": 43.7,
       "title": "What PR is"
     },
     {
-      "startTime": 94.1,
+      "startTime": 122.2,
       "title": "What PR covers"
     },
     {
-      "startTime": 171.7,
+      "startTime": 197.7,
       "title": "PR versus advertising"
     },
     {
-      "startTime": 238.4,
+      "startTime": 266.3,
       "title": "What makes a story worth covering"
     },
     {
-      "startTime": 298.4,
+      "startTime": 330.5,
       "title": "What journalists want in a pitch"
     },
     {
-      "startTime": 395.9,
-      "title": "Are press releases dead?"
+      "startTime": 426.5,
+      "title": "Press releases and how to write one"
     },
     {
-      "startTime": 432,
+      "startTime": 472.4,
+      "title": "A worked example"
+    },
+    {
+      "startTime": 515.4,
       "title": "AI on both sides of the inbox"
     },
     {
-      "startTime": 526.7,
+      "startTime": 609.2,
       "title": "Measuring PR"
     },
     {
-      "startTime": 573.9,
+      "startTime": 688.5,
       "title": "Get AI on this"
     },
     {
-      "startTime": 652.8,
+      "startTime": 760.6,
       "title": "Common mistakes"
     },
     {
-      "startTime": 692.9,
+      "startTime": 805.5,
       "title": "The takeaway"
     }
   ]

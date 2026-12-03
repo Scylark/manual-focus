@@ -1,18 +1,32 @@
 ---
 import { url } from '../utils/paths';
+import { reports, type MenuItem } from '../data/reports';
 interface Props {
   hideUntilScroll?: boolean;
 }
 const { hideUntilScroll = false } = Astro.props;
-const navLinks = [
-  { href: url('/about'), label: 'About' },
-  { href: url('/services'), label: 'Services' },
-  { href: url('/light-meter'), label: 'Light Meter' },
-  { href: url('/lens'), label: 'The Lens' },
-  { href: url('/blog'), label: 'Blog' },
-  { href: url('/faq'), label: 'FAQ' },
+
+// Three menus, then two plain links. A menu's button is marked active when
+// the current page is one of its items.
+const tools: MenuItem[] = [
+  { href: '/light-meter/', title: 'Light Meter', line: 'See which brands six AI engines recommend in your category' },
+  { href: '/rider-panel/', title: 'Rider Panel', line: 'Test a launch on 500 simulated riders before you spend' },
+  { href: '/lens/', title: 'The Lens', line: 'Marketing skills and playbooks for Claude' },
+];
+const about: MenuItem[] = [
+  { href: '/about/', title: 'About Manual Focus', line: 'A Sheffield marketing agency for endurance and sports brands' },
+  { href: '/services/', title: 'Services', line: 'How you can hire us, from fractional CMO to fixed-price builds' },
+];
+type NavItem = { label: string; href?: string; id?: string; menu?: MenuItem[] };
+const navItems: NavItem[] = [
+  { label: 'Tools', id: 'tools', menu: tools },
+  { label: 'Reports', id: 'reports', menu: reports },
+  { label: 'About', id: 'about', menu: about },
+  { label: 'Blog', href: '/blog/' },
+  { label: 'FAQs', href: '/faq/' },
 ];
 const currentPath = Astro.url.pathname;
+const isCurrent = (href: string) => currentPath.startsWith(url(href));
 ---
 <header class:list={['nav-header', { 'is-visible': !hideUntilScroll }]} data-hide-until-scroll={hideUntilScroll ? 'true' : undefined}>
   <nav class="nav container" aria-label="Main navigation">
@@ -37,11 +51,41 @@ const currentPath = Astro.url.pathname;
 
     <div class="nav-menu" id="nav-menu">
       <ul class="nav-links">
-        {navLinks.map(link => (
+        {navItems.map(link => link.menu ? (
+          <li class="nav-dropdown" data-nav-dropdown>
+            <button
+              type="button"
+              class:list={['nav-link', 'nav-dropdown-toggle', { 'is-active': link.menu.some(item => isCurrent(item.href)) }]}
+              aria-expanded="false"
+              aria-controls={`nav-menu-${link.id}`}
+            >
+              {link.label}
+              <svg class="nav-dropdown-caret" viewBox="0 0 10 6" aria-hidden="true">
+                <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="nav-dropdown-panel" id={`nav-menu-${link.id}`}>
+              <ul class="nav-dropdown-list">
+                {link.menu.map(item => (
+                  <li>
+                    <a
+                      href={url(item.href)}
+                      class="nav-dropdown-link"
+                      aria-current={isCurrent(item.href) ? 'page' : undefined}
+                    >
+                      <span class="nav-dropdown-title">{item.title}</span>
+                      <span class="nav-dropdown-line">{item.line}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </li>
+        ) : (
           <li>
             <a
-              href={link.href}
-              class:list={['nav-link', { 'is-active': currentPath.startsWith(link.href) }]}
+              href={url(link.href!)}
+              class:list={['nav-link', { 'is-active': isCurrent(link.href!) }]}
             >
               {link.label}
             </a>
@@ -184,8 +228,8 @@ const currentPath = Astro.url.pathname;
     white-space: nowrap;
   }
 
-  /* Six links only just fit between the desktop breakpoint and 1200px,
-     so the spacing tightens a little there. Wider screens are unchanged. */
+  /* The spacing tightens a little between the desktop breakpoint and
+     1200px. Wider screens are unchanged. */
   @media (min-width: 1024px) and (max-width: 1199px) {
     .nav-menu { gap: 1.5rem; }
     .nav-links { gap: 1.25rem; }
@@ -214,6 +258,76 @@ const currentPath = Astro.url.pathname;
     transform: scaleX(1);
   }
 
+  /* Reports menu. The button opens a panel of report links that hangs
+     from the header's bottom edge. The panel's top padding fills the gap
+     between the button and that edge, so a mouse can cross it. */
+  .nav-dropdown {
+    position: relative;
+  }
+  .nav-dropdown-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    line-height: inherit;
+  }
+  .nav-dropdown-caret {
+    width: 0.55rem;
+    height: auto;
+    transition: transform 0.2s ease;
+  }
+  .nav-dropdown.is-open .nav-dropdown-toggle {
+    color: var(--color-text);
+  }
+  .nav-dropdown.is-open .nav-dropdown-caret {
+    transform: rotate(180deg);
+  }
+  .nav-dropdown-panel {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding-top: 1.55rem;
+  }
+  .nav-dropdown.is-open .nav-dropdown-panel {
+    display: block;
+  }
+  .nav-dropdown-list {
+    list-style: none;
+    width: 22rem;
+    padding: 0.5rem 0;
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-line);
+    box-shadow: 0 24px 48px -28px var(--color-shadow-warm);
+  }
+  .nav-dropdown-link {
+    display: block;
+    padding: 0.8rem 1.25rem;
+    text-decoration: none;
+    color: var(--color-text);
+    transition: background-color 0.2s ease;
+  }
+  .nav-dropdown-link:hover,
+  .nav-dropdown-link:focus-visible {
+    background-color: var(--color-bg-alt);
+  }
+  .nav-dropdown-title {
+    display: block;
+    font-size: 0.95rem;
+    line-height: 1.3;
+  }
+  .nav-dropdown-line {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: var(--color-text-secondary);
+  }
+
   .nav-cta {
     font-size: 0.75rem;
     padding: 0.625rem 1.5rem;
@@ -240,6 +354,18 @@ const currentPath = Astro.url.pathname;
       display: flex;
     }
 
+    /* The open menu is taller than a phone screen, and the header is fixed,
+       so the menu scrolls inside itself to reach the last items. */
+    .nav-menu {
+      max-height: calc(100vh - 4.5rem);
+      max-height: calc(100dvh - 4.5rem);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+    }
+    .nav-menu > * {
+      flex-shrink: 0;
+    }
+
     .nav-links {
       flex-direction: column;
       align-items: center;
@@ -249,6 +375,49 @@ const currentPath = Astro.url.pathname;
     .nav-links .nav-link {
       display: block;
       padding: 0.9rem 1.5rem;
+    }
+
+    /* In the mobile menu the reports open in place, under their button. */
+    .nav-dropdown {
+      text-align: center;
+    }
+    .nav-links .nav-dropdown-toggle {
+      display: inline-flex;
+    }
+    .nav-dropdown-panel {
+      position: static;
+      transform: none;
+      padding-top: 0;
+    }
+    .nav-dropdown-list {
+      width: auto;
+      max-width: 22rem;
+      margin: 0 auto;
+      padding: 0 0 0.5rem;
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+    }
+    .nav-dropdown-list {
+      padding-top: 0.5rem;
+    }
+    .nav-dropdown-link {
+      padding: 0.6rem 1rem;
+      color: var(--color-text-secondary);
+    }
+    .nav-dropdown-link:hover,
+    .nav-dropdown-link:focus-visible {
+      color: var(--color-text);
+      background-color: transparent;
+    }
+    .nav-dropdown-link[aria-current='page'] {
+      color: var(--color-text);
+    }
+    .nav-dropdown-title {
+      font-size: 0.85rem;
+    }
+    .nav-dropdown-line {
+      display: none;
     }
   }
 
@@ -323,6 +492,67 @@ const currentPath = Astro.url.pathname;
 </style>
 
 <script>
+  // Reports menu. A click or tap toggles it, and a mouse also opens it on
+  // hover on desktop. Escape, a click elsewhere or focus leaving it closes it.
+  document.querySelectorAll<HTMLElement>('[data-nav-dropdown]').forEach((dropdown) => {
+    const button = dropdown.querySelector<HTMLButtonElement>('.nav-dropdown-toggle');
+    if (!button) return;
+    const desktop = window.matchMedia('(min-width: 1024px) and (hover: hover)');
+    let hoverTimer: number | undefined;
+    let openedByHover = false;
+    const isOpen = () => dropdown.classList.contains('is-open');
+    const setOpen = (open: boolean) => {
+      dropdown.classList.toggle('is-open', open);
+      button.setAttribute('aria-expanded', String(open));
+      if (!open) openedByHover = false;
+    };
+
+    button.addEventListener('click', () => {
+      // A click straight after a hover opened the menu keeps it open.
+      if (openedByHover) {
+        openedByHover = false;
+        return;
+      }
+      setOpen(!isOpen());
+    });
+    dropdown.addEventListener('pointerenter', (e) => {
+      if (e.pointerType !== 'mouse' || !desktop.matches) return;
+      clearTimeout(hoverTimer);
+      if (!isOpen()) {
+        setOpen(true);
+        openedByHover = true;
+      }
+    });
+    dropdown.addEventListener('pointerleave', (e) => {
+      if (e.pointerType !== 'mouse' || !desktop.matches) return;
+      hoverTimer = window.setTimeout(() => setOpen(false), 200);
+    });
+    // Escape closes this menu before the mobile menu's own Escape handler runs.
+    dropdown.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && isOpen()) {
+        e.stopPropagation();
+        setOpen(false);
+        button.focus();
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && isOpen() && !dropdown.contains(document.activeElement)) setOpen(false);
+    });
+    // On desktop, tabbing out of a menu closes it. In the mobile menu the
+    // lists open in place, so closing one on focusout would shift the next
+    // button out from under the finger before its tap lands. There, opening
+    // another menu or tapping elsewhere closes it instead.
+    const wide = window.matchMedia('(min-width: 1024px)');
+    dropdown.addEventListener('focusout', (e) => {
+      if (!wide.matches) return;
+      const next = e.relatedTarget as Node | null;
+      if (next && !dropdown.contains(next)) setOpen(false);
+    });
+    document.addEventListener('click', (e) => {
+      if (isOpen() && !dropdown.contains(e.target as Node)) setOpen(false);
+    });
+  });
+
   const toggle = document.querySelector('.nav-toggle');
   const menu = document.getElementById('nav-menu');
 
@@ -361,10 +591,9 @@ const currentPath = Astro.url.pathname;
   }
 
   // Show header on scroll (only when hide-until-scroll is set).
-  // Clean hero on open, nav slides in after 50px of scroll. The
-  // hero content carries its own top clearance (see HeroCyclist
-  // .hero-content padding) so the nav never overlaps the headline
-  // while the hero is pinned.
+  // Clean hero on open, nav slides in after 50px of scroll. The home
+  // and business scenes centre their hero copy on the stage, which
+  // keeps the headline clear of the nav while the scene is pinned.
   const header = document.querySelector('.nav-header[data-hide-until-scroll]') as HTMLElement;
   if (header) {
     window.addEventListener('scroll', () => {

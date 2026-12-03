@@ -45,3 +45,10 @@ A small operator team plus a creative AI pipeline plus clean data plus clear goa
 Spend should compound. Each week the model should learn more, the creative should evolve and the signal should sharpen, so if your paid function isn't getting smarter every week, something in the loop is broken.
 
 The brands that win paid in the AI era won't necessarily spend more. They'll have better inputs, faster loops and senior judgement about what to actually optimise for, and the bidding agents will do the rest.
+
+## Further reading
+
+- [Owned vs paid vs earned media](/blog/owned-paid-earned-media-basics/), the Basics guide to the three media types
+- [Above the line vs below the line marketing](/blog/above-the-line-below-the-line-basics/), for splitting budget between brand and activation
+- [Owned channels in the AI era](/blog/owned-channels-website-to-platform/), on running a website like a product
+- [Earned channels in the AI era](/blog/earned-channels-pr-in-the-ai-era/), on earning coverage when journalists use AI

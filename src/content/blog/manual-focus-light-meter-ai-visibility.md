@@ -142,7 +142,7 @@ Rouvy at 71% and MyWhoosh at 69% overlap. The report gives both a rank range of 
 
 The sources show where to do the work. In indoor cycling, editorial sites supplied more than half the citations in every part of the study, from 51% for apps to 56% for trainers. The most cited were cycling titles such as BikeRadar and Cyclingnews. Community sites such as Reddit and YouTube supplied 3% to 5%. Brand websites mattered most for apps, at 30% of citations.
 
-For most brands in that category the job is earned media. That means getting into the buyer's guides the engines quote. The [earned media pitch generator](/lens/content/earned-media-pitch-generator/) shows how to go after those placements. So does our piece on [earned channels when journalists also use AI](/blog/earned-channels-pr-in-the-ai-era/).
+For most brands in that category the job is [earned media](/blog/owned-paid-earned-media-basics/). That means getting into the buyer's guides the engines quote. The [earned media pitch generator](/lens/content/earned-media-pitch-generator/) shows how to go after those placements. So does our piece on [earned channels when journalists also use AI](/blog/earned-channels-pr-in-the-ai-era/).
 
 ## Next study, trail running
 

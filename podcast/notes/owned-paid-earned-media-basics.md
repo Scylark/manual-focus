@@ -1,6 +1,6 @@
 ---
 post: owned-paid-earned-media-basics
-title: "Owned, paid and earned media, explained"
+title: "Owned vs paid vs earned media, explained with examples"
 chapters:
   - title: "Cold open"
     at: "Every channel a brand uses"
@@ -10,6 +10,8 @@ chapters:
     at: "And where does the framework come from"
   - title: "Owned media"
     at: "So take owned first"
+  - title: "Owned media examples"
+    at: "People always ask for examples"
   - title: "Paid media"
     at: "Then paid"
   - title: "Earned media"
@@ -18,6 +20,8 @@ chapters:
     at: "Can we do the awkward one"
   - title: "Measuring each one"
     at: "And how do you measure each"
+  - title: "A worked 90-day example"
+    at: "The article has a worked example of how"
   - title: "Making the three work together"
     at: "So how should the three work together"
   - title: "Get AI on this"

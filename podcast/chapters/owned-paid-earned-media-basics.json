@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "title": "Owned, paid and earned media, explained",
+  "title": "Owned vs paid vs earned media, explained with examples",
   "podcastName": "Manual Focus",
   "chapters": [
     {
@@ -8,47 +8,55 @@
       "title": "Cold open"
     },
     {
-      "startTime": 44.4,
+      "startTime": 46.8,
       "title": "What the three words mean"
     },
     {
-      "startTime": 83.3,
+      "startTime": 81.6,
       "title": "Where the framework comes from"
     },
     {
-      "startTime": 130.2,
+      "startTime": 128.8,
       "title": "Owned media"
     },
     {
-      "startTime": 234.2,
+      "startTime": 236.4,
+      "title": "Owned media examples"
+    },
+    {
+      "startTime": 276.6,
       "title": "Paid media"
     },
     {
-      "startTime": 320.6,
+      "startTime": 376.5,
       "title": "Earned media"
     },
     {
-      "startTime": 369.3,
+      "startTime": 422.7,
       "title": "Social media and the PESO model"
     },
     {
-      "startTime": 474,
+      "startTime": 504.7,
       "title": "Measuring each one"
     },
     {
-      "startTime": 507.7,
+      "startTime": 538.6,
+      "title": "A worked 90-day example"
+    },
+    {
+      "startTime": 587.4,
       "title": "Making the three work together"
     },
     {
-      "startTime": 582.9,
+      "startTime": 661.4,
       "title": "Get AI on this"
     },
     {
-      "startTime": 638.3,
+      "startTime": 719.1,
       "title": "Common mistakes"
     },
     {
-      "startTime": 677.7,
+      "startTime": 761.4,
       "title": "The takeaway"
     }
   ]

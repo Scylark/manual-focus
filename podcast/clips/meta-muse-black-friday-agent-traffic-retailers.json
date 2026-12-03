@@ -1,0 +1,33 @@
+{
+  "slug": "meta-muse-black-friday-agent-traffic-retailers",
+  "title": "What Meta's Muse on Black Friday means for UK retailers",
+  "url": "https://manual-focus.co.uk/blog/meta-muse-black-friday-agent-traffic-retailers/",
+  "clips": [
+    {
+      "from": "9.2",
+      "to": "13.1",
+      "why": "It opens on a plain question to a head of ecommerce, explains why bot rules can turn away real Muse shoppers, and lands on who now owns the problem.",
+      "hook": "Your bot rules may be turning away real customers who shop through Meta's Muse.",
+      "youtube": {
+        "title": "Why bot rules may block Meta's Muse shoppers at checkout",
+        "description": "DataDome found 99.3% of the Muse requests it sampled came from cloud and data-centre networks, and Muse doesn't identify itself as an AI agent. Many bot rules treat that traffic as suspicious, so a real customer can hit a challenge page and go elsewhere. That puts the security team in the Christmas trading plan.\n\nFull episode and article: https://manual-focus.co.uk/blog/meta-muse-black-friday-agent-traffic-retailers/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Your bot rules may be turning away real customers who shop through Meta's Muse.\n\nMeta announced Muse, its personal AI agent, for UK adults on 23 November. DataDome's early figures put it at 53% of AI agent traffic on the retail sites it protects on Black Friday.\n\nIn this clip Hannah explains the risk. DataDome found 99.3% of the Muse requests it sampled came from cloud and data-centre networks, and Muse doesn't identify itself as an AI agent. Many bot rules treat that as suspicious, so a real customer can hit a challenge page and the retailer may never know a sale was attempted.\n\nThat makes the security team part of the Christmas trading plan.\n\nThe podcast voices are AI-generated. The full episode and article are at https://manual-focus.co.uk/blog/meta-muse-black-friday-agent-traffic-retailers/",
+      "words": 134,
+      "text": "What should a head of ecommerce worry about first? Whether Muse can get through the door. DataDome's October report found ninety-nine point three per cent of the Muse requests it sampled came from cloud and data-centre networks, and that Muse doesn't identify itself as an AI agent. A lot of bot rules treat exactly that kind of traffic as suspicious. So a real customer, using Muse, gets a challenge page and goes elsewhere. And the retailer may never know a sale was attempted. It's the same problem we covered in mid-November with ChatGPT Wallet, when OpenAI told merchants their bot detection could block its agent at checkout. Muse is a second agent to plan for, and Meta puts this one inside WhatsApp. So the security team just became part of the Christmas trading plan."
+    },
+    {
+      "from": "21.3",
+      "to": "22.2",
+      "why": "James names a concrete job and Hannah says exactly what to give the AI and what comes back, which stands on its own without the rest of the episode.",
+      "hook": "Hand an AI your checkout URLs and it lists everything that could stop a shopping agent buying.",
+      "youtube": {
+        "title": "Use AI to find what blocks shopping agents at your checkout",
+        "description": "James and Hannah set out a job you can give an AI before Christmas. Hand a browsing-capable assistant the URLs from product page to order confirmation and it lists every CAPTCHA, forced sign-up, cookie wall and pop-up that could stop a shopping agent such as Meta's Muse. Someone on your team still places a real test order.\n\nFull episode and article: https://manual-focus.co.uk/blog/meta-muse-black-friday-agent-traffic-retailers/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Hand an AI your checkout URLs and it lists everything that could stop a shopping agent buying.\n\nMeta's Muse, an AI agent that shops on retailers' websites for people, was announced for UK adults on 23 November. If your bot rules or checkout get in its way, a real customer's order can go elsewhere without you knowing.\n\nIn this clip Hannah sets out the job. Give a browsing-capable AI the URLs from a product page to the order confirmation. It goes through the journey and comes back with every CAPTCHA, forced sign-up, cookie wall and pop-up, page by page, ranked by how likely each one is to stop an agent.\n\nThen have someone on your team place a real test order through Muse. I'd do it before the last Christmas order date.\n\nThe podcast voices are AI-generated. The full episode and article are at https://manual-focus.co.uk/blog/meta-muse-black-friday-agent-traffic-retailers/",
+      "words": 80,
+      "text": "Get AI on this. First job, walk your own checkout the way an agent would, and list everything that stops it. Give it the URLs from a product page to the order confirmation, and a browsing-capable AI will go through the journey and come back with every CAPTCHA, forced sign-up, cookie wall and pop-up, page by page, ranked by how likely each one is to stop an agent. Someone on your team still places the real test order through Muse."
+    }
+  ]
+}
