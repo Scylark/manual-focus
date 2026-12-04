@@ -1071,6 +1071,8 @@ diary(0);
   });
   const end = e => {
     const was = pts.has(e.pointerId); pts.delete(e.pointerId); cv.classList.remove("dragging");
+    // When a pinch ends with one finger still down, carry on turning from where that finger is now
+    if (pts.size === 1 && drag) { const [x, y] = [...pts.values()][0]; drag = { x, y, yaw, pitch, t: performance.now(), v: 0 }; moved = true; cv.classList.add("dragging"); }
     if (was && !moved && e.type === "pointerup") { const b = cv.getBoundingClientRect(); const cx = e.clientX - b.left, cy = e.clientY - b.top; select(e.pointerType === "mouse" && hover >= 0 && Math.hypot(scr[hover][0] - cx, scr[hover][1] - cy) < 30 ? hover : hit(cx, cy)); }
     if (!pts.size) { if (drag && moved && !reduce && performance.now() - drag.t < 80) spin = Math.max(-.006, Math.min(.006, drag.v)); drag = null; idleAt = performance.now() + 2500; }
   };
