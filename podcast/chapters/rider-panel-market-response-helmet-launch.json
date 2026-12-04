@@ -1,0 +1,43 @@
+{
+  "version": "1.2.0",
+  "title": "The Rider Panel now tests how the market responds to a launch",
+  "podcastName": "Manual Focus",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 22.9,
+      "title": "What's new in version two"
+    },
+    {
+      "startTime": 78.5,
+      "title": "The made-up helmet launch"
+    },
+    {
+      "startTime": 122.2,
+      "title": "What a weak safety rating cost"
+    },
+    {
+      "startTime": 221.5,
+      "title": "Did the higher price help"
+    },
+    {
+      "startTime": 279.3,
+      "title": "Why shoppers walked away"
+    },
+    {
+      "startTime": 325.5,
+      "title": "Get AI on this"
+    },
+    {
+      "startTime": 365,
+      "title": "What the study can't tell us"
+    },
+    {
+      "startTime": 387.6,
+      "title": "The takeaway"
+    }
+  ]
+}
