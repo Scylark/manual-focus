@@ -1,0 +1,77 @@
+JAMES: Before a cyclist ever sees a new helmet, the shops and the reviewers have already decided whether they will. Today we launch the version of the Rider Panel that tests it. I'm James Vickers, this is Manual Focus, and Hannah's here to take the first study apart.
+
+HANNAH: Hi James. The Rider Panel tests a product launch on simulated customers before a brand spends money on it. Our first study, in November, followed five hundred cyclists shopping for a trainer, in a market we set by hand.
+
+JAMES: And version two?
+
+HANNAH: It adds the people a new brand has to win over first. A launch team of three agents agrees the plan. Then fourteen market agents decide how to respond. Five play rival brands, and the other nine are shops and media. Then a thousand simulated UK cyclists shop for a helmet over a year, in the market those decisions created.
+
+JAMES: [thoughtfully] So a shopper only finds the helmet if somebody in the trade put it in front of them.
+
+HANNAH: Exactly, through a shop that stocked it or a review someone wrote. None of the agents is a real person or speaks for a real company.
+
+JAMES: What did we launch?
+
+HANNAH: A brand we made up, Ferrow, a six-person start-up in Leeds. Its first helmet, the Arc, has a built-in rear light and its own rotational liner, which works like MIPS, the best-known rotational protection system, but isn't MIPS. An independent rating from Virginia Tech's helmet lab lands about four months after launch.
+
+JAMES: And the launch team argued over price.
+
+HANNAH: The head of product wanted a hundred and fifteen pounds, so the Arc wouldn't look cheap. The meeting agreed a hundred and five as plan A, and we ran a hundred and fifteen as plan B. A third market took plan A and gave the helmet two stars out of five instead of four.
+
+JAMES: Start with the rating. What happened when it came back weak?
+
+HANNAH: Everything matched plan A until July. Then the two-star rating arrived, cycling forums asked whether a liner that isn't MIPS is safe, and the market agents decided again. The editor of the buyer's guide on a big cycling site left Ferrow out. The online specialist stopped stocking it. The bike shop owner dropped it.
+
+JAMES: [dryly] And the rival brands?
+
+HANNAH: Did nothing.
+
+JAMES: Where do AI answers come in?
+
+HANNAH: That part is our assumption. AI assistants name a helmet only once the guides they cite include it. Our study of AI helmet answers at the start of December found cycling media supplied about half the citations. So once the guide leaves Ferrow out, AI answers never mention it.
+
+JAMES: What did it cost Ferrow?
+
+HANNAH: Of the thousand shoppers, two hundred and six could have come across Ferrow with a good rating. With the weak one, a hundred and six could. Serious consideration fell from fifty-one to twenty, and nobody bought it.
+
+JAMES: [pause] Half the reach, from one result Ferrow doesn't control.
+
+HANNAH: And the reach gap is the solid number, far bigger than chance. Two buyers against none is too few to call on its own. One of the two is a forty-five-year-old architect in Croydon who checks for a safety rating. In plan A he finds the Arc in the August guide and buys it. With the weak rating it isn't there, so he buys Halfords' thirty-pound commuter helmet.
+
+JAMES: Now the argument the launch team actually had. Did the higher price help?
+
+HANNAH: No. The trade responded in almost the same way, and both plans sold to the same two shoppers, which is too few to judge. So everyone who came across Ferrow shopped a second time. Plan B sold to the same two again. Plan A sold to three more.
+
+JAMES: Do we know why?
+
+HANNAH: One of them shows it. A builder in Cambridge chose the Giro Agilis in plan B, because it was the same price as the new Ferrow. The Agilis sells for a hundred and fifteen, and it beat Ferrow more often than any other helmet. At a hundred and five, he bought the Arc on one of his two runs.
+
+JAMES: [dryly] So the premium price parked it right next to its toughest rival.
+
+HANNAH: Maybe, though a lean like this would turn up by chance about one time in eight. Plan A leads without proof.
+
+JAMES: And the people who walked away?
+
+HANNAH: A hundred and fifty-eight came across it in plan A and bought another helmet, or none. Trust in the brand came up most, from ninety-three of them, then price. An eighteen-year-old in Birmingham said Ferrow was only a tenner cheaper and he'd never heard of them, so he went with the Giro.
+
+JAMES: [calmly] Our view at Manual Focus is that the trade is a new brand's first audience, so the independent proof it asks for should be in hand before launch day. In the first study that proof was reviews. Here it's a safety rating.
+
+HANNAH: Across both runs, four of Ferrow's five plan A buyers found it in the guide. A brand can pay for ads. It can't pay for a place in an independent guide.
+
+JAMES: So, what do we hand to AI? Get AI on this. First, find out what the guides in your category want before they'll list a new product.
+
+HANNAH: Give it the guides and review sites your customers read. It hands back a table of what each one says it needs, from safety ratings to test samples, with anything it couldn't find marked as unknown. Deciding what to chase stays with you.
+
+JAMES: Second, find out which rival you'll be priced level with.
+
+HANNAH: Give it your launch price and your category. It lists the rivals within about twenty pounds either side, with their usual prices. The prompts are in the show notes.
+
+JAMES: What can't the study tell us?
+
+HANNAH: Ferrow's made up, and so are both of its ratings. Few shoppers bought it, so buyer counts are small. Each market agent decided once, without seeing what the others did. And twelve of the fourteen made the same call in all five plan A runs, so the panel won't show you a rival that overreacts.
+
+JAMES: So the takeaway is that a new brand launches to the trade before it launches to shoppers, and the panel can now test both. The full article and the interactive report are on manual-focus dot co dot uk.
+
+JAMES: If you'd like the next episode to turn up on its own, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if there's a launch on your desk, book a free working session at manual-focus dot co dot uk.
+
+HANNAH: Thanks, James. Until next time.

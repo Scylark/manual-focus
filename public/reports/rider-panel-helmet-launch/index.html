@@ -117,7 +117,7 @@ ol.steps li strong { color: var(--ink); font-size: 17px; display: block; }
 .kg-cap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; align-items: baseline; }
 .kg-cap h2 { font-size: clamp(24px, 2.6vw, 34px); }
 .kg { position: relative; height: min(80vh, 780px); min-height: 460px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line);
-  background: radial-gradient(120% 90% at 50% 45%, var(--bg-2) 0%, var(--bg) 70%); }
+  background: radial-gradient(85% 70% at 50% 48%, color-mix(in srgb, var(--accent) 6%, var(--bg-2)) 0%, var(--bg) 72%); }
 .kg canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; }
 .kg canvas.dragging { cursor: grabbing; }
 .kg-top { position: absolute; left: 14px; right: 14px; top: 14px; display: flex; flex-wrap: wrap; gap: 8px 14px; justify-content: space-between; align-items: center; pointer-events: none; }
@@ -952,114 +952,261 @@ function mkCard(x, m) {
     if (ROLE[k]) {
       const d = ROLE[k][m].d;
       if (m === "W" && ["specialist_buyer", "bike_shop_owner", "guide_editor"].includes(k)) return "off";
-      return ["no response", "decline", "no coverage"].includes(d) ? "none" : "on";
+      // In the weak-rating market a role can decide on no more coverage in July after reaching shoppers in spring
+      if (["no response", "decline", "no coverage"].includes(d)) return people.some(r => r[SI[m]] && SCENE.routes[r[SI[m]][0]][3] === k) ? "on" : "none";
+      return "on";
     }
     if (k === "amazon" && m === "B") return "none";
     if (k === "ai" && m === "W") return "off";
     return "on";
   }
-  // ---- positions: Ferrow at the centre, the team around it, the ring, then a shell of shoppers grouped by riding type
-  const nodes = [{ t: "ferrow", p: [0, 0, 0] }];
-  TEAM.forEach((tm, i) => { const a = i / 3 * Math.PI * 2 + .4; nodes.push({ t: "team", i, p: [Math.cos(a) * .14, (i - 1) * .05, Math.sin(a) * .14] }); });
-  const agentIx = {};
-  AG.forEach(([k, l, f], i) => { const a = i / AG.length * Math.PI * 2; agentIx[k] = nodes.length; nodes.push({ t: "agent", k, l, f, p: [Math.cos(a) * .64, Math.sin(a * 2) * .06, Math.sin(a) * .64] }); });
-  const segN = SEGS.map((_, s) => people.filter(r => r[4] === s).length);
-  const segDir = SEGS.map((_, s) => { const az = s / SEGS.length * Math.PI * 2 + .3, el = (s % 2 ? -1 : 1) * .38; return [Math.cos(el) * Math.cos(az), Math.sin(el), Math.cos(el) * Math.sin(az)]; });
+  // ---- positions. Ferrow sits at the centre with its team. The 18 agents sit in a band around it, spread evenly by a
+  // Fibonacci spiral squashed towards the middle. Each shopper who came across Ferrow clusters just outside the agent that reached them first, nearer
+  // the centre the closer they came to buying. Everyone else sits on an even outer shell. Switching market moves the
+  // shoppers whose first route changed.
+  const GA = Math.PI * (3 - Math.sqrt(5));
+  const fib = (i, n, off = 0) => { const y = 1 - 2 * (i + .5) / n, r = Math.sqrt(1 - y * y), a = i * GA + off; return [Math.cos(a) * r, y, Math.sin(a) * r]; };
   const norm = v => { const l = Math.hypot(...v); return v.map(x => x / l); };
   const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
   const hash = id => { let h = 2166136261; for (const c of id) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };
-  const seen = SEGS.map(() => 0), firstIx = nodes.length;
+  const R_AGENT = .42, R_SHELL = .95;
+  const nodes = [{ t: "ferrow", p: [0, 0, 0] }];
+  TEAM.forEach((tm, i) => { const a = i / 3 * Math.PI * 2 + .4; nodes.push({ t: "team", i, p: [Math.cos(a) * .1, (i - 1) * .04, Math.sin(a) * .1] }); });
+  const agentIx = {}, agentDir = {};
+  AG.forEach(([k, l, f], i) => { const q = fib(i, AG.length, .9), la = Math.asin(q[1]) * .5, h = Math.hypot(q[0], q[2]), d = [q[0] / h * Math.cos(la), Math.sin(la), q[2] / h * Math.cos(la)]; agentDir[k] = d; agentIx[k] = nodes.length; nodes.push({ t: "agent", k, l, f, p: d.map(x => x * R_AGENT) }); });
   const order = people.map((r, j) => j).sort((a, b) => hash(people[a][0]) - hash(people[b][0]));
-  const shopIx = new Array(people.length);
-  for (const j of order) {
-    const s = people[j][4], c = segDir[s], u = norm(cross(c, Math.abs(c[1]) > .9 ? [1, 0, 0] : [0, 1, 0])), v = cross(c, u);
-    const k = seen[s]++, n = segN[s], cap = .62 * Math.sqrt(n / 289), r = cap * Math.sqrt((k + .5) / n), ph = k * 2.39996;
-    const R = 1 + (hash(people[j][0] + "r") - .5) * .1, cr = Math.cos(r), sr = Math.sin(r);
-    const d = [0, 1, 2].map(x => cr * c[x] + sr * (Math.cos(ph) * u[x] + Math.sin(ph) * v[x]));
-    shopIx[j] = nodes.length; nodes.push({ t: "shopper", j, p: d.map(x => x * R) });
+  const shell = new Array(people.length);
+  order.forEach((j, q) => { shell[j] = fib(q, people.length).map(x => x * R_SHELL); });
+  function targets(m) {
+    const si = SI[m], out = shell.slice(), groups = {};
+    for (const j of order) { const s = people[j][si]; if (s) (groups[SCENE.routes[s[0]][3]] ||= []).push(j); }
+    for (const [k, js] of Object.entries(groups)) {
+      const c = agentDir[k], u = norm(cross(c, Math.abs(c[1]) > .9 ? [1, 0, 0] : [0, 1, 0])), v = cross(c, u);
+      js.forEach((j, q) => {
+        const s = people[j][si], ang = .095 * Math.sqrt(q + .5), ph = q * GA, ca = Math.cos(ang), sa = Math.sin(ang);
+        const R = (s[3] >= 0 ? .6 : s[2] ? .7 : .78) + (hash(people[j][0] + "r") - .5) * .05;
+        out[j] = [0, 1, 2].map(x => (ca * c[x] + sa * (Math.cos(ph) * u[x] + Math.sin(ph) * v[x])) * R);
+      });
+    }
+    return out;
   }
-  const SEGL = ["Commuters", "Fitness road riders", "Leisure and family riders", "Club and sportive riders", "Racers and triathletes", "Mountain bikers"];
+  const shopIx = new Array(people.length), start = targets("A");
+  people.forEach((r, j) => { shopIx[j] = nodes.length; nodes.push({ t: "shopper", j, p: start[j].slice(), p0: start[j], p1: start[j], dl: hash(r[0] + "d") * 350 }); });
+  let animAt = -1;
+  const ease = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+  function moveTo(m) {
+    const T = targets(m);
+    people.forEach((_, j) => { const n = nodes[shopIx[j]]; n.p0 = n.p.slice(); n.p1 = T[j]; });
+    animAt = reduce ? -1 : -2; // starts on the next frame, on the frame clock
+    if (reduce) people.forEach((_, j) => { const n = nodes[shopIx[j]]; n.p = n.p1.slice(); });
+  }
+  function step(t) {
+    if (animAt === -1) return false;
+    if (animAt === -2) animAt = t;
+    let busy = false;
+    for (const j of order) {
+      const n = nodes[shopIx[j]], k = Math.max(0, Math.min(1, (t - animAt - n.dl) / 900)), e = ease(k);
+      if (k < 1) busy = true;
+      for (let x = 0; x < 3; x++) n.p[x] = n.p0[x] + (n.p1[x] - n.p0[x]) * e;
+    }
+    if (!busy) animAt = -1;
+    return true;
+  }
 
-  let col = {};
+  // ---- colours and glow. Every node and pulse is drawn from a soft round sprite. On the dark theme the sprites add up,
+  // so a busy route glows brighter than a quiet one.
+  let col = {}, SPR = {}, additive = true;
+  const rgba = (c, a) => { let h = c.replace("#", ""); if (h.length === 3) h = [...h].map(x => x + x).join(""); if (!/^[0-9a-f]{6}$/i.test(h)) return c; const n = parseInt(h, 16); return `rgba(${n >> 16},${n >> 8 & 255},${n & 255},${a})`; };
+  const lum = c => { const h = c.replace("#", ""); if (!/^[0-9a-f]{6}$/i.test(h)) return 0; const n = parseInt(h, 16); return ((n >> 16) * .299 + (n >> 8 & 255) * .587 + (n & 255) * .114) / 255; };
+  function sprite(c, core) {
+    const s = document.createElement("canvas"); s.width = s.height = 64;
+    const g = s.getContext("2d"), gr = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+    if (core) { gr.addColorStop(0, additive ? "#fff" : c); gr.addColorStop(.16, c); gr.addColorStop(.32, rgba(c, .42)); }
+    else { gr.addColorStop(0, rgba(c, .85)); gr.addColorStop(.25, rgba(c, .38)); }
+    gr.addColorStop(.62, rgba(c, .07)); gr.addColorStop(1, rgba(c, 0));
+    g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return s;
+  }
   function readCol() {
     const cs = getComputedStyle(document.documentElement), g = v => cs.getPropertyValue(v).trim();
     col = { fam: FAMC.map(g), ink: g("--ink"), ink2: g("--ink-2"), ink3: g("--ink-3"), nothing: g("--nothing"), accent: g("--accent"), bg: g("--bg") };
+    additive = lum(col.bg) < .5; SPR = {};
+    for (const c of [...col.fam, col.accent, col.ink, col.ink2, col.ink3]) SPR[c] ||= { core: sprite(c, true), halo: sprite(c, false) };
     dirty = true;
   }
-  let W = 0, H = 0, dpr = 1, yaw = .7, pitch = -.42, zoom = 1, auto = !reduce, mode = "A", hover = -1, sel = -1, dirty = true, visible = false, last = 0;
+  function glow(c, x, y, r, a, core) { const s = SPR[c]; if (!s || a <= .01 || r <= .2) return; ctx.globalAlpha = Math.min(1, a); ctx.drawImage(core ? s.core : s.halo, x - r, y - r, r * 2, r * 2); }
+  // Turning: a slow spin with a gentle tilt, paused while someone is pointing at it, dragging it or reading a card.
+  // A drag leaves some spin behind, which settles back to the slow turn a couple of seconds after they let go.
+  const PITCH0 = -.42, AUTO = .00016;
+  let W = 0, H = 0, dpr = 1, yaw = .7, pitch = PITCH0, zoom = 1, spin = 0, idleAt = 0, mode = "A", hover = -1, sel = -1, dirty = true, visible = false, last = 0;
   readCol();
   new MutationObserver(readCol).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   function size() { const b = box.getBoundingClientRect(); dpr = Math.min(window.devicePixelRatio || 1, 2); W = b.width; H = b.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); dirty = true; }
   const scr = new Array(nodes.length);
-  function project() {
-    const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch), S = Math.min(W * (W < 600 ? .4 : .34), H * .44) * zoom, D = 3.4;
-    for (let i = 0; i < nodes.length; i++) {
-      const [x0, y0, z0] = nodes[i].p, x = x0 * cy - z0 * sy, z = x0 * sy + z0 * cy, y = y0 * cp - z * sp, z2 = y0 * sp + z * cp, f = D / (D + z2);
-      scr[i] = [W / 2 + x * f * S, H / 2 - y * f * S, z2, f];
-    }
+  let PJ = [1, 0, 1, 0, 1];
+  function pj(p) {
+    const [cy, sy, cp, sp, S] = PJ, D = 3.4, x = p[0] * cy - p[2] * sy, z = p[0] * sy + p[2] * cy, y = p[1] * cp - z * sp, z2 = p[1] * sp + z * cp, f = D / (D + z2);
+    return [W / 2 + x * f * S, H / 2 - y * f * S, z2, f];
   }
+  function project() {
+    PJ = [Math.cos(yaw), Math.sin(yaw), Math.cos(pitch), Math.sin(pitch), Math.min(W * (W < 600 ? .44 : .38), H * .47) * zoom];
+    for (let i = 0; i < nodes.length; i++) scr[i] = pj(nodes[i].p);
+  }
+  // Each line bends a little to one side, so the lines out of Ferrow read as one swirl and each agent's shoppers fan out.
+  function bendOf(a, b, k) {
+    const d = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2], len = Math.hypot(...d);
+    let q = cross(d, m); if (Math.hypot(...q) < 1e-5) q = cross(d, [0, 1, 0]); if (Math.hypot(...q) < 1e-5) q = cross(d, [1, 0, 0]);
+    const ql = Math.hypot(...q);
+    return [m[0] + q[0] / ql * len * k, m[1] + q[1] / ql * len * k, m[2] + q[2] / ql * len * k];
+  }
+  const bez = (a, c, b, t) => { const u = 1 - t; return [u * u * a[0] + 2 * u * t * c[0] + t * t * b[0], u * u * a[1] + 2 * u * t * c[1] + t * t * b[1], u * u * a[2] + 2 * u * t * c[2] + t * t * b[2]]; };
+  const BEND0 = .22, BEND1 = .18, O = [0, 0, 0];
   function edges() {
     const out = [], si = SI[mode];
     TEAM.forEach((_, i) => out.push([0, 1 + i, col.ink3, .5, false]));
-    for (const [k] of AG) { const s = stateOf(k, mode); if (s !== "none") out.push([0, agentIx[k], s === "off" ? col.accent : col.ink2, s === "off" ? .55 : .45, s === "off"]); }
+    for (const [k, , f] of AG) { const s = stateOf(k, mode); if (s !== "none") out.push([0, agentIx[k], s === "off" ? col.accent : f != null ? col.fam[f] : col.ink2, s === "off" ? .55 : .5, s === "off"]); }
     people.forEach((r, j) => { const s = r[si]; if (!s) return; const src = SCENE.routes[s[0]][3]; out.push([agentIx[src], shopIx[j], col.fam[SCENE.routes[s[0]][2]], s[2] ? .55 : .3, false, j]); });
     return out;
   }
-  function draw() {
+
+  // ---- pulses. Each pulse runs from Ferrow out to an agent and on to one shopper that agent reached first, so the
+  // busiest routes carry the most traffic. A pulse that reaches a buyer, or someone who seriously considered the Arc,
+  // sets off a ring. In the weak-rating market the pulses towards the agents that dropped Ferrow die out halfway.
+  const pulses = [], bursts = [], heat = new Float32Array(nodes.length), SPEED = .00055;
+  let reach = {}, spawnAcc = 0;
+  function indexReach() {
+    const si = SI[mode]; reach = {};
+    people.forEach((r, j) => { const s = r[si]; if (s) (reach[SCENE.routes[s[0]][3]] ||= []).push(j); });
+  }
+  indexReach();
+  function spawn(t) {
+    const si = SI[mode], pool = []; let tot = 0;
+    for (const [k] of AG) {
+      const st = stateOf(k, mode), js = reach[k], w = st === "off" ? 1.1 : js && js.length ? Math.pow(js.length, .75) : 0;
+      if (w) { pool.push([k, w, st === "off"]); tot += w; }
+    }
+    if (!tot) return;
+    let r = Math.random() * tot, pick = pool[pool.length - 1];
+    for (const p of pool) if ((r -= p[1]) <= 0) { pick = p; break; }
+    const [k, , fizz] = pick, ai = agentIx[k], A = nodes[ai].p, c0 = bendOf(O, A, BEND0), d0 = Math.hypot(...A) / SPEED;
+    heat[0] = Math.min(1, heat[0] + .2);
+    if (fizz) { pulses.push({ ai, j: -1, c: col.accent, t0: t, c0, d0, d1: 0, fizz: true }); return; }
+    const js = reach[k]; let j = js[Math.floor(Math.random() * js.length)];
+    // Buyers come up more often than their numbers alone, so their rings get seen
+    if (Math.random() < .3) { const b = js.filter(x => people[x][si][3] >= 0); if (b.length) j = b[Math.floor(Math.random() * b.length)]; }
+    const s = people[j][si], B = nodes[shopIx[j]].p;
+    pulses.push({ ai, j, c: col.fam[SCENE.routes[s[0]][2]], t0: t, c0, d0, d1: Math.hypot(B[0] - A[0], B[1] - A[1], B[2] - A[2]) / SPEED + 120, fizz: false, buy: s[3] >= 0, con: !!s[2] });
+  }
+  function pulseAt(P, e) {
+    const A = nodes[P.ai].p;
+    if (P.fizz || e <= P.d0) return bez(O, P.c0, A, Math.min(P.fizz ? .55 : 1, Math.max(0, e / P.d0)));
+    const B = nodes[shopIx[P.j]].p; return bez(A, bendOf(A, B, BEND1), B, Math.min(1, (e - P.d0) / P.d1));
+  }
+  function tick(t, dt) {
+    if (reduce) return;
+    if (!visible) { pulses.length = bursts.length = 0; return; }
+    spawnAcc += dt * (W < 600 ? .014 : .024);
+    while (spawnAcc >= 1) { spawnAcc--; spawn(t); }
+    for (let i = pulses.length - 1; i >= 0; i--) {
+      const P = pulses[i], e = t - P.t0, e0 = P.fizz ? P.d0 * .55 : P.d0;
+      if (!P.passed && e >= e0) { P.passed = true; if (P.fizz) bursts.push({ p: bez(O, P.c0, nodes[P.ai].p, .55), c: col.accent, t0: t, r: 9 }); else heat[P.ai] = 1; }
+      if (P.fizz ? e > e0 + 420 : e >= P.d0 + P.d1) {
+        if (!P.fizz) { heat[shopIx[P.j]] = 1; if (P.buy || P.con) bursts.push({ n: shopIx[P.j], c: P.c, t0: t, r: P.buy ? 26 : 12 }); }
+        pulses.splice(i, 1);
+      }
+    }
+    for (let i = bursts.length - 1; i >= 0; i--) if (t - bursts[i].t0 > 1000) bursts.splice(i, 1);
+    for (let i = 0; i < heat.length; i++) if (heat[i] > 0) heat[i] = Math.max(0, heat[i] - dt / 700);
+  }
+
+  function draw(t = performance.now()) {
     project();
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
-    const si = SI[mode], E = edges(), focus = sel >= 0 ? sel : -1;
-    const near = (z) => Math.max(.25, Math.min(1, 1.1 - z * .45));
-    for (const [a, b, c, al, dash, j] of E) {
-      const A = scr[a], B = scr[b];
-      let alpha = al * near((A[2] + B[2]) / 2);
-      if (focus >= 0) alpha *= (a === focus || b === focus) ? 2 : .25;
-      ctx.globalAlpha = Math.min(1, alpha); ctx.strokeStyle = c; ctx.lineWidth = .8; ctx.setLineDash(dash ? [3, 3] : []);
-      ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.lineTo(B[0], B[1]); ctx.stroke();
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H); ctx.globalCompositeOperation = "source-over";
+    const si = SI[mode], E = edges(), focus = sel >= 0 ? sel : -1, live = !reduce;
+    const near = z => Math.max(.25, Math.min(1, 1.1 - z * .45));
+    const fAgent = focus >= 0 && nodes[focus].t === "agent" ? focus : -1, fShop = focus >= 0 && nodes[focus].t === "shopper" ? focus : -1;
+    const routeOf = j => { const s = people[j][si]; return s ? agentIx[SCENE.routes[s[0]][3]] : -1; };
+    // The outer shell: shoppers who never came across Ferrow, as faint stars
+    ctx.fillStyle = col.nothing;
+    for (let j = 0; j < people.length; j++) {
+      if (people[j][si]) continue;
+      const i = shopIx[j], [x, y, z, f] = scr[i];
+      ctx.globalAlpha = .85 * near(z) * (live ? .7 + .3 * Math.sin(t * .0012 + nodes[i].dl) : 1);
+      ctx.beginPath(); ctx.arc(x, y, 1.7 * f, 0, 7); ctx.fill();
+    }
+    if (additive) ctx.globalCompositeOperation = "lighter";
+    ctx.lineCap = "round";
+    for (const [a, b, c, al, dash] of E) {
+      const A = scr[a], B = scr[b], k = a === 0 && nodes[b].t === "agent" ? BEND0 : nodes[b].t === "shopper" ? BEND1 : 0;
+      let alpha = al * near((A[2] + B[2]) / 2) * (additive ? .6 : 1);
+      if (focus >= 0) alpha *= (a === focus || b === focus) ? 2.2 : .2;
+      ctx.globalAlpha = Math.min(1, alpha); ctx.lineWidth = a === 0 ? 1.1 : .7; ctx.setLineDash(dash ? [3, 4] : []);
+      if (a === 0 && !dash && nodes[b].t === "agent") { const g = ctx.createLinearGradient(A[0], A[1], B[0], B[1]); g.addColorStop(0, col.accent); g.addColorStop(1, c); ctx.strokeStyle = g; }
+      else ctx.strokeStyle = c;
+      ctx.beginPath(); ctx.moveTo(A[0], A[1]);
+      if (k) { const C = pj(bendOf(nodes[a].p, nodes[b].p, k)); ctx.quadraticCurveTo(C[0], C[1], B[0], B[1]); } else ctx.lineTo(B[0], B[1]);
+      ctx.stroke();
     }
     ctx.setLineDash([]);
     const idx = nodes.map((_, i) => i).sort((a, b) => scr[b][2] - scr[a][2]);
     const labels = [];
     for (const i of idx) {
-      const n = nodes[i], [x, y, z, f] = scr[i], dep = near(z);
+      const n = nodes[i], [x, y, z, f] = scr[i], dep = near(z), h = live ? heat[i] : 0;
       if (n.t === "shopper") {
         const s = people[n.j][si];
-        if (!s) { ctx.globalAlpha = .85 * dep; ctx.fillStyle = col.nothing; ctx.beginPath(); ctx.arc(x, y, 1.8 * f, 0, 7); ctx.fill(); }
-        else {
-          const c = col.fam[SCENE.routes[s[0]][2]], bought = s[3] >= 0;
-          ctx.globalAlpha = dep; ctx.fillStyle = c; ctx.beginPath(); ctx.arc(x, y, (bought ? 4.2 : s[2] ? 3 : 2.1) * f, 0, 7); ctx.fill();
-          if (bought) { ctx.strokeStyle = col.ink; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.arc(x, y, 7 * f, 0, 7); ctx.stroke(); labels.push([x, y - 11, people[n.j][1].split(" ")[0] + " bought the Arc", 600, col.ink]); }
-        }
-        if (i === hover || i === sel) { ctx.globalAlpha = 1; ctx.strokeStyle = col.ink; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(x, y, 6 * f, 0, 7); ctx.stroke(); }
+        if (!s) continue;
+        const dim = fAgent >= 0 && routeOf(n.j) !== fAgent ? .3 : 1;
+        const c = col.fam[SCENE.routes[s[0]][2]], bought = s[3] >= 0, br = live && bought ? 1 + .16 * Math.sin(t * .0024 + n.dl) : 1;
+        glow(c, x, y, (bought ? 22 : s[2] ? 12 : 7.5) * f * br * (1 + h * .7), ((bought ? .7 : .42) * dep + h * .55) * dim, false);
+        glow(c, x, y, (bought ? 6.5 : s[2] ? 4.6 : 3.3) * f, dep * dim, true);
+        if (bought) { ctx.globalAlpha = .85 * dim; ctx.strokeStyle = col.ink; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(x, y, 9 * f * br, 0, 7); ctx.stroke(); labels.push([x, y - 13, people[n.j][1].split(" ")[0] + " bought the Arc", 600, col.ink, false, false, z, false, 1]); }
       } else if (n.t === "agent") {
-        const st = stateOf(n.k, mode), c = n.f != null ? col.fam[n.f] : col.ink3;
-        ctx.globalAlpha = Math.max(.5, dep);
-        if (st === "on") { ctx.fillStyle = c; ctx.shadowColor = c; ctx.shadowBlur = reduce ? 0 : 10; ctx.beginPath(); ctx.arc(x, y, 5.5 * f, 0, 7); ctx.fill(); ctx.shadowBlur = 0; }
-        else if (st === "off") { ctx.strokeStyle = col.accent; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.arc(x, y, 5.5 * f, 0, 7); ctx.stroke(); }
-        else { ctx.fillStyle = col.nothing; ctx.beginPath(); ctx.arc(x, y, 4.5 * f, 0, 7); ctx.fill(); }
-        if (i === hover || i === sel) { ctx.strokeStyle = col.ink; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(x, y, 9 * f, 0, 7); ctx.stroke(); }
-        labels.push([x, y - 11 * f, n.l, 500, st === "none" ? col.ink3 : st === "off" ? col.accent : col.ink, st === "off", false, z, i === hover || i === sel]);
+        const st = stateOf(n.k, mode), c = n.f != null ? col.fam[n.f] : col.ink2, a = Math.max(.5, dep) * (fAgent >= 0 && fAgent !== i ? .45 : 1);
+        if (st === "on") { glow(c, x, y, (24 + h * 16) * f, .45 * a + h * .45, false); glow(c, x, y, 9 * f, a, true); }
+        else if (st === "off") { glow(col.accent, x, y, 18 * f, .22 * a, false); ctx.globalAlpha = a; ctx.strokeStyle = col.accent; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.arc(x, y, 5.5 * f, 0, 7); ctx.stroke(); }
+        else { ctx.globalAlpha = a * .9; ctx.fillStyle = col.nothing; ctx.beginPath(); ctx.arc(x, y, 4.5 * f, 0, 7); ctx.fill(); }
+        labels.push([x, y - 12 * f, n.l, 500, st === "none" ? col.ink3 : st === "off" ? col.accent : col.ink, st === "off", false, z, i === hover || i === sel, st === "none" ? 3 : 2]);
       } else if (n.t === "team") {
-        ctx.globalAlpha = 1; ctx.fillStyle = col.ink2; ctx.beginPath(); ctx.arc(x, y, 3.5 * f, 0, 7); ctx.fill();
-        if (i === hover || i === sel) labels.push([x, y - 9, TEAM[n.i][0], 500, col.ink]);
+        glow(col.ink2, x, y, 10 * f, .4, false); glow(col.ink2, x, y, 3.6 * f, .9, true);
+        if (i === hover || i === sel) labels.push([x, y - 9, TEAM[n.i][0], 500, col.ink, false, false, z, true, 0]);
       } else {
-        ctx.globalAlpha = 1; ctx.fillStyle = col.accent; ctx.shadowColor = col.accent; ctx.shadowBlur = reduce ? 0 : 18; ctx.beginPath(); ctx.arc(x, y, 9 * f, 0, 7); ctx.fill(); ctx.shadowBlur = 0;
-        labels.push([x, y + 20 * f, mode === "B" ? "Ferrow Arc, £115" : "Ferrow Arc, £105", 700, col.ink]);
+        const hb = live ? 1 + .05 * Math.sin(t * .0028) : 1;
+        glow(col.accent, x, y, 80 * f * hb, .38 + h * .12, false);
+        glow(col.accent, x, y, 34 * f * hb * (1 + h * .15), .75 + h * .2, false);
+        glow(col.accent, x, y, 17 * f, 1, true);
+        labels.push([x, y + 22 * f, mode === "B" ? "Ferrow Arc, £115" : "Ferrow Arc, £105", 700, col.ink, false, false, z, false, 0]);
       }
     }
-    // riding-type labels float just outside the shell
-    const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch), S = Math.min(W * (W < 600 ? .4 : .34), H * .44) * zoom;
-    segDir.forEach((d, s) => {
-      const p = d.map(v => v * 1.14), x = p[0] * cy - p[2] * sy, z = p[0] * sy + p[2] * cy, y = p[1] * cp - z * sp, z2 = p[1] * sp + z * cp, f = 3.4 / (3.4 + z2);
-      if (z2 < .4) labels.push([W / 2 + x * f * S, H / 2 - y * f * S, `${SEGL[s]} ${segN[s]}`, 400, col.ink3, false, true]);
-    });
+    if (live) {
+      for (const P of pulses) {
+        const e = t - P.t0, e0 = P.fizz ? P.d0 * .55 : Infinity, fade = e > e0 ? Math.max(0, 1 - (e - e0) / 420) : 1;
+        const fa = fShop >= 0 ? (P.j >= 0 && shopIx[P.j] === fShop ? 1 : .12) : fAgent >= 0 ? (P.ai === fAgent ? 1 : .12) : 1;
+        for (let s = 0; s < 8; s++) {
+          const es = Math.min(e, e0) - s * 24; if (s && es <= 0) break;
+          const q = pj(pulseAt(P, Math.max(0, es))), r = (s ? 6.5 - s * .6 : 9.5) * q[3], al = (s ? .6 * (1 - s / 8) : 1) * fade * fa * Math.max(.5, near(q[2]));
+          glow(P.c, q[0], q[1], r, al, !s);
+        }
+      }
+      for (const B of bursts) {
+        const k = (t - B.t0) / 1000, q = B.n != null ? scr[B.n] : pj(B.p), e = ease(Math.min(1, k * 1.25));
+        if (B.n != null && fAgent >= 0 && routeOf(nodes[B.n].j) !== fAgent) continue;
+        glow(B.c, q[0], q[1], (6 + B.r * .6 * e) * q[3], .5 * (1 - k), false);
+        ctx.globalAlpha = .85 * (1 - k); ctx.strokeStyle = B.c; ctx.lineWidth = 1.6 * (1 - k) + .3;
+        ctx.beginPath(); ctx.arc(q[0], q[1], (3 + B.r * e) * q[3], 0, 7); ctx.stroke();
+      }
+    }
+    ctx.globalCompositeOperation = "source-over";
+    for (const i of [hover, sel]) {
+      if (i < 0 || !scr[i]) continue;
+      const [x, y, , f] = scr[i], r = nodes[i].t === "shopper" ? 7 : nodes[i].t === "agent" ? 10 : 6;
+      ctx.globalAlpha = 1; ctx.strokeStyle = col.ink; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(x, y, r * f, 0, 7); ctx.stroke();
+    }
     const fam = getComputedStyle(document.body).fontFamily, placed = [];
-    labels.sort((a, b) => (b[8] ? 1 : 0) - (a[8] ? 1 : 0) || (a[7] ?? -9) - (b[7] ?? -9));
+    labels.sort((a, b) => (b[8] ? 1 : 0) - (a[8] ? 1 : 0) || a[9] - b[9] || a[7] - b[7]);
     for (let [x, y, t, wgt, c, strike, mono, z] of labels) {
       ctx.globalAlpha = z != null ? Math.max(.45, Math.min(1, 1.1 - z * .45)) : 1; ctx.font = mono ? `500 10px ${getComputedStyle(document.documentElement).getPropertyValue("--f-mono")}` : `${wgt} ${W < 600 ? 10.5 : 11.5}px ${fam}`;
       const tw = ctx.measureText(mono ? t.toUpperCase() : t).width;
       x = Math.max(tw / 2 + 4, Math.min(W - tw / 2 - 4, x));
-      if (placed.some(([px, py, pw]) => Math.abs(px - x) < (pw + tw) / 2 + 4 && Math.abs(py - y) < 13)) continue;
+      if (placed.some(([px, py, pw]) => Math.abs(px - x) < (pw + tw) / 2 + 4 && Math.abs(py - y) < 15)) continue;
       placed.push([x, y, tw]);
       ctx.textAlign = "center"; ctx.textBaseline = "middle";
       ctx.lineJoin = "round"; ctx.lineWidth = 4; ctx.strokeStyle = col.bg; ctx.strokeText(mono ? t.toUpperCase() : t, x, y);
@@ -1117,7 +1264,7 @@ function mkCard(x, m) {
   cv.addEventListener("pointerdown", e => {
     pts.set(e.pointerId, [e.clientX, e.clientY]);
     if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch0 = Math.hypot(a[0] - b[0], a[1] - b[1]); zoom0 = zoom; }
-    drag = { x: e.clientX, y: e.clientY, yaw, pitch }; moved = false; auto = false;
+    drag = { x: e.clientX, y: e.clientY, yaw, pitch, t: performance.now(), v: 0 }; moved = false; spin = 0; idleAt = Infinity;
     cv.setPointerCapture?.(e.pointerId); cv.classList.add("dragging");
   });
   cv.addEventListener("pointermove", e => {
@@ -1128,12 +1275,15 @@ function mkCard(x, m) {
       if (drag) {
         const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
         if (Math.abs(dx) + Math.abs(dy) > 4) moved = true;
-        yaw = drag.yaw + dx * .008; if (e.pointerType === "mouse") pitch = Math.max(-1.3, Math.min(1.3, drag.pitch + dy * .006));
+        const ny = drag.yaw + dx * .008, now = performance.now();
+        if (now > drag.t) { drag.v = drag.v * .5 + (ny - yaw) / (now - drag.t) * .5; drag.t = now; }
+        yaw = ny; if (e.pointerType === "mouse") pitch = Math.max(-1.3, Math.min(1.3, drag.pitch + dy * .006));
         dirty = true; tip.style.opacity = 0; return;
       }
     }
     const i = hit(e.clientX - b.left, e.clientY - b.top);
     if (i !== hover) { hover = i; dirty = true; }
+    if (e.pointerType === "mouse") idleAt = Math.max(idleAt, performance.now() + 1500);
     if (i < 0) { tip.style.opacity = 0; cv.style.cursor = ""; return; }
     cv.style.cursor = "pointer";
     tip.innerHTML = describe(i); tip.style.left = Math.min(W - 260, e.clientX - b.left + 12) + "px"; tip.style.top = (e.clientY - b.top + 12) + "px"; tip.style.opacity = 1;
@@ -1141,24 +1291,31 @@ function mkCard(x, m) {
   const end = e => {
     const was = pts.has(e.pointerId); pts.delete(e.pointerId); cv.classList.remove("dragging");
     if (was && !moved && e.type === "pointerup") { const b = cv.getBoundingClientRect(); select(hit(e.clientX - b.left, e.clientY - b.top)); }
-    if (!pts.size) drag = null;
+    if (!pts.size) { if (drag && moved && !reduce && performance.now() - drag.t < 80) spin = Math.max(-.006, Math.min(.006, drag.v)); drag = null; idleAt = performance.now() + 2500; }
   };
   cv.addEventListener("pointerup", end); cv.addEventListener("pointercancel", end);
   cv.addEventListener("mouseleave", () => { hover = -1; tip.style.opacity = 0; dirty = true; });
-  cv.addEventListener("wheel", e => { if (!(e.ctrlKey || e.metaKey)) return; e.preventDefault(); zoom = clampZ(zoom * Math.exp(-e.deltaY * .002)); auto = false; dirty = true; }, { passive: false });
+  cv.addEventListener("wheel", e => { if (!(e.ctrlKey || e.metaKey)) return; e.preventDefault(); zoom = clampZ(zoom * Math.exp(-e.deltaY * .002)); idleAt = performance.now() + 2500; dirty = true; }, { passive: false });
   $("kg-in").addEventListener("click", () => { zoom = clampZ(zoom * 1.25); dirty = true; });
   $("kg-out").addEventListener("click", () => { zoom = clampZ(zoom / 1.25); dirty = true; });
-  $("kg-fit").addEventListener("click", () => { zoom = 1; yaw = .7; pitch = -.42; auto = !reduce; select(-1); });
+  $("kg-fit").addEventListener("click", () => { zoom = 1; yaw = .7; pitch = PITCH0; spin = 0; idleAt = 0; select(-1); });
   $("kg-mk").querySelectorAll("[data-m]").forEach(b => b.addEventListener("click", () => {
     mode = b.dataset.m; $("kg-mk").querySelectorAll("[data-m]").forEach(x => x.setAttribute("aria-pressed", x === b));
-    count(); if (sel >= 0) select(sel); dirty = true;
+    count(); moveTo(mode); indexReach(); pulses.length = bursts.length = 0; if (sel >= 0) select(sel); dirty = true;
   }));
   if ("IntersectionObserver" in window) new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) { dirty = false; draw(); } }).observe(box); else visible = true;
   window.addEventListener("resize", size);
   function loop(t) {
     const dt = Math.min(50, t - (last || t)); last = t;
-    if (visible && auto) { yaw += dt * .00012; dirty = true; }
-    if (visible && dirty) { dirty = false; draw(); }
+    if (visible && !drag) {
+      const free = t > idleAt && sel < 0 && hover < 0, goal = free && !reduce ? AUTO : 0;
+      spin += (goal - spin) * (1 - Math.exp(-dt / (free ? 1200 : 450)));
+      if (Math.abs(spin) > 1e-7) { yaw += spin * dt; dirty = true; }
+      if (free && !reduce) { const pg = PITCH0 + Math.sin(t * .00021) * .16; pitch += (pg - pitch) * (1 - Math.exp(-dt / 1500)); dirty = true; }
+    }
+    if (visible && step(t)) dirty = true;
+    tick(t, dt);
+    if (visible && (dirty || !reduce)) { dirty = false; draw(t); }
     requestAnimationFrame(loop);
   }
   size(); count(); requestAnimationFrame(loop);
