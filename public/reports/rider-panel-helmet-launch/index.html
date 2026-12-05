@@ -1034,8 +1034,8 @@ function mkCard(x, m) {
     dirty = true;
   }
   function glow(c, x, y, r, a, core) { const s = SPR[c]; if (!s || a <= .01 || r <= .2) return; ctx.globalAlpha = Math.min(1, a); ctx.drawImage(core ? s.core : s.halo, x - r, y - r, r * 2, r * 2); }
-  // Turning: a slow spin with a gentle tilt, paused while someone is pointing at it, dragging it or reading a card.
-  // A drag leaves some spin behind, which settles back to the slow turn a couple of seconds after they let go.
+  // Turning: a slow, steady spin with a gentle tilt that keeps going while someone points at it or reads a card.
+  // A drag takes over, and a throw settles back into the slow turn.
   const PITCH0 = -.42, AUTO = .00016;
   let W = 0, H = 0, dpr = 1, yaw = .7, pitch = PITCH0, zoom = 1, spin = 0, idleAt = 0, mode = "A", hover = -1, sel = -1, dirty = true, visible = false, last = 0;
   readCol();
@@ -1258,6 +1258,18 @@ function mkCard(x, m) {
     card.querySelector(".x").addEventListener("click", () => select(-1));
     card.querySelector("[data-sid]")?.addEventListener("click", e => openShopper(e.target.dataset.sid));
   }
+  // The graph keeps turning under a still mouse, so a hovered dot stays picked until the mouse moves again, with its
+  // ring and tooltip riding along with it.
+  function hoverAt(cx, cy) {
+    if (hover >= 0 && scr[hover] && Math.hypot(scr[hover][0] - cx, scr[hover][1] - cy) < 22) return hover;
+    return hit(cx, cy);
+  }
+  const placeTip = i => { tip.style.left = Math.max(0, Math.min(W - 260, scr[i][0] + 14)) + "px"; tip.style.top = Math.min(H - 64, scr[i][1] + 14) + "px"; };
+  function setHover(i) {
+    if (i !== hover) { hover = i; dirty = true; if (i >= 0) tip.innerHTML = describe(i); }
+    if (i < 0) { tip.style.opacity = 0; cv.style.cursor = ""; return; }
+    cv.style.cursor = "pointer"; placeTip(i); tip.style.opacity = 1;
+  }
   const pts = new Map();
   let drag = null, moved = false, pinch0 = 0, zoom0 = 1;
   const clampZ = z => Math.max(.6, Math.min(3.5, z));
@@ -1281,41 +1293,39 @@ function mkCard(x, m) {
         dirty = true; tip.style.opacity = 0; return;
       }
     }
-    const i = hit(e.clientX - b.left, e.clientY - b.top);
-    if (i !== hover) { hover = i; dirty = true; }
-    if (e.pointerType === "mouse") idleAt = Math.max(idleAt, performance.now() + 1500);
-    if (i < 0) { tip.style.opacity = 0; cv.style.cursor = ""; return; }
-    cv.style.cursor = "pointer";
-    tip.innerHTML = describe(i); tip.style.left = Math.min(W - 260, e.clientX - b.left + 12) + "px"; tip.style.top = (e.clientY - b.top + 12) + "px"; tip.style.opacity = 1;
+    setHover(hoverAt(e.clientX - b.left, e.clientY - b.top));
   });
   const end = e => {
     const was = pts.has(e.pointerId); pts.delete(e.pointerId); cv.classList.remove("dragging");
-    if (was && !moved && e.type === "pointerup") { const b = cv.getBoundingClientRect(); select(hit(e.clientX - b.left, e.clientY - b.top)); }
+    // When a pinch ends with one finger still down, carry on turning from where that finger is now
+    if (pts.size === 1 && drag) { const [x, y] = [...pts.values()][0]; drag = { x, y, yaw, pitch, t: performance.now(), v: 0 }; moved = true; cv.classList.add("dragging"); }
+    if (was && !moved && e.type === "pointerup") { const b = cv.getBoundingClientRect(); const cx = e.clientX - b.left, cy = e.clientY - b.top; select(e.pointerType === "mouse" && hover >= 0 && Math.hypot(scr[hover][0] - cx, scr[hover][1] - cy) < 30 ? hover : hit(cx, cy)); }
     if (!pts.size) { if (drag && moved && !reduce && performance.now() - drag.t < 80) spin = Math.max(-.006, Math.min(.006, drag.v)); drag = null; idleAt = performance.now() + 2500; }
   };
   cv.addEventListener("pointerup", end); cv.addEventListener("pointercancel", end);
-  cv.addEventListener("mouseleave", () => { hover = -1; tip.style.opacity = 0; dirty = true; });
-  cv.addEventListener("wheel", e => { if (!(e.ctrlKey || e.metaKey)) return; e.preventDefault(); zoom = clampZ(zoom * Math.exp(-e.deltaY * .002)); idleAt = performance.now() + 2500; dirty = true; }, { passive: false });
+  cv.addEventListener("mouseleave", () => { hover = -1; tip.style.opacity = 0; cv.style.cursor = ""; dirty = true; });
+  cv.addEventListener("wheel", e => { if (!(e.ctrlKey || e.metaKey)) return; e.preventDefault(); zoom = clampZ(zoom * Math.exp(-e.deltaY * .002)); dirty = true; }, { passive: false });
   $("kg-in").addEventListener("click", () => { zoom = clampZ(zoom * 1.25); dirty = true; });
   $("kg-out").addEventListener("click", () => { zoom = clampZ(zoom / 1.25); dirty = true; });
   $("kg-fit").addEventListener("click", () => { zoom = 1; yaw = .7; pitch = PITCH0; spin = 0; idleAt = 0; select(-1); });
   $("kg-mk").querySelectorAll("[data-m]").forEach(b => b.addEventListener("click", () => {
     mode = b.dataset.m; $("kg-mk").querySelectorAll("[data-m]").forEach(x => x.setAttribute("aria-pressed", x === b));
-    count(); moveTo(mode); indexReach(); pulses.length = bursts.length = 0; if (sel >= 0) select(sel); dirty = true;
+    count(); moveTo(mode); indexReach(); pulses.length = bursts.length = 0; if (sel >= 0) select(sel); if (hover >= 0) tip.innerHTML = describe(hover); dirty = true;
   }));
   if ("IntersectionObserver" in window) new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) { dirty = false; draw(); } }).observe(box); else visible = true;
   window.addEventListener("resize", size);
   function loop(t) {
     const dt = Math.min(50, t - (last || t)); last = t;
     if (visible && !drag) {
-      const free = t > idleAt && sel < 0 && hover < 0, goal = free && !reduce ? AUTO : 0;
-      spin += (goal - spin) * (1 - Math.exp(-dt / (free ? 1200 : 450)));
+      const free = t > idleAt;
+      spin += ((reduce ? 0 : AUTO) - spin) * (1 - Math.exp(-dt / 1200));
       if (Math.abs(spin) > 1e-7) { yaw += spin * dt; dirty = true; }
       if (free && !reduce) { const pg = PITCH0 + Math.sin(t * .00021) * .16; pitch += (pg - pitch) * (1 - Math.exp(-dt / 1500)); dirty = true; }
     }
     if (visible && step(t)) dirty = true;
     tick(t, dt);
     if (visible && (dirty || !reduce)) { dirty = false; draw(t); }
+    if (visible && hover >= 0 && !drag) placeTip(hover);
     requestAnimationFrame(loop);
   }
   size(); count(); requestAnimationFrame(loop);
