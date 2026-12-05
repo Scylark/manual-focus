@@ -1774,5 +1774,53 @@
     "score": null,
     "decision": "published-on-demand",
     "slug": "rider-panel-market-response-helmet-launch"
+  },
+  {
+    "run_date": "2026-12-04",
+    "story": "Instagram makes unlabelled realistic AI content ineligible for recommendations to new audiences from 2 December 2026, with profile-wide loss for repeat offenders, and adds photorealistic images to the disclosure rule",
+    "primary_source": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content",
+    "score": 7,
+    "decision": "published",
+    "slug": "instagram-ai-label-rule-brand-social-teams"
+  },
+  {
+    "run_date": "2026-12-04",
+    "story": "Adobe reports US Cyber Monday 2026 AI traffic to retail sites up 91% and converting 72% better than non-AI traffic (1 December), outside the 48-hour window and a theme covered four times since September",
+    "primary_source": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-04",
+    "story": "NIQ and Similarweb launch Agentic Commerce Measurement linking AI product recommendations to sales across 90+ US e-retailers (2 December), US only",
+    "primary_source": "https://www.businesswire.com/news/home/20261202683257/en/NIQ-and-Similarweb-Launch-Agentic-Commerce-Measurement-Linking-AI-Product-Recommendations-to-Online-Sales",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-04",
+    "story": "Google aggregator and supplier features can appear in AI Mode and AI Overviews (Search Central update 3 to 4 December), EEA only",
+    "primary_source": "https://developers.google.com/search/updates",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-04",
+    "story": "Comparison Shopping Services to control the Google Shopping ads carousel in the EEA from 7 December, UK excluded (SER 3 December, advertiser email only, no Google URL)",
+    "primary_source": "https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html",
+    "score": 4,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-04",
+    "story": "Google corrects its robots.txt specification docs on 429, 5xx and DNS error handling, crawler behaviour unchanged (3 December)",
+    "primary_source": "https://developers.google.com/crawling/docs/changelog",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
   }
 ]

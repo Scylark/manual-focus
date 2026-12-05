@@ -1,0 +1,55 @@
+JAMES: [thoughtfully] If your brand posted an AI-made product shot on Instagram this week and didn't label it, people who don't already follow you have probably stopped seeing it. Instagram changed the rule on Wednesday. This is Manual Focus, I'm James Vickers, and Hannah's with me to go through what the rule says and what it leaves out.
+
+HANNAH: Morning, James. It's a short announcement with a long tail for brand teams.
+
+JAMES: So what did Instagram actually say?
+
+HANNAH: It went out on Instagram's creators blog on the second of December, and Meta updated its Transparency Center page the same day. Starting that day, realistic AI content without an AI label can't be recommended to new audiences. It stays visible to your existing followers, but it drops out of the recommendations that reach everyone else, until you add the label.
+
+JAMES: And what counts as realistic?
+
+HANNAH: Instagram's test is whether someone could reasonably mistake it for a real photo, video or audio recording. The post says creators must now also disclose photorealistic images, alongside video and realistic-sounding audio. Cartoons, animation and minor edits like filters or colour correction don't need a label.
+
+JAMES: [dryly] So the illustrated Christmas campaign is fine, and the AI lifestyle shot of a jacket on a hillside isn't.
+
+HANNAH: That's how I read it. And the part brand teams should notice is the profile rule. If an account keeps posting unlabelled realistic AI content, Instagram can make the whole profile ineligible for recommendations, not just the posts.
+
+JAMES: That's the bit that would worry me. One freelancer who swaps a background and forgets to say so, a dozen times over a busy month, and the whole account stops reaching new people.
+
+HANNAH: And Meta can catch it even when the team forgets. Since twenty twenty-four Instagram has labelled content from metadata that some AI tools write into the file, using two industry metadata standards. Now there's an AI notice in the Instagram and Edits apps before you publish, showing whether the file carries those signals and, where it can tell, which tool added them.
+
+JAMES: Here's the question every social lead will ask. If we label everything, do we lose reach anyway?
+
+HANNAH: Instagram says no. Its words are that it does not penalise content on the basis of an AI label. TechCrunch reported the same for Facebook Pages that apply the label themselves. What Meta hasn't published is any data on how audiences react to labelled posts, so that part you'd have to watch in your own numbers.
+
+JAMES: [thoughtfully] Then our view is simple. Label every photorealistic image, video or voice that AI made or materially changed, by default, from this week. The label costs you nothing in reach on Instagram's own account, and skipping it puts the whole profile at risk. Whether you want AI imagery on the brand at all is a separate creative call, and we wrote about that in the piece on when not to use AI in marketing.
+
+HANNAH: There's also a new camera capture label, for posts and reels Instagram can confirm came from its own camera with minimal editing. Instagram's careful to say that not having it doesn't mark you as AI and doesn't affect reach.
+
+JAMES: Good. So what do you hand over? Get AI on this. First, the audit of what's already booked for December and January.
+
+HANNAH: Give it your content calendar export, with the asset file names and a note of how each one was made, and it hands back every post that needs a label, sorted by publish date, with anything it couldn't classify flagged for a person to check.
+
+JAMES: Second, the labelling rule itself.
+
+HANNAH: Give it Meta's published tests and the list of AI tools your team uses, and it drafts a one-page rule, what counts as a material edit for your brand and who applies the label, ready for the head of brand to sign off. The sign-off stays with a person.
+
+JAMES: And third, the creator briefs.
+
+HANNAH: Give it your current creator and agency brief template, and it adds a clause requiring the AI label on realistic AI content in partnership posts, plus a short explainer the creator can read in a minute. The prompts are in the show notes.
+
+JAMES: So, what don't we know?
+
+HANNAH: The biggest gap is paid media. The announcement and the Transparency Center page talk about organic content, and the only ad rules Meta names there are for political and social issue ads. So partnership ads and boosted posts with AI imagery are an open question. Instagram also doesn't say how many unlabelled posts count as repeatedly, and it gives no regional limits, so UK accounts should assume it applies to them.
+
+JAMES: And detection?
+
+HANNAH: Meta hasn't said how it spots AI content that carries no metadata, or how fast a review gets decided if it flags a real photo by mistake. Which is why I'd keep a simple log of how each asset was made.
+
+JAMES: [calmly] So the takeaway is this. Label realistic AI work by default, check every brand account's profile status weekly through January, and put the rule in your creator briefs. The full article, with the decision grid for which posts need a label, is on manual-focus dot co dot uk.
+
+HANNAH: And keep that log of how each asset was made. It's the cheapest part of the whole job.
+
+JAMES: If you'd rather the next episode found you, follow Manual Focus wherever you get your podcasts, Apple, Spotify or anywhere else. And if you want an AI labelling policy your agencies and creators will actually follow, book a free working session with us at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Go and check those profile statuses.
