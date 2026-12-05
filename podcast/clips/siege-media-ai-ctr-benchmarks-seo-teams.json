@@ -1,0 +1,33 @@
+{
+  "slug": "siege-media-ai-ctr-benchmarks-seo-teams",
+  "title": "What Siege Media's AI click benchmarks mean for SEO teams",
+  "url": "https://manual-focus.co.uk/blog/siege-media-ai-ctr-benchmarks-seo-teams/",
+  "clips": [
+    {
+      "from": "14.1",
+      "to": "17.2",
+      "why": "It opens on a plain statement of the site-wide AI and regular click-through rates, lands the homepage reveal in a quick back-and-forth, and ends on James's clear advice to report AI by page type.",
+      "hook": "Your homepage is dragging down your AI click-through rate.",
+      "youtube": {
+        "title": "Why your homepage drags down your AI click-through rate",
+        "description": "Siege Media's study of 143 sites found AI links beat regular Google results on nine of ten page types. The homepage is the exception, because people searching your brand already click it at over four per cent. James and Hannah explain why AI clicks should be reported by page type.\n\nFull episode and article: https://manual-focus.co.uk/blog/siege-media-ai-ctr-benchmarks-seo-teams/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Your homepage is dragging down your AI click-through rate.\n\nSiege Media looked at 143 sites and found AI links beat regular Google results on nine of ten page types. Site-wide, AI still looks worse, because the homepage drags the average down. People searching your brand click it at over four per cent in normal results.\n\nSo if you report one site-wide AI number to your board, you are mostly reporting the brand search effect. We think you should report AI by page type and stop quoting the site-wide figure.\n\nThe job for AI is simple. Hand it your generative AI report and your standard Performance report, by page, since 18 May. You get back a short table by page type and a list of the types falling furthest behind.\n\nThe podcast voices are AI-generated.\n\nFull episode and article at https://manual-focus.co.uk/blog/siege-media-ai-ctr-benchmarks-seo-teams/",
+      "words": 125,
+      "text": "Site-wide, the median AI click-through rate was one point oh seven per cent, against one point four six for regular results. Compare each page with itself, though, and AI links win on nine of ten page types. Let me guess the tenth. The homepage. The homepage. People searching your brand name click it at over four per cent in normal results, and homepages carry a tenth of AI impressions. On business software homepages, AI click-through rate was about six per cent of the regular rate. Which means anyone reporting one site-wide AI number to their board is reporting the brand search effect. Our view is that you report AI by page type, each against its own regular click-through rate, and stop quoting the site-wide figure."
+    },
+    {
+      "from": "25.1",
+      "to": "26.2",
+      "why": "James names the job and says exactly what to give the AI, and Hannah explains what it does and what comes back, so it stands on its own as a practical task.",
+      "hook": "Give AI your Search Console exports and it builds you an AI click benchmark by page type.",
+      "youtube": {
+        "title": "Use AI to benchmark your AI clicks by page type",
+        "description": "Hannah and James hand a reporting job to AI. Give it your Search Console AI report and standard Performance report by page, and it builds a page-type benchmark against Siege Media's industry medians. You get a short table and the page types falling furthest behind.\n\nFull episode and article: https://manual-focus.co.uk/blog/siege-media-ai-ctr-benchmarks-seo-teams/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Give AI your Search Console exports and it builds you an AI click benchmark by page type.\n\nSearch Console now shows clicks from Google's AI features back to 18 May. One site-wide figure hides the page-by-page picture, so it's worth splitting your own data by page type before the December core update lands.\n\nGive AI two exports by page, the generative AI performance report and the standard Performance report. It sorts every URL into homepage, guide, comparison, product and category, works out AI and regular click-through rate for each group, and sets your numbers against Siege Media's industry medians. What comes back is a short table and a list of the page types furthest behind.\n\nThe voices in the episode are AI-generated. The full prompt is in the show notes.\n\nFull episode and article at https://manual-focus.co.uk/blog/siege-media-ai-ctr-benchmarks-seo-teams/",
+      "words": 78,
+      "text": "Get AI on this. Give it your Search Console AI report and your standard Performance report, by page, since the eighteenth of May, and have it build your own page-type benchmark. It sorts every URL into homepage, guide, comparison, product and category, works out AI and regular click-through rate for each group, and puts your numbers next to Siege's medians for your industry. You get a short table and a list of the page types falling furthest behind."
+    }
+  ]
+}
