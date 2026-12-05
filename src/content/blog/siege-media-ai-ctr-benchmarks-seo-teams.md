@@ -86,7 +86,7 @@ Google has pre-announced a December core update, covered in [our post on the ran
 
 1. **Export six months of AI data by page.** Pull AI and total clicks and impressions by page from the generative AI and Performance reports, from 18 May to today, and save it outside Search Console.
 2. **Group your URLs by type.** Tag pages as homepage, blog or guide, comparison, product or service, and category, using the method in the [site audit and refresh playbook](/lens/ops/site-audit-and-refresh/), then calculate AI CTR and regular CTR for each group.
-3. **Compare each group with your industry row.** Flag page types where AI CTR sits well below Siege's median for your sector, since those pages are cited without earning the click.
+3. **Compare each group with Siege's page-type benchmark.** The industry table above gives site-wide medians, so use Siege's second table, which gives a median for each industry and page type, such as 0.63% for B2B SaaS blogs and guides and 1.82% for e-commerce ones. Flag groups well below the figure for your industry and page type, since those pages are cited without earning the click.
 4. **Check AI clicks before you prune.** Before you rewrite or cut a page that is losing web traffic, check its AI clicks, since 31% of Siege's sites gained AI clicks while web clicks fell.
 5. **Give cited guides a reason to click.** For the ten guides and comparison pages with the most AI impressions, add something an AI summary can't hand over, such as original data, a calculator or a downloadable template.
 
