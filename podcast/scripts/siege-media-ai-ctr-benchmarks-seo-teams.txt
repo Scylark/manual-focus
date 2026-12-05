@@ -48,7 +48,7 @@ HANNAH: Start with the export.
 
 JAMES: Get AI on this. Give it your Search Console AI report and your standard Performance report, by page, since the eighteenth of May, and have it build your own page-type benchmark.
 
-HANNAH: It sorts every URL into homepage, guide, comparison, product and category, works out AI and regular click-through rate for each group, and puts your numbers next to Siege's medians for your industry. You get a short table and a list of the page types falling furthest behind.
+HANNAH: It sorts every URL into homepage, guide, comparison, product and category, works out AI and regular click-through rate for each group, and puts your numbers next to Siege's medians for the same page type in your industry. You get a short table and a list of the page types falling furthest behind.
 
 JAMES: Second, before anyone cuts a page that's losing traffic, get AI to check its AI clicks.
 

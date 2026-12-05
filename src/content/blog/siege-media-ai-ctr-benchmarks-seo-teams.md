@@ -4,9 +4,9 @@ date: 2026-12-05
 tags: ["ai-briefing", "ai", "go-to-market"]
 description: "Siege Media's 143-site study, out on 3 December 2026, found AI features earn 13.6% of Google clicks, and AI links beat regular results on most page types."
 podcast:
-  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/siege-media-ai-ctr-benchmarks-seo-teams.mp3"
-  duration: 436
-  bytes: 5235924
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/siege-media-ai-ctr-benchmarks-seo-teams-20261205064130.mp3"
+  duration: 438
+  bytes: 5254105
   published: 2026-12-05
 faq:
   - question: "What is a good click-through rate for AI Overviews?"
