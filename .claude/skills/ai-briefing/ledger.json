@@ -1822,5 +1822,53 @@
     "score": 4,
     "decision": "skipped-low-impact",
     "slug": null
+  },
+  {
+    "run_date": "2026-12-05",
+    "story": "Siege Media publishes a 143-site Search Console benchmark (updated 3 December 2026), AI features earn 13.6% of the median site's Google clicks, median AI CTR 1.07% vs 1.46% regular, AI beats regular CTR on 9 of 10 page types, AI referrals convert at 1.96x",
+    "primary_source": "https://www.siegemedia.com/research/google-ai-ctr",
+    "score": 7,
+    "decision": "published",
+    "slug": "siege-media-ai-ctr-benchmarks-seo-teams"
+  },
+  {
+    "run_date": "2026-12-05",
+    "story": "Google Ads help page says exact and phrase match keywords are eligible for ads in AI Overviews and AI Mode on direct commercial intent (SER 4 December), UK still not listed for ads within AI answers",
+    "primary_source": "https://support.google.com/google-ads/answer/18826097",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-05",
+    "story": "YouTube Insights replaces Insights Finder with Google AI breakout trends and paid plus organic brand presence beta (3 December 2026), no countries or eligibility given",
+    "primary_source": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-05",
+    "story": "Microsoft to fix Bing AI Mode ad targeting after irrelevant ads (SER 4 December)",
+    "primary_source": "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-05",
+    "story": "Google overhauls the Shopping ads carousel in Europe so comparison shopping services compete for it, EEA only (already scored on 4 December)",
+    "primary_source": "https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html",
+    "score": 4,
+    "decision": "skipped-duplicate",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-05",
+    "story": "Google Merchant Center drafts a shipping policy with AI (SER 4 December)",
+    "primary_source": "https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html",
+    "score": 3,
+    "decision": "skipped-low-impact",
+    "slug": null
   }
 ]
