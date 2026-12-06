@@ -185,7 +185,8 @@ export default function reportChrome() {
           let html = readFileSync(file, 'utf8');
           if (html.includes(`id="${MARK}"`)) continue;
           if (html.includes('</head>')) html = html.replace('</head>', () => `${style}</head>`);
-          else html = html.replace(/<head[^>]*>/, (m) => `${m}${style}`);
+          // Keep <meta charset> first, so the browser finds it in the first 1024 bytes.
+          else html = html.replace(/<head[^>]*>(\s*<meta charset="[^"]*">)?/, (m) => `${m}${style}`);
           if (/<body[^>]*>/.test(html)) html = html.replace(/<body[^>]*>/, (m) => `${m}${before}`);
           else if (html.includes('</head>')) html = html.replace('</head>', () => `</head>${before}`);
           else {
