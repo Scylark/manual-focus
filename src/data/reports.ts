@@ -22,6 +22,15 @@ export interface Report extends MenuItem {
 
 export const reports: Report[] = [
   {
+    href: '/reports/strava-year-in-sport-2026/',
+    title: 'Strava Year in Sport 2026',
+    line: "What Strava's 2026 report means for endurance brands, checked against UK search",
+    name: "What Strava's Year in Sport 2026 means for endurance brands",
+    date: '2026-12-06',
+    figure: '68%',
+    finding: "rise in UK Google searches for strength training over Strava's year. Strava's users logged 50% more strength sessions in the same months.",
+  },
+  {
     href: '/reports/nike-return-to-cycling/',
     title: "Nike's return to cycling",
     line: 'Who runs Nike Cycling and what its 2027 return means for cycling brands',
