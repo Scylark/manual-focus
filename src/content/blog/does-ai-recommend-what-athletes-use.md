@@ -40,7 +40,7 @@ Strava's 2026 Year in Sport report for brands names the ASICS Novablast as the r
 Strava's report draws on activity logged between 1 September 2025 and 30 August 2026. It also uses a survey of 12,019 users in eight countries, including the UK. We took the claims a brand would act on and checked them two ways.
 
 1. AI answers. We asked six engines 40 questions in four categories, three times each, from the UK. That gave 720 answers.
-2. UK Google searches. We pulled monthly searches for 65 terms from Keyword Planner and weekly Google Trends data for 33 of them, across the same twelve months and the twelve before.
+2. UK Google searches. We used Google's two free search tools through DataForSEO, a search data service. Keyword Planner gave monthly searches for 65 terms. Google Trends gave weekly data for 33 of them, across the same twelve months and the twelve before.
 
 We collected no data from Strava. Every Strava figure here is quoted from its published report.
 
@@ -52,8 +52,8 @@ We collected no data from Strava. Every Strava figure here is quoted from its pu
 | adidas grew fastest | Evo SL named in 58% of answers. UK searches up 195% on Google Trends | Holds |
 | Le Col runs the biggest brand club | Named in 54% of cycling kit answers. Rapha in 89% | A big club didn't make Le Col AI's first pick |
 | Activity moved indoors in the heatwaves | 80% of heat answers said train indoors. Indoor cycling searches rose no faster in June and July than all year | Holds in AI, unclear in search |
-| Walks rose 42% | UK searches for "walking" rose 13% on Google Trends. Keyword Planner shows a 29% fall | Holds on Google Trends |
-| Strength became the third biggest sport | Searches for "strength training" rose 68% on Google Trends and 4% on Keyword Planner | Holds in search |
+| Walks rose 42% | UK searches for "walking" rose 13% on Google Trends. Keyword Planner shows a 29% fall | Holds on Google Trends only |
+| Strength became the third biggest sport | Searches for "strength training" rose 68% on Google Trends and 4% on Keyword Planner | Holds in both search tools |
 
 ## Which running shoes does AI recommend?
 
@@ -88,7 +88,7 @@ Strava's survey says half of users have been inspired to buy gear by something t
 
 ## What do UK searches say?
 
-Google's two free search tools disagree on many sport terms. Keyword Planner shows most of our terms falling over Strava's year, while Google Trends shows most of them rising. Our [Strava report](/reports/strava-year-in-sport-2026/#tools) compares the two on 77 terms. We read change over time from Google Trends and monthly volume from Keyword Planner.
+Google shares search data through two free tools. Google Trends shows whether a search is growing, while Keyword Planner, its tool for advertisers, estimates how many searches a term gets each month. They disagree on many sport searches. Between September 2025 and August 2026 Keyword Planner showed most of our terms falling, while Google Trends showed most of them rising. Our [Strava report](/reports/strava-year-in-sport-2026/#tools) compares the two on 77 searches. We read growth from Google Trends and size from Keyword Planner.
 
 | UK search | Searches a month | Google Trends change | Keyword Planner change |
 |---|---|---|---|

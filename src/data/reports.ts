@@ -28,7 +28,7 @@ export const reports: Report[] = [
     name: "What Strava's Year in Sport 2026 means for endurance brands",
     date: '2026-12-06',
     figure: '68%',
-    finding: "rise in UK Google searches for strength training over Strava's year. Strava's users logged 50% more strength sessions in the same months.",
+    finding: "rise in UK Google searches for strength training over the twelve months Strava's report covers. Strava's users logged 50% more strength sessions.",
   },
   {
     href: '/reports/nike-return-to-cycling/',
