@@ -41,6 +41,7 @@ const reportLastmod = new Map([
   [`${SITE}/reports/google-rank-vs-ai/`, '2026-12-01'],
   [`${SITE}/reports/rider-panel-helmet-launch/`, '2026-12-02'],
   [`${SITE}/reports/ai-vs-athletes-2026/`, '2026-12-02'],
+  [`${SITE}/reports/nike-return-to-cycling/`, '2026-12-06'],
 ]);
 
 // lastmod for Lens playbooks (updatedAt ?? publishedAt), keyed by URL.
@@ -74,7 +75,7 @@ export default defineConfig({
     sitemap({
       // Static research reports in public/ aren't Astro pages, so list the
       // indexable ones here.
-      customPages: [`${SITE}/reports/ai-shortlist-indoor-cycling/`, `${SITE}/reports/rider-panel/`, `${SITE}/reports/ai-black-friday-2026/`, `${SITE}/reports/the-gravel-opportunity/`, `${SITE}/reports/ai-shortlist-cycling-helmets/`, `${SITE}/reports/google-rank-vs-ai/`, `${SITE}/reports/rider-panel-helmet-launch/`, `${SITE}/reports/ai-vs-athletes-2026/`],
+      customPages: [`${SITE}/reports/ai-shortlist-indoor-cycling/`, `${SITE}/reports/rider-panel/`, `${SITE}/reports/ai-black-friday-2026/`, `${SITE}/reports/the-gravel-opportunity/`, `${SITE}/reports/ai-shortlist-cycling-helmets/`, `${SITE}/reports/google-rank-vs-ai/`, `${SITE}/reports/rider-panel-helmet-launch/`, `${SITE}/reports/ai-vs-athletes-2026/`, `${SITE}/reports/nike-return-to-cycling/`],
       filter: (page) => !unlistedUrls.has(page),
       serialize(item) {
         const date = blogLastmod.get(item.url) ?? lensLastmod.get(item.url) ?? reportLastmod.get(item.url);
