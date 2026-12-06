@@ -34,11 +34,11 @@ for (const path of ['/rider-panel/method/']) unlistedUrls.add(`${SITE}${path}`);
 
 // Static research reports, from src/data/reports.ts (the same list as the
 // nav's Reports menu and the /reports/ page). Each report's lastmod is its
-// publication date. The /reports/ page takes the newest of them, since it
-// changes when a report is added.
+// last edit date, or its publication date if it hasn't been edited. The
+// /reports/ page takes the newest of them.
 const reportUrls = reports.map((r) => `${SITE}${r.href}`);
 const reportLastmod = new Map([
-  ...reports.map((r) => [`${SITE}${r.href}`, r.date]),
+  ...reports.map((r) => [`${SITE}${r.href}`, r.updated ?? r.date]),
   [`${SITE}/reports/`, reportsUpdated],
 ]);
 
