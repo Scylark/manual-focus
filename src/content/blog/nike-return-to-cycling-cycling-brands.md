@@ -88,7 +88,7 @@ On 25 November Visma confirmed the Nike logo on its 2027 race kit, which Nimbl s
 
 Pon, the Dutch family group behind Cervélo and Cannondale, runs Nike Cycling from Amsterdam. Pon.Bike bought Nimbl, a small Italian shoe and clothing maker, in 2023 ([Bicycle Retailer](https://bicycleretailer.com/industry-news/2023/08/31/ponbike-adds-nimbl-shoe-brand-portfolio)). Nimbl now makes the kit that carries the Swoosh. Poppo Hofsteenge, a Pon strategy executive, lists himself on LinkedIn as chief executive of Nike Cycling and Nimbl since July 2026. Kieran Ronan, at Nike since 1993, has been general manager of Nike Cycling since the same month.
 
-Neither company has said whether the partnership is a licence or a joint venture. The writer and former pro Joe Laverick reads it as a deal that Pon runs under Nike's name ([Joe Laverick](https://www.joelaverick.com/p/nike-is-back-in-the-worldtour-kinda)). Nike has done this before, when Trek made and sold Nike cycling clothing under licence until the end of 2007 ([BikeBiz](https://bikebiz.com/nike-and-trek-to-end-link/)).
+Neither company has said whether the partnership is a licence or a joint venture. The writer and former pro Joe Laverick reads it as a deal that Pon runs under Nike's name ([Joe Laverick](https://www.joelaverick.com/p/nike-is-back-in-the-worldtour-kinda)). Nike has done this before, when Trek made and sold Nike cycling clothing under licence until the end of 2007 ([BikeBiz](https://bikebiz.com/nike-and-trek-to-end-link/)). Our report [How Nike came back to cycling](/reports/nike-return-to-cycling/) traces the people behind the deal and Nike's forty years in the sport.
 
 ## Why is Nike back now?
 
