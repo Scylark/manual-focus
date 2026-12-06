@@ -151,6 +151,15 @@ const organizationSchema = {
     addressCountry: 'GB',
   },
   sameAs: ['https://www.linkedin.com/company/manualfocusuk/'],
+  // Organisation membership of the Institute of AI since Dec 2026. The page
+  // shows "Registered Member", not an Organisation Accreditation, so this is
+  // membership only.
+  memberOf: {
+    '@type': 'ProgramMembership',
+    programName: 'The Institute of AI organisation membership',
+    hostingOrganization: instituteOfAI,
+    url: 'https://theinstituteofai.co.uk/verify/o/manual-focus',
+  },
   founder: {
     '@type': 'Person',
     '@id': jamesId,
