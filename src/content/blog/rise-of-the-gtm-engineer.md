@@ -3,6 +3,11 @@ title: "The rise and rise of the GTM engineer, a guide for marketers"
 date: 2026-12-06
 tags: ["ai", "go-to-market", "marketing-strategy"]
 description: "GTM engineers build the systems that find buyers and book sales meetings. Pave found one at 1.3% of companies by January 2026, up from under 0.1% in 2023."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/rise-of-the-gtm-engineer.mp3"
+  duration: 453
+  bytes: 5441560
+  published: 2026-12-06
 faq:
   - question: "What does a GTM engineer do?"
     answer: "A GTM engineer builds the systems a company uses to find buyers and get them into sales conversations. The work runs from keeping the CRM clean to triggering outreach when a buying signal appears. Bloomberry's study of a year of job ads found automating go-to-market workflows was the most common duty. Clay, the tool named most often in those ads, says it coined the title in 2023."

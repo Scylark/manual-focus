@@ -1,0 +1,71 @@
+JAMES: Three years ago hardly anyone had the job title GTM engineer. Now it pays about a quarter more than RevOps in America, and someone in your marketing team may already do the job without the title. I'm James Vickers, this is Manual Focus, and Hannah's here to separate the data from the hype.
+
+HANNAH: Hi James. There's a lot of both, so we'll be careful.
+
+JAMES: [calmly] Start with the basics. What is a GTM engineer?
+
+HANNAH: GTM is go-to-market, so taking a product to its buyers. A GTM engineer builds the systems that find those buyers and get them into a sales conversation. Apollo describes the job as a loop. A signal comes in, say a target company hires a new head of marketing. The system pulls in data on that company and scores it against your ideal customer, then passes it to a salesperson or starts an email sequence.
+
+JAMES: And the engineer builds the loop.
+
+HANNAH: Builds it and keeps it running. Clay, the data and outreach platform, says it coined the title in twenty twenty-three, and Clay is also the tool named most often in the job ads.
+
+JAMES: So how fast is it actually growing?
+
+HANNAH: Pave, a pay data company with figures from more than nine thousand businesses, has the cleanest numbers. In January twenty twenty-three, less than a tenth of one per cent of them employed a GTM engineer. By January this year it was one point three per cent. Clay's own guide, citing Pave, puts it at three point two per cent by September.
+
+JAMES: [dryly] Fast, then, but still a small number.
+
+HANNAH: Still small. One figure you'll see everywhere needs correcting. Bloomberry, a data company, found job ads up two hundred and five per cent in the first nine months of twenty twenty-five, but that counted RevOps ads as well, and it's often quoted as GTM engineers alone.
+
+JAMES: We pulled some search data of our own too.
+
+HANNAH: Google's Keyword Planner counted eight thousand one hundred US searches for GTM engineer in October, up from one thousand nine hundred a year earlier. In the UK it went from three hundred and ninety to a thousand.
+
+JAMES: Is this RevOps with a new name?
+
+HANNAH: On duties, mostly yes. Bloomberry compared GTM engineer ads with RevOps ads, and nine of the ten most common duties turn up in both. RevOps leans towards forecasting, GTM engineers towards outbound prospecting.
+
+JAMES: So where's the difference?
+
+HANNAH: Skills and pay. SQL and Python each appear in thirty-eight per cent of GTM engineer ads. Pave's US data puts GTM engineers twenty-four point seven per cent above RevOps staff at the same level, and only six point four per cent below software engineers. Employers are paying for an engineering job.
+
+JAMES: [thoughtfully] Which means if your marketing ops person has taught themselves Clay or a tool like it, a recruiter will see a GTM engineer.
+
+HANNAH: Bloomberry also read a hundred LinkedIn profiles of GTM engineers. The commonest route started in sales development, someone who learned Clay or a similar tool to hit quota, and software engineers who moved across were the rarest.
+
+JAMES: Where do companies put them?
+
+HANNAH: Clay's guide says most start inside RevOps, because RevOps already owns the data. Verkada keeps its GTM engineers in the growth team under the chief marketing officer, and Clay says they automated eighty per cent of the sales development reps' workflow, so each rep books eighty to a hundred meetings a month.
+
+JAMES: That's Clay's figure about a Clay customer, so I'd hold it lightly. Whoever builds these systems is choosing which buyers hear from you first and what they're told. Our view at Manual Focus is that marketing should co-own that work with sales, and write down the ideal customer and the core message before anything is automated.
+
+HANNAH: Which is what we said back in October, in the Basics episode on go-to-market automation. The ideal customer profile is the one step that stays entirely with people.
+
+JAMES: And if a list is too long for a person to read, it's too long to send to. One person can now reach thousands of prospects before anyone reads the replies, and in the UK a named work email is still personal data under UK GDPR.
+
+JAMES: So, get AI on this. First job, find out what already runs in your CRM.
+
+HANNAH: Give it an export of the automations from your CRM settings, and it hands back a table of every automation, what triggers it, what it changes, and whose name is on it.
+
+JAMES: Second, write the rules down before anyone builds more.
+
+HANNAH: Give it your ideal customer profile and your brand guidelines, and it drafts a one-page rulebook for any automation. Who it may target, what it must never say, and what needs a person's approval before it sends. A person signs that page off, not the AI.
+
+JAMES: And third, keep an eye on what the machine is actually writing.
+
+HANNAH: Make it a weekly routine. Give it last week's AI-written outreach and the rulebook, and it scores each message and flags any that break a rule. The prompts are in the show notes.
+
+JAMES: So, what don't we know yet?
+
+HANNAH: How many of these jobs there really are. Clay counts about a hundred new ones a month, Apollo describes thousands of open roles on LinkedIn, and nobody agrees which titles count. Most of the figures come from companies that sell to GTM engineers, and we found no UK pay figures for the title.
+
+JAMES: And the search numbers?
+
+HANNAH: Keyword Planner has October as the busiest month yet, while Google Trends shows US interest falling since June. Trends did that for every job title we checked, so we're not reading much into it. And the job may shift. Clay's chief executive, Kareem Amin, said in September that Clay is building agents to grow companies on their behalf, and Clay's guide expects GTM engineers to spend more time setting limits on those agents.
+
+JAMES: So the takeaway. The GTM engineer is real, it's growing fast from a small base, and it's priced like engineering, so the person may already be on your team and worth more than you think. Make sure marketing writes the rules those systems follow. The full article, with the sources, is on manual-focus dot co dot uk.
+
+JAMES: Follow Manual Focus in Apple Podcasts, Spotify or wherever you listen, and new episodes will land in your feed. And if you're weighing up whether your team needs a GTM engineer, or already has one without the title, book a free working session with us at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Go and find out who built your automations.
