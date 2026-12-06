@@ -17,6 +17,14 @@ interface Source {
   publisher?: string;
 }
 
+interface CollectionItem {
+  name: string;
+  url: string;
+  description?: string;
+  /** YYYY-MM-DD or a full ISO date. */
+  datePublished?: string;
+}
+
 interface Props {
   type: 'website' | 'article' | 'faq' | 'profile' | 'service';
   title: string;
@@ -36,6 +44,9 @@ interface Props {
   schemaType?: 'BlogPosting' | 'TechArticle' | 'Article';
   /** Companion podcast episode, for PodcastEpisode structured data. */
   podcast?: { audio: string; duration: number; bytes: number; published?: Date; youtube?: string; slug: string };
+  /** A page that lists other pages (such as /reports/), marked up as a
+   *  CollectionPage whose main entity is an ItemList of those pages. */
+  collection?: { itemType?: 'Report' | 'Article' | 'CreativeWork'; items: CollectionItem[]; modifiedDate?: string };
 }
 
 const siteUrlRaw = Astro.site?.toString().replace(/\/$/, '') || 'https://manual-focus.co.uk';
@@ -56,6 +67,7 @@ const {
   sources,
   schemaType = 'BlogPosting',
   podcast,
+  collection,
 } = Astro.props;
 
 // Canonical URLs on this site end in a slash; anything else is a redirect.
@@ -346,6 +358,43 @@ const episodeSchema = podcast && audioObject
     }
   : null;
 
+// CollectionPage schema for index pages. The ItemList keeps the page's own
+// order, so answer engines see the same list readers do.
+const collectionSchema = collection?.items.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      '@id': `${pageUrl}#collection`,
+      url: pageUrl,
+      name: title,
+      description,
+      inLanguage: 'en-GB',
+      ...(collection.modifiedDate ? { dateModified: collection.modifiedDate } : {}),
+      isPartOf: { '@id': `${siteUrl}/#website` },
+      publisher: { '@id': `${siteUrl}/#organization` },
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListOrder: 'https://schema.org/ItemListOrderDescending',
+        numberOfItems: collection.items.length,
+        itemListElement: collection.items.map((item, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          item: {
+            '@type': collection.itemType ?? 'CreativeWork',
+            '@id': canonical(item.url),
+            url: canonical(item.url),
+            name: item.name,
+            ...(item.description ? { description: item.description } : {}),
+            ...(item.datePublished ? { datePublished: item.datePublished } : {}),
+            inLanguage: 'en-GB',
+            author: { '@id': `${siteUrl}/#organization` },
+            publisher: { '@id': `${siteUrl}/#organization` },
+          },
+        })),
+      },
+    }
+  : null;
+
 // HowTo schema — emitted when an article supplies steps. Makes the post
 // rich-result eligible for "how to" queries.
 const howToSchema =
@@ -375,3 +424,4 @@ const howToSchema =
 {breadcrumbSchema && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
 {howToSchema && <script type="application/ld+json" set:html={JSON.stringify(howToSchema)} />}
 {episodeSchema && <script type="application/ld+json" set:html={JSON.stringify(episodeSchema)} />}
+{collectionSchema && <script type="application/ld+json" set:html={JSON.stringify(collectionSchema)} />}

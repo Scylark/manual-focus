@@ -5,6 +5,7 @@ import { isListed } from '../utils/blog';
 import { getCollection } from 'astro:content';
 import type { APIContext } from 'astro';
 import { SHOW, transcript } from '../utils/podcast';
+import { reports } from '../data/reports';
 
 const STACKS: Record<string, string> = {
   brand: 'Brand & positioning',
@@ -37,6 +38,11 @@ export async function GET(context: APIContext) {
     `- [FAQ](${site}/faq/): how engagements work`,
     `- [Book a free working session](${site}/contact/)`,
     `- [Website and brand brief](${site}/brief/): six questions for anyone planning a new website or a rebrand`,
+    '',
+    '## Research reports',
+    '',
+    `- [All research reports](${site}/reports/): every study on one page, newest first`,
+    ...reports.map((r) => `- [${r.name}](${site}${r.href}): ${r.figure} ${r.finding}`),
     '',
     '## The Lens (free AI marketing playbooks)',
     '',

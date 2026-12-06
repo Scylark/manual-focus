@@ -1,6 +1,6 @@
 ---
 import { url } from '../utils/paths';
-import { reports, type MenuItem } from '../data/reports';
+import { reports, allReports, type MenuItem } from '../data/reports';
 interface Props {
   hideUntilScroll?: boolean;
 }
@@ -17,10 +17,11 @@ const about: MenuItem[] = [
   { href: '/about/', title: 'About Manual Focus', line: 'A Sheffield marketing agency for endurance and sports brands' },
   { href: '/services/', title: 'Services', line: 'How you can hire us, from fractional CMO to fixed-price builds' },
 ];
-type NavItem = { label: string; href?: string; id?: string; menu?: MenuItem[] };
+// `all` is a closing link under a menu's items, such as the page that lists them all.
+type NavItem = { label: string; href?: string; id?: string; menu?: MenuItem[]; all?: MenuItem };
 const navItems: NavItem[] = [
   { label: 'Tools', id: 'tools', menu: tools },
-  { label: 'Reports', id: 'reports', menu: reports },
+  { label: 'Reports', id: 'reports', menu: reports, all: allReports },
   { label: 'About', id: 'about', menu: about },
   { label: 'Blog', href: '/blog/' },
   { label: 'FAQs', href: '/faq/' },
@@ -55,7 +56,7 @@ const isCurrent = (href: string) => currentPath.startsWith(url(href));
           <li class="nav-dropdown" data-nav-dropdown>
             <button
               type="button"
-              class:list={['nav-link', 'nav-dropdown-toggle', { 'is-active': link.menu.some(item => isCurrent(item.href)) }]}
+              class:list={['nav-link', 'nav-dropdown-toggle', { 'is-active': [...link.menu, ...(link.all ? [link.all] : [])].some(item => isCurrent(item.href)) }]}
               aria-expanded="false"
               aria-controls={`nav-menu-${link.id}`}
             >
@@ -78,6 +79,18 @@ const isCurrent = (href: string) => currentPath.startsWith(url(href));
                     </a>
                   </li>
                 ))}
+                {link.all && (
+                  <li class="nav-dropdown-all">
+                    <a
+                      href={url(link.all.href)}
+                      class="nav-dropdown-link"
+                      aria-current={currentPath === url(link.all.href) ? 'page' : undefined}
+                    >
+                      <span class="nav-dropdown-title">{link.all.title}</span>
+                      <span class="nav-dropdown-line">{link.all.line}</span>
+                    </a>
+                  </li>
+                )}
               </ul>
             </div>
           </li>
@@ -303,6 +316,11 @@ const isCurrent = (href: string) => currentPath.startsWith(url(href));
     background-color: var(--color-bg);
     border: 1px solid var(--color-line);
     box-shadow: 0 24px 48px -28px var(--color-shadow-warm);
+    /* A long menu scrolls inside itself on a short laptop window. */
+    max-height: calc(100vh - 6.5rem);
+    max-height: calc(100dvh - 6.5rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
   }
   .nav-dropdown-link {
     display: block;
@@ -326,6 +344,12 @@ const isCurrent = (href: string) => currentPath.startsWith(url(href));
     font-size: 0.8rem;
     line-height: 1.4;
     color: var(--color-text-secondary);
+  }
+  /* The closing link to the page that lists every item, set off by a rule. */
+  .nav-dropdown-all {
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--color-line);
   }
 
   .nav-cta {
@@ -391,6 +415,8 @@ const isCurrent = (href: string) => currentPath.startsWith(url(href));
     }
     .nav-dropdown-list {
       width: auto;
+      max-height: none;
+      overflow-y: visible;
       max-width: 22rem;
       margin: 0 auto;
       padding: 0 0 0.5rem;
