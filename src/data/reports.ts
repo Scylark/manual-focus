@@ -8,6 +8,11 @@ export interface MenuItem {
 
 export const reports: MenuItem[] = [
   {
+    href: '/reports/nike-return-to-cycling/',
+    title: "Nike's return to cycling",
+    line: 'Who runs Nike Cycling and what its 2027 return means for cycling brands',
+  },
+  {
     href: '/reports/ai-vs-athletes-2026/',
     title: 'Athletes and AI',
     line: 'Whether AI recommends the kit athletes actually use, from 720 answers',
