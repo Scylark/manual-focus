@@ -119,8 +119,8 @@ export const reports: Report[] = [
     name: 'An overview of UK gravel',
     date: '2026-10-14',
     updated: '2026-12-06',
-    figure: '14%',
-    finding: 'rise in UK searches for gravel wheels since 2022/23. Road wheel searches fell 29%.',
+    figure: '42%',
+    finding: 'rise in UK searches for gravel wheels since 2022/23 on Google Trends, against 9% for road bike wheels.',
   },
 ];
 
