@@ -85,7 +85,7 @@ figcaption{font-family:var(--display);font-size:16px;line-height:1.35;color:var(
 .sw.g{background:var(--grey2)}
 .sw.r{background:var(--red);border-radius:50%}
 .route{position:relative;margin-top:26px}
-.pin{position:sticky;top:0;z-index:3;background:var(--paper);padding:8px 0 8px;border-bottom:1px solid var(--rule)}
+.pin{position:sticky;top:4.5rem;z-index:3;background:var(--paper);padding:8px 0 8px;border-bottom:1px solid var(--rule)}
 .pf{display:block;width:100%;height:215px;touch-action:pan-y;cursor:pointer}
 @media (min-width:720px){.pf{height:330px}}
 .pf:focus-visible{outline:3px solid var(--yellow-deep);outline-offset:2px}
@@ -964,7 +964,7 @@ function render() {
   rider = makeRider(svg, geo.narrow ? .95 : 1.35);
   move();
 }
-const readLine = () => { const ph = pin.offsetHeight; return ph + (innerHeight - ph) * .3; };
+const readLine = () => { const pb = (parseFloat(getComputedStyle(pin).top) || 0) + pin.offsetHeight; return pb + (innerHeight - pb) * .3; };
 function routeT() {
   const line = readLine(), c = stops.map(li => { const b = li.getBoundingClientRect(); return b.top + b.height / 2; }), n = c.length - 1;
   if (line <= c[0]) return {t: events[0].t, i: 0};
