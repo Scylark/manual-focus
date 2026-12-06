@@ -1,6 +1,7 @@
 ---
 title: "Does AI recommend what athletes actually use?"
 date: 2026-12-02
+updated: 2026-12-06
 tags: ["ai", "endurance-sports", "marketing-strategy"]
 description: "Strava says the ASICS Novablast was 2026's most logged running shoe. 76% of AI answers on everyday shoes named it. We tested Strava's other claims too."
 faq:
@@ -24,12 +25,12 @@ sources:
     publisher: "DataForSEO"
 ---
 
-Strava's 2026 Year in Sport report for brands names the ASICS Novablast as the running shoe people logged most this year. On 2 December 2026 Manual Focus asked six AI engines ten everyday running shoe questions, three times each. 76% of the answers named the Novablast, more than any other shoe. AI and Strava agree on the shoe. On cycling kit and walking they part ways.
+Strava's 2026 Year in Sport report for brands names the ASICS Novablast as the running shoe people logged most this year. On 2 December 2026 Manual Focus asked six AI engines ten everyday running shoe questions, three times each. 76% of the answers named the Novablast, more than any other shoe. AI and Strava agree on the shoe. On cycling kit they part ways.
 
 ## Key takeaways
 
 - 76% of AI answers to everyday running shoe questions named the ASICS Novablast, Strava's most logged shoe.
-- The adidas Adizero Evo SL came second at 58%, matching Strava's ranking. UK searches for it rose 179%.
+- The adidas Adizero Evo SL came second at 58%, matching Strava's ranking. UK searches for "evo sl" rose 195% on Google Trends.
 - Questions about value put the Nike Pegasus first instead, in our [Black Friday study](/blog/how-big-was-black-friday-2026/).
 - Le Col runs Strava's biggest brand club. AI named it in 54% of cycling kit answers, against 89% for Rapha.
 - AI linked to Strava in 9 of 720 answers.
@@ -39,7 +40,7 @@ Strava's 2026 Year in Sport report for brands names the ASICS Novablast as the r
 Strava's report draws on activity logged between 1 September 2025 and 30 August 2026. It also uses a survey of 12,019 users in eight countries, including the UK. We took the claims a brand would act on and checked them two ways.
 
 1. AI answers. We asked six engines 40 questions in four categories, three times each, from the UK. That gave 720 answers.
-2. UK Google searches. We pulled monthly searches for 65 terms across the same twelve months and the twelve before.
+2. UK Google searches. We pulled monthly searches for 65 terms from Keyword Planner and weekly Google Trends data for 33 of them, across the same twelve months and the twelve before.
 
 We collected no data from Strava. Every Strava figure here is quoted from its published report.
 
@@ -48,11 +49,11 @@ We collected no data from Strava. Every Strava figure here is quoted from its pu
 | Strava's claim | What we found | Verdict |
 |---|---|---|
 | Novablast was the most logged shoe | Named in 76% of everyday shoe answers, first of any shoe | Holds |
-| adidas grew fastest | Evo SL named in 58% of answers. UK searches up 179% | Holds |
+| adidas grew fastest | Evo SL named in 58% of answers. UK searches up 195% on Google Trends | Holds |
 | Le Col runs the biggest brand club | Named in 54% of cycling kit answers. Rapha in 89% | A big club didn't make Le Col AI's first pick |
-| Activity moved indoors in the heatwaves | 80% of heat answers said train indoors. Indoor cycling searches didn't rise | Holds in AI, not in search |
-| Walks rose 42% | UK searches for "walking" fell 29% | Not seen in search |
-| Strength became the third biggest sport | Searches for "strength training" rose 4% while most terms fell | Holds in search |
+| Activity moved indoors in the heatwaves | 80% of heat answers said train indoors. Indoor cycling searches rose no faster in June and July than all year | Holds in AI, unclear in search |
+| Walks rose 42% | UK searches for "walking" rose 13% on Google Trends. Keyword Planner shows a 29% fall | Holds on Google Trends |
+| Strength became the third biggest sport | Searches for "strength training" rose 68% on Google Trends and 4% on Keyword Planner | Holds in search |
 
 ## Which running shoes does AI recommend?
 
@@ -87,18 +88,18 @@ Strava's survey says half of users have been inspired to buy gear by something t
 
 ## What do UK searches say?
 
-Searches fell across most of the 65 terms we tracked, with a middle change of −16%. Some of that is people asking AI instead of searching.
+Google's two free search tools disagree on many sport terms. Keyword Planner shows most of our terms falling over Strava's year, while Google Trends shows most of them rising. Our [Strava report](/reports/strava-year-in-sport-2026/#tools) compares the two on 77 terms. We read change over time from Google Trends and monthly volume from Keyword Planner.
 
-| UK search | Searches a month | Change on a year before |
-|---|---|---|
-| "adidas adizero evo sl" | 22,200 | +179% |
-| "nike pegasus" | 33,100 | −24% |
-| "asics novablast" | 22,200 | −22% |
-| "strength training" | 12,100 | +4% |
-| "walking" | 40,500 | −29% |
-| "oura ring" | 301,000 | +16% |
+| UK search | Searches a month | Google Trends change | Keyword Planner change |
+|---|---|---|---|
+| "evo sl" | 9,900 | +195% | +113% |
+| "nike pegasus" | 33,100 | +2% | −24% |
+| "asics novablast" | 22,200 | −1% | −22% |
+| "strength training" | 12,100 | +68% | +4% |
+| "walking" | 40,500 | +13% | −29% |
+| "oura ring" | 301,000 | +64% | +16% |
 
-The Evo SL's rise backs Strava's claim that adidas grew fastest. Walking searches fell faster than the typical term, so Strava's 42% rise in walks doesn't show in UK search.
+Both tools back Strava's claim that adidas grew fastest. Walking searches rose 13% on Google Trends, which fits Strava's 42% rise in walks. Keyword Planner shows them down 29%.
 
 ## What should brand teams do?
 
@@ -111,7 +112,7 @@ Our view at Manual Focus is that brands should work on both channels people trus
 
 ## What this study can't tell you
 
-AI answers change day to day. Logged-in users may see different ones. Strava's figures are global, while our AI answers and searches are from the UK. Ten questions per category gives wide ranges. Google's search counts are rounded estimates.
+AI answers change day to day. Logged-in users may see different ones. Strava's figures are global, while our AI answers and searches are from the UK. Ten questions per category gives wide ranges. Google's search counts are rounded estimates. Google Trends gives a term's share of all searches, not a count.
 
 This study isn't affiliated with or endorsed by Strava. Disclosure: James Vickers previously worked at Wahoo and Wattbike. He was on the founding team at RGT Cycling, which Wahoo acquired. No brand paid for or saw this research before publication.
 
