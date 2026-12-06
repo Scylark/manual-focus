@@ -1,0 +1,33 @@
+{
+  "slug": "rise-of-the-gtm-engineer",
+  "title": "The rise and rise of the GTM engineer, a guide for marketers",
+  "url": "https://manual-focus.co.uk/blog/rise-of-the-gtm-engineer/",
+  "clips": [
+    {
+      "from": "13.1",
+      "to": "17.1",
+      "why": "Opens on the question a marketing lead asks about the title and lands a clear so what, that a self-taught ops person on their team may already count as one.",
+      "hook": "Give AI your ideal customer profile and brand guidelines and it drafts the rulebook your automations must follow.",
+      "youtube": {
+        "title": "Is a GTM engineer just RevOps with a new name?",
+        "description": "Bloomberry found nine of the ten most common duties in GTM engineer job ads also appear in RevOps ads. Pave's US data puts GTM engineers 24.7% above RevOps staff at the same level, so employers are paying for an engineering job.\n\nFull episode and article: https://manual-focus.co.uk/blog/rise-of-the-gtm-engineer/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Give AI your ideal customer profile and brand guidelines and it drafts the rulebook your automations must follow.\n\nPave's pay data shows 1.3% of companies employed a GTM engineer by January 2026, up from under 0.1% three years earlier.\n\nOn paper the job looks like RevOps. Bloomberry found nine of the ten most common duties in both kinds of job ad. Pay sets them apart, with GTM engineers earning 24.7% more than RevOps staff at the same level in Pave's US data.\n\nIf someone in your marketing ops team has taught themselves Clay, a recruiter already sees a GTM engineer.\n\nBefore anyone builds more automation, hand those two documents to AI. It drafts a one-page rulebook covering who your automations may target and what needs a person's approval before it sends. A person signs it off.\n\nThe podcast voices are AI-generated. The full episode and article are at https://manual-focus.co.uk/blog/rise-of-the-gtm-engineer/",
+      "words": 118,
+      "text": "Is this RevOps with a new name? On duties, mostly yes. Bloomberry compared GTM engineer ads with RevOps ads, and nine of the ten most common duties turn up in both. RevOps leans towards forecasting, GTM engineers towards outbound prospecting. So where's the difference? Skills and pay. SQL and Python each appear in thirty-eight per cent of GTM engineer ads. Pave's US data puts GTM engineers twenty-four point seven per cent above RevOps staff at the same level, and only six point four per cent below software engineers. Employers are paying for an engineering job. Which means if your marketing ops person has taught themselves Clay or a tool like it, a recruiter will see a GTM engineer."
+    },
+    {
+      "from": "24.1",
+      "to": "27.3",
+      "why": "Two complete Get AI on this jobs, each with what to give the AI and what comes back, that a marketing team can run before it hires anyone.",
+      "hook": "Give AI your ideal customer profile and brand guidelines and it drafts the rulebook your automations must follow.",
+      "youtube": {
+        "title": "Use AI to audit your CRM automations and write their rules",
+        "description": "Two jobs to hand to AI before your team hires or reorganises around a GTM engineer. List every automation already running in your CRM with whose name is on it. Then draft a one-page rulebook from your ideal customer profile and brand guidelines.\n\nFull episode and article: https://manual-focus.co.uk/blog/rise-of-the-gtm-engineer/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Give AI your ideal customer profile and brand guidelines and it drafts the rulebook your automations must follow.\n\nGTM engineers build the systems that find buyers and book sales meetings. Whoever builds them is choosing which buyers hear from you first and what they're told. My view is that marketing should co-own that work with sales.\n\nThere are two jobs you can hand to AI this week. First give it an export of the automations in your CRM. It returns a table of every automation with what triggers it and whose name is on it.\n\nThen give it your ideal customer profile with your brand guidelines. It drafts a one-page rulebook for any automation, which a person signs off rather than the AI.\n\nThe podcast voices are AI-generated. The prompts and the full episode are at https://manual-focus.co.uk/blog/rise-of-the-gtm-engineer/",
+      "words": 102,
+      "text": "So, get AI on this. First job, find out what already runs in your CRM. Give it an export of the automations from your CRM settings, and it hands back a table of every automation, what triggers it, what it changes, and whose name is on it. Second, write the rules down before anyone builds more. Give it your ideal customer profile and your brand guidelines, and it drafts a one-page rulebook for any automation. Who it may target, what it must never say, and what needs a person's approval before it sends. A person signs that page off, not the AI."
+    }
+  ]
+}

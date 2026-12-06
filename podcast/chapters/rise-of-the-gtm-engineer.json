@@ -1,0 +1,39 @@
+{
+  "version": "1.2.0",
+  "title": "The rise and rise of the GTM engineer, a guide for marketers",
+  "podcastName": "Manual Focus",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 28.8,
+      "title": "What a GTM engineer does"
+    },
+    {
+      "startTime": 78.3,
+      "title": "How fast the role is growing"
+    },
+    {
+      "startTime": 146,
+      "title": "RevOps with a new name?"
+    },
+    {
+      "startTime": 215.4,
+      "title": "What it means for marketing"
+    },
+    {
+      "startTime": 285.5,
+      "title": "Get AI on this"
+    },
+    {
+      "startTime": 340.8,
+      "title": "What we don't know"
+    },
+    {
+      "startTime": 395.1,
+      "title": "The takeaway"
+    }
+  ]
+}
