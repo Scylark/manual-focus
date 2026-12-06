@@ -22,6 +22,15 @@ export interface Report extends MenuItem {
 
 export const reports: Report[] = [
   {
+    href: '/reports/nike-return-to-cycling/',
+    title: "Nike's return to cycling",
+    line: 'Who runs Nike Cycling and what its 2027 return means for cycling brands',
+    name: 'How Nike came back to cycling',
+    date: '2026-12-06',
+    figure: '14',
+    finding: "years after Nike dropped Lance Armstrong, its logo returns to WorldTour race kit in January 2027. Nike doesn't make the kit.",
+  },
+  {
     href: '/reports/ai-vs-athletes-2026/',
     title: 'Athletes and AI',
     line: 'Whether AI recommends the kit athletes actually use, from 720 answers',
