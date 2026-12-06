@@ -1,0 +1,67 @@
+JAMES: Nike's logo goes back on WorldTour race kit in January, fourteen years after it dropped Lance Armstrong, on kit that Nike doesn't make. If you market a cycling brand, that changes what sponsorship costs and who you meet in bike shops. I'm James Vickers, this is Manual Focus, and Hannah's here to untangle who's actually running it.
+
+HANNAH: Hello James. It's a stranger set-up than the headlines suggest.
+
+JAMES: Start with what's been announced.
+
+HANNAH: Two teams so far. Cyclingnews reported on the twenty-fifth of November that Visma Lease a Bike will carry the Nike logo on its men's and women's race kit next year, while Nimbl, a small Italian company, still designs and makes it. Then on the third of December Uno-X Mobility said Nike Cycling will supply both its teams with everything from race kit to gloves.
+
+JAMES: And there's a gravel team.
+
+HANNAH: Visma's starting one with Nike's backing. Escape Collective picked it up from a Dutch podcast, saying it'll target Life Time's big American races, Unbound and Leadville among them. The name and riders are due at Visma's media day on the seventeenth.
+
+JAMES: [thoughtfully] So who is Nike Cycling, if Nike isn't making the kit?
+
+HANNAH: Pon, the Dutch family group behind Cervélo and Cannondale. Pon's bike business bought Nimbl in twenty twenty-three and runs Nike Cycling from Amsterdam. A Pon executive, Poppo Hofsteenge, lists himself on LinkedIn as chief executive of Nike Cycling and Nimbl. Kieran Ronan, at Nike since nineteen ninety-three, is the general manager.
+
+JAMES: Is it a licence?
+
+HANNAH: Nobody's said. Joe Laverick, the former pro turned writer, reads it as Pon running a business under Nike's name. That's roughly how Trek made Nike's cycling clothing until the end of two thousand and seven. Neither company has confirmed the structure or what any of it costs.
+
+JAMES: Which explains the timing. Nike's revenue fell four per cent to eleven point two billion dollars last quarter. Cycling costs it very little, because Pon pays for production and holds the stock.
+
+HANNAH: The article puts Nike's own spend at a few million euros a year. That's our estimate, not a published figure. For scale, Nike spent one point three billion dollars on demand creation in that one quarter.
+
+JAMES: Right. If you run marketing at a cycling brand, where does this hit first?
+
+HANNAH: Sponsorship. Cyclingnews put this year's men's WorldTour budgets at six hundred and sixty-three million euros between them, with the median team on about twenty-eight million. Women's team budgets have nearly doubled since twenty twenty-three, to eighty million.
+
+JAMES: And Nike can outbid any specialist for any of those jerseys. Our view is that partnership prices go up from next season. [pause] If you can't match Nike on exposure, stop paying for exposure alone and write sales measures into the deal.
+
+HANNAH: Rapha's an interesting case there. It reported eighty-nine million pounds of revenue and its ninth loss in a row in September. It still won Red Bull-Bora-hansgrohe's kit for next year.
+
+JAMES: Which brings us to positioning. The specialists have sold themselves as the insider's choice for years, but from January the Swoosh sits on the same bike-shop shelf.
+
+HANNAH: That's where I'd watch the AI answers. When we looked at which brands AI recommends for UK cycling kit earlier this week, eighty-nine per cent of answers named Rapha, with Endura second on seventy-nine. Nike's kit hasn't raced yet, so that's the baseline.
+
+JAMES: [dryly] A baseline is more than most brands will have. So what does a specialist lean on?
+
+HANNAH: The things Nike can't rent from Pon. Fit, and a long record in the sport. Those claims need to be on the pages AI quotes when someone asks what to buy, as well as in the brand's own adverts.
+
+JAMES: And the bike shops?
+
+HANNAH: Nimbl sells the range through its own website and a chosen network of independent shops. Pon's dealers already stock its bikes, so Nike gives them a reason to stay in Pon's network. A bike brand outside it has to give those shops a better reason to keep its range.
+
+JAMES: There's a team angle as well. Visma sells its race kit to Nimbl and its off-bike clothing to Nike, while adidas has only bought off-bike rights at Ineos and Alpecin. Teams can sell those two packages separately now.
+
+HANNAH: And price them separately, which is the bit commercial teams will like.
+
+JAMES: So what do you actually hand over? Get AI on this first. A monthly check of which brands AI recommends in your category, starting before the new kits race in January.
+
+HANNAH: Give it the twenty questions your customers really ask and have it put them to a few assistants each month. It hands back a table of which brands get named and how often. Set it as a monthly routine so nobody has to remember.
+
+JAMES: Second, get AI on this. Test every claim on your product pages against what Nike Cycling sells.
+
+HANNAH: Give it your pages and the Nike range on Nimbl's website. It comes back with each claim, the evidence behind it and whether Nike could say the same. Deciding which claims to lead with stays with you.
+
+JAMES: And third, the next sponsorship proposal on your desk.
+
+HANNAH: Give it the proposal and last season's sales by region. It drafts the measures you'd write into the contract. The prompts are in the show notes.
+
+JAMES: So, what's still open?
+
+HANNAH: Whether this is a licence or a joint venture and what any deal costs. Whether Nike takes the title of Visma's men's team, which needs a new sponsor once Visma steps back, though Ronan has said Nike rules nothing out. And Pon's job ads described fanwear and a standalone Nike off-bike range without a launch date.
+
+JAMES: So the takeaway is that Nike has come back cheaply through a partner, leaving the specialists to pay for it in sponsorship and on the shelf. The full article is on manual-focus dot co dot uk. Follow the show in Apple Podcasts, Spotify or wherever you listen and the next episode will be waiting. And if you're working out how to position a cycling brand for next season, book a free working session with us at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Check those AI answers before January.
