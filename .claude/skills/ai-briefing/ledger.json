@@ -1870,5 +1870,13 @@
     "score": 3,
     "decision": "skipped-low-impact",
     "slug": null
+  },
+  {
+    "run_date": "2026-12-06",
+    "story": "Nike returns to WorldTour race kit in 2027 through Pon.Bike (Visma logo deal, Uno-X full kit, gravel team), what it means for cycling brands",
+    "primary_source": "https://www.cyclingnews.com/pro-cycling/teams-riders/nike-logo-to-appear-on-visma-lease-a-bike-kit-but-the-sportswear-giant-wont-actually-be-making-it/",
+    "score": null,
+    "decision": "published-on-demand",
+    "slug": "nike-return-to-cycling-cycling-brands"
   }
 ]
