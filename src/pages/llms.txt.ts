@@ -5,6 +5,7 @@ import { isListed } from '../utils/blog';
 import { getCollection } from 'astro:content';
 import type { APIContext } from 'astro';
 import { SHOW, transcript } from '../utils/podcast';
+import { reports } from '../data/reports';
 
 const STACKS: Record<string, string> = {
   brand: 'Brand & positioning',
@@ -24,7 +25,7 @@ export async function GET(context: APIContext) {
   const lines: string[] = [
     '# Manual Focus',
     '',
-    '> Manual Focus is a Sheffield marketing agency for endurance and sports brands, run by senior operators. James Vickers leads it. He was on the founding team at RGT Cycling, which Wahoo Fitness bought. The team works as a fractional CMO or a strategic advisor. It also takes on fixed-price builds, with AI doing the heavy lifting. Manual Focus publishes The Lens, a free library of AI marketing playbooks with installable Claude skills. It also runs Light Meter, which shows which brands AI engines recommend. Its Rider Panel tests a product launch in a simulated world of 500 AI agents, each with their own kit and budget, in the UK or any other market.',
+    '> Manual Focus is a Sheffield marketing agency for endurance and sports brands, run by senior operators. James Vickers leads it. He was on the founding team at RGT Cycling, which Wahoo Fitness bought. He is a member of the CIM and the CIPR, accredited by the Institute of AI at Professional level (PIoAI). The team works as a fractional CMO or a strategic advisor. It also takes on fixed-price builds, with AI doing the heavy lifting. Manual Focus publishes The Lens, a free library of AI marketing playbooks with installable Claude skills. It also runs Light Meter, which shows which brands AI engines recommend. Its Rider Panel tests a product launch in a simulated world of 500 AI agents, each with their own kit and budget, in the UK or any other market.',
     '',
     '## Working with Manual Focus',
     '',
@@ -37,6 +38,11 @@ export async function GET(context: APIContext) {
     `- [FAQ](${site}/faq/): how engagements work`,
     `- [Book a free working session](${site}/contact/)`,
     `- [Website and brand brief](${site}/brief/): six questions for anyone planning a new website or a rebrand`,
+    '',
+    '## Research reports',
+    '',
+    `- [All research reports](${site}/reports/): every study on one page, newest first`,
+    ...reports.map((r) => `- [${r.name}](${site}${r.href}): ${r.figure} ${r.finding}`),
     '',
     '## The Lens (free AI marketing playbooks)',
     '',

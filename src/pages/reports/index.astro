@@ -1,0 +1,237 @@
+---
+// Every public research report on one page, newest first. The list comes
+// from src/data/reports.ts, the same list as the nav's Reports menu. Each
+// report leads with its headline figure. The figures share one long colour
+// gradient, so the list runs from the first brand colour to the last.
+import Base from '../../layouts/Base.astro';
+import SEOHead from '../../components/SEOHead.astro';
+import { url } from '../../utils/paths';
+import { reports, reportsUpdated } from '../../data/reports';
+
+const title = 'Research reports on AI search and sports brands';
+const description =
+  'Every Manual Focus research report in one place, from what AI engines recommend to UK cyclists and runners to how a market responds to a launch.';
+
+const words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
+const count = words[reports.length] ?? String(reports.length);
+const longDate = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<Base title={title} description={description}>
+  <SEOHead
+    slot="seo"
+    type="website"
+    title={title}
+    description={description}
+    breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Reports', url: '/reports/' }]}
+    collection={{
+      itemType: 'Report',
+      modifiedDate: reportsUpdated,
+      items: reports.map((r) => ({ name: r.name, url: r.href, description: `${r.figure} ${r.finding}`, datePublished: r.date })),
+    }}
+  />
+
+  <section class="section reports-intro">
+    <div class="container reveal">
+      <h1>Research reports</h1>
+      <p class="lead">Every Manual Focus study is free to read in full. These are all {count}, newest first.</p>
+    </div>
+  </section>
+
+  <section class="section reports-section">
+    <div class="container">
+      <ol class="report-list" style={`--n: ${reports.length}`}>
+        {reports.map((r, i) => (
+          <li class="report reveal" style={`--i: ${i}`}>
+            <h2 class="report-title">
+              <a href={url(r.href)}>{r.name}<span class="report-arrow" aria-hidden="true">→</span></a>
+            </h2>
+            <p class="report-figure">{r.figure}</p>
+            <p class="report-finding">{r.finding}</p>
+            <p class="report-date mono"><time datetime={r.date}>{longDate(r.date)}</time></p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-alt reports-next">
+    <div class="container reveal">
+      <h2>Research for your own category</h2>
+      <p class="lead">Light Meter runs studies like these to order, for any UK consumer category.</p>
+      <a href={url('/light-meter/')} class="btn-cta">See how Light Meter works</a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .lead {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-lg);
+    max-width: var(--max-width-prose);
+  }
+
+  .reports-intro {
+    padding-bottom: var(--space-lg);
+  }
+
+  .reports-section {
+    padding-top: 0;
+  }
+
+  .report-list {
+    list-style: none;
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  /* One report per row. On a phone the figure leads, the finding reads on
+     from it, then the title and date. On wider screens the figure takes its
+     own column. The title comes first in the markup so it heads the entry
+     for screen readers and search engines. */
+  .report {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'figure'
+      'finding'
+      'title'
+      'date';
+    padding-block: var(--space-md) var(--space-md);
+    border-top: 1px solid var(--color-line);
+  }
+
+  /* A gradient rule sweeps across the top of the row on hover or focus. */
+  .report::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: var(--color-cta-gradient);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .report:hover::before,
+  .report:focus-within::before {
+    transform: scaleX(1);
+  }
+
+  /* Each figure shows its own slice of one tall gradient, so the colours
+     run down the list from the first report to the last. */
+  .report-figure {
+    grid-area: figure;
+    font-family: var(--font-display);
+    font-size: clamp(4.5rem, 20vw, 6.5rem);
+    line-height: 0.9;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    background: linear-gradient(180deg, var(--color-cta-start), var(--color-cta-mid) 50%, var(--color-cta-end));
+    background-size: 100% calc(var(--n) * 100%);
+    background-position: 0 calc(var(--i) / (var(--n) - 1) * 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    padding-block: 0.06em;
+  }
+
+  .report-finding {
+    grid-area: finding;
+    margin-top: var(--space-xs);
+    font-size: 1.2rem;
+    line-height: 1.4;
+    color: var(--color-text);
+    max-width: 38ch;
+  }
+
+  .report-title {
+    grid-area: title;
+    margin-top: var(--space-md);
+    font-size: 1.15rem;
+    line-height: 1.15;
+    letter-spacing: 0.02em;
+  }
+  .report-title a {
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+  /* The title's link covers the whole row, so the figure is a tap target too. */
+  .report-title a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+  .report:hover .report-title a,
+  .report-title a:focus-visible {
+    color: var(--color-text);
+  }
+  .report-title a:focus-visible {
+    outline: none;
+  }
+  .report:has(a:focus-visible) {
+    outline: 2px solid var(--color-text);
+    outline-offset: 4px;
+  }
+  .report-arrow {
+    display: inline-block;
+    margin-left: 0.4em;
+    transition: transform 0.3s ease;
+  }
+  .report:hover .report-arrow {
+    transform: translateX(4px);
+  }
+
+  .report-date {
+    grid-area: date;
+    margin-top: 0.4rem;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+  }
+
+  @media (min-width: 900px) {
+    .report {
+      grid-template-columns: clamp(13rem, 22vw, 19rem) 1fr;
+      grid-template-rows: auto auto 1fr;
+      grid-template-areas:
+        'figure finding'
+        'figure title'
+        'figure date';
+      column-gap: var(--space-md);
+      padding-block: var(--space-lg);
+    }
+    .report-figure {
+      font-size: clamp(5.5rem, 8vw, 8rem);
+      align-self: start;
+    }
+    .report-finding {
+      margin-top: 0.35em;
+      font-size: clamp(1.35rem, 1.9vw, 1.75rem);
+      line-height: 1.3;
+    }
+    .report-title {
+      font-size: clamp(1.15rem, 1.4vw, 1.4rem);
+    }
+  }
+
+  .reports-next h2 {
+    font-size: var(--font-size-xl);
+  }
+  .reports-next .lead {
+    margin-top: var(--space-sm);
+    margin-bottom: var(--space-md);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .report::before,
+    .report-arrow {
+      transition: none;
+    }
+  }
+</style>
