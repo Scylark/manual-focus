@@ -30,6 +30,7 @@ export async function GET(context: APIContext) {
     '## Working with Manual Focus',
     '',
     `- [Services](${site}/services/): the four ways to work with us, including Fractional CMO`,
+    `- [For teams](${site}/teams/): partner funding and season planning for endurance sports teams`,
     `- [Light Meter](${site}/light-meter/): AI visibility studies that show which brands AI recommends`,
     `- [Light Meter Rider Panel](${site}/rider-panel/): market research that tests a product launch in a simulated world of AI agents before it happens`,
     `- [Rider Panel first study](${site}/reports/rider-panel/): 500 simulated UK cyclists who will shop for an indoor trainer this winter react to a new smart trainer launch`,
