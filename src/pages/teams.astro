@@ -2,9 +2,9 @@
 // Landing page for endurance sports teams. One idea carries it: a team's
 // season runs on partner money. The opening scene is a pinned canvas of
 // out-of-focus dots (every brand that could back a team). Scrolling
-// sharpens the ones that fit, stacks them into a partner income bar,
-// renewals at the bottom and new partners above, then lays them out as the
-// season ahead, a course profile of races. Each beat introduces one strand
+// sharpens the ones that fit, gathers them into a team jersey, renewals
+// filling it from the hem up and new partners after them, then lays them
+// out as the season ahead, a course profile of races. Each beat introduces one strand
 // of the work. The example below is anonymous by agreement: the team, its
 // riders, staff, partners and owners are never named, and the page carries
 // no figures or targets (James, 7 Dec 2026). The sections reuse the
@@ -107,9 +107,9 @@ const covers = [
           <div class="eyebrow">02 · PARTNER FUNDING</div>
           <h2 class="scene-h2">Signing the partners who fund the season</h2>
           <p class="scene-copy">
-            Current partners renew first, then we ask them to step up. New brands hear from
-            a named person with a pitch written for them. Each one gets its own page of the
-            season programme.
+            We go to the partners you already have first, to renew them and ask the strongest
+            to put in more. After that, every new brand hears from a named person, with a
+            pitch and a page of the season programme written for that brand.
           </p>
           <a href="#example" class="scene-link">How the outreach ran</a>
         </div>
@@ -173,8 +173,8 @@ const covers = [
           </ol>
           <div class="dg-note">
             Each brand got an email that opened with a line written for it. A link took it to
-            its own page of the season programme. A named person sent every email from their
-            own mailbox.
+            a page of the season programme made for that brand. A named person sent every
+            email from their own mailbox.
           </div>
         </figure>
       </div>
@@ -702,9 +702,10 @@ const covers = [
   // The funding scene. One canvas of dots, driven by scroll position.
   //   Beat 0  field    every brand that could back a team, out of focus
   //   Beat 1  fit      the brands that fit sharpen and gather, the rest fade
-  //   Beat 2  partners they stack into a partner income bar, renewals at the
-  //                    bottom and new partners above
-  //   Beat 3  season   the bar lays out as the season ahead, a course profile
+  //   Beat 2  kit      they fill a team jersey, renewals from the hem up in
+  //                    one colour, then new partners in another, until the
+  //                    kit is full
+  //   Beat 3  season   the kit lays out as the season ahead, a course profile
   //                    of races across the months
   // Colours come from the theme tokens and follow the light and dark toggle.
   // With reduced motion the script never starts and the panels stay stacked.
@@ -778,12 +779,38 @@ const covers = [
       const MONTHS = ['Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep'];
       const slim0 = window.innerWidth < 768;
       const COUNT = slim0 ? 440 : 980;
-      const FIT = slim0 ? 160 : 360;
-      // The bar. Renewals fill the lower rows, new partners the rows above.
-      // On wide screens it stands tall, so it reads as a bar filling up.
-      const BAR_COLS = slim0 ? 16 : 15;
-      const BAR_ROWS = Math.ceil(FIT / BAR_COLS);
-      const RENEW_ROWS = Math.round(BAR_ROWS * 0.45);
+      // The kit. A plain short-sleeved jersey on a grid of dots, one dot per
+      // partner. The outline is in units of the grid, top down, left half
+      // only. It mirrors to the right and the round neck is cut from the top.
+      const KIT_COLS = slim0 ? 16 : 24;
+      const KIT_ROWS = slim0 ? 14 : 23;
+      const KIT_HALF: [number, number][] = [[0.41, 0], [0.27, 0.05], [0.02, 0.25], [0.11, 0.44], [0.25, 0.35], [0.255, 1]];
+      const KIT_OUTLINE = [...KIT_HALF, ...KIT_HALF.slice().reverse().map(([u, v]): [number, number] => [1 - u, v])];
+      const NECK_RX = 0.09;
+      const NECK_RY = 0.08;
+      const inKit = (u: number, v: number) => {
+        if (((u - 0.5) / NECK_RX) ** 2 + (v / NECK_RY) ** 2 < 1) return false;
+        let inside = false;
+        for (let i = 0, j = KIT_OUTLINE.length - 1; i < KIT_OUTLINE.length; j = i++) {
+          const [ui, vi] = KIT_OUTLINE[i];
+          const [uj, vj] = KIT_OUTLINE[j];
+          if ((vi > v) !== (vj > v) && u < ((uj - ui) * (v - vi)) / (vj - vi) + ui) inside = !inside;
+        }
+        return inside;
+      };
+      // Cells run from the hem up, so the order they are listed in is the
+      // order they fill. by counts rows from the bottom.
+      const kitCells: { bx: number; by: number }[] = [];
+      for (let by = 0; by < KIT_ROWS; by++) {
+        for (let bx = 0; bx < KIT_COLS; bx++) {
+          if (inKit((bx + 0.5) / KIT_COLS, (KIT_ROWS - by - 0.5) / KIT_ROWS)) kitCells.push({ bx, by });
+        }
+      }
+      const FIT = kitCells.length;
+      // Renewals take whole rows from the hem up, a little under half the
+      // kit. New partners fill the rest, the chest and the sleeves.
+      let RENEW_ROWS = 0;
+      for (let n = 0; n < FIT * 0.45; RENEW_ROWS++) n += kitCells.filter((c) => c.by === RENEW_ROWS).length;
       // The season. Columns of dots whose tops trace a course profile, with
       // three climbs through the year. Every column holds at least two dots.
       const SEASON_COLS = slim0 ? 24 : 36;
@@ -808,12 +835,12 @@ const covers = [
           nx: rnd(), ny: rnd(), ax: (rnd() + rnd()) / 2, ay: (rnd() + rnd()) / 2,
           depth: 0.25 + rnd() * 0.75, phase: rnd() * Math.PI * 2, delay: rnd() * 0.35,
           u: rnd(), fit,
-          bx: fit ? i % BAR_COLS : 0, by: fit ? Math.floor(i / BAR_COLS) : 0, sx: 0, sy: 0,
+          bx: fit ? kitCells[i].bx : 0, by: fit ? kitCells[i].by : 0, sx: 0, sy: 0,
           noise: [0, 0, 0], c1: [0, 0, 0], c2: [0, 0, 0], c3: [0, 0, 0],
         });
       }
-      // The bar's left columns become the early season, so the dots travel
-      // a short way when the bar lays out as the calendar.
+      // The kit's left columns become the early season, so the dots travel
+      // a short way when the kit lays out as the calendar.
       const fits = dots.filter((d) => d.fit).sort((a, b) => a.bx - b.bx || a.by - b.by);
       let k = 0;
       heights.forEach((h, c) => {
@@ -845,9 +872,8 @@ const covers = [
           d.noise = grad(d.u);
           if (!d.fit) continue;
           d.c1 = grad(d.u);
-          d.c2 = d.by < RENEW_ROWS
-            ? mix(cA, cB, d.by / Math.max(1, RENEW_ROWS))
-            : mix(cB, cC, (d.by - RENEW_ROWS) / Math.max(1, BAR_ROWS - 1 - RENEW_ROWS));
+          // Two solid colours, so renewals and new partners read apart.
+          d.c2 = d.by < RENEW_ROWS ? cA : cC;
           d.c3 = grad(d.sx / (SEASON_COLS - 1));
         }
       };
@@ -967,13 +993,14 @@ const covers = [
         const bh = box.y1 - box.y0;
         const bokeh = narrow ? 9 : 15;
 
-        // The bar. It sits left in the frame, with its labels to its right.
-        const gap2 = Math.max(5.5, Math.min(narrow ? 9.5 : 14, (bh - (narrow ? 34 : 70)) / BAR_ROWS, (bw * (narrow ? 0.52 : 0.5)) / BAR_COLS));
-        const barW = BAR_COLS * gap2;
-        const barH = BAR_ROWS * gap2;
-        const barX0 = narrow ? box.x0 + 2 : box.x0 + bw * 0.06;
-        const barBase = box.y0 + bh / 2 + barH / 2 + (narrow ? 6 : 10);
-        const r2 = Math.min(narrow ? 2.4 : 3.3, gap2 * 0.33);
+        // The kit. It sits left in the frame, with its labels to its right.
+        const labelRoom = narrow ? 84 : 150;
+        const gap2 = Math.max(4.5, Math.min(narrow ? 9.5 : 14, (bh - (narrow ? 34 : 70)) / KIT_ROWS, (bw * 0.96 - labelRoom) / KIT_COLS));
+        const kitW = KIT_COLS * gap2;
+        const kitH = KIT_ROWS * gap2;
+        const kitX0 = narrow ? box.x0 + 2 : box.x0 + bw * 0.04;
+        const kitBase = box.y0 + bh / 2 + kitH / 2 + (narrow ? 6 : 10);
+        const r2 = Math.min(narrow ? 2.4 : 3.3, gap2 * 0.34);
 
         // The season. Columns across the frame, months along the base.
         const colW3 = bw / SEASON_COLS;
@@ -1006,15 +1033,17 @@ const covers = [
             alpha = soft * quiet(x) * (1 - 0.6 * e1) * (1 - 0.7 * e2);
             rgb = mix(d.noise, cMuted, e1);
           } else {
-            // The bar fills from the bottom row up as the beat plays, so
-            // the renewals land first and the new partners after them.
-            const rowAt = d.by / BAR_ROWS;
-            const e2 = ease(clamp(t2 * 1.5 - rowAt * 0.5 - d.delay * 0.15));
+            // The kit fills from the hem up as the beat plays. Renewals
+            // land in the first half of the beat, new partners in the second.
+            const s2 = d.by < RENEW_ROWS
+              ? 0.2 * (d.by / Math.max(1, RENEW_ROWS - 1))
+              : 0.46 + 0.1 * ((d.by - RENEW_ROWS) / Math.max(1, KIT_ROWS - 1 - RENEW_ROWS));
+            const e2 = ease(clamp((t2 - s2 - d.delay * 0.08) / 0.41));
             const e3 = ease(clamp(t3 * 1.35 - (d.sx / SEASON_COLS) * 0.3));
             const x1 = box.x0 + (0.06 + 0.88 * d.ax) * bw;
             const y1 = box.y0 + (0.1 + 0.8 * d.ay) * bh;
-            const x2 = barX0 + (d.bx + 0.5) * gap2;
-            const y2 = barBase - (d.by + 0.5) * gap2;
+            const x2 = kitX0 + (d.bx + 0.5) * gap2;
+            const y2 = kitBase - (d.by + 0.5) * gap2;
             const x3 = box.x0 + (d.sx + 0.5) * colW3;
             const y3 = base3 - (d.sy + 0.5) * gap3;
             const calm = 1 - 0.75 * e1 - 0.25 * e2;
@@ -1070,29 +1099,34 @@ const covers = [
           ctx.fillText(label.toUpperCase(), bx0 + len + 6, by0 + 1);
         });
 
-        // Beat 2. The bar stands on a baseline, with its two bands named
-        // at the side. It has no target line, by James's call.
+        // Beat 2. A faint outline of the kit, so the jersey reads while it
+        // fills, and the two bands named at the side in their own colours.
+        // A rule runs from the body's edge, where the colours meet, to the
+        // labels. There is no target and no scale.
         const lo = clamp(1 - Math.abs(pos - 2) * 2.2);
         if (lo > 0.01) {
-          const lx = barX0 + barW + (narrow ? 12 : 22);
-          ctx.lineWidth = 1;
-          ctx.strokeStyle = rgba(cText, lo * 0.18);
+          const pad = gap2 * 0.55;
+          const px = (u: number) => kitX0 - pad + u * (kitW + pad * 2);
+          const py = (v: number) => kitBase - kitH - pad + v * (kitH + pad * 2);
           ctx.beginPath();
-          ctx.moveTo(barX0 - gap2 * 0.6, barBase + 2);
-          ctx.lineTo(barX0 + barW + gap2 * 0.6, barBase + 2);
+          KIT_OUTLINE.forEach(([u, v], i) => (i ? ctx.lineTo(px(u), py(v)) : ctx.moveTo(px(u), py(v))));
+          ctx.ellipse(kitX0 + kitW / 2, kitBase - kitH, Math.max(2, NECK_RX * kitW - pad * 0.6), Math.max(2, NECK_RY * kitH - pad * 0.6), 0, 0, Math.PI);
+          ctx.closePath();
+          ctx.lineWidth = 1;
+          ctx.strokeStyle = rgba(cText, lo * 0.2);
+          ctx.stroke();
+          const lx = kitX0 + kitW + (narrow ? 12 : 22);
+          const seam = kitBase - RENEW_ROWS * gap2;
+          ctx.strokeStyle = rgba(cText, lo * 0.25);
+          ctx.beginPath();
+          ctx.moveTo(px(0.745) + 4, seam);
+          ctx.lineTo(lx + (narrow ? 60 : 96), seam);
           ctx.stroke();
           ctx.textBaseline = 'middle';
-          const newMid = barBase - (RENEW_ROWS + (BAR_ROWS - RENEW_ROWS) / 2) * gap2;
-          const renewMid = barBase - (RENEW_ROWS / 2) * gap2;
-          ctx.fillStyle = rgba(cText, lo * 0.6);
-          ctx.fillText('NEW PARTNERS', lx, newMid);
-          ctx.fillText('RENEWALS', lx, renewMid);
-          ctx.strokeStyle = rgba(cText, lo * 0.25);
-          ctx.lineWidth = 1;
-          ctx.beginPath();
-          ctx.moveTo(lx - 6, barBase - RENEW_ROWS * gap2);
-          ctx.lineTo(lx + (narrow ? 60 : 96), barBase - RENEW_ROWS * gap2);
-          ctx.stroke();
+          ctx.fillStyle = rgba(cC, lo * 0.95);
+          ctx.fillText('NEW PARTNERS', lx, seam - (narrow ? 11 : 16));
+          ctx.fillStyle = rgba(cA, lo * 0.95);
+          ctx.fillText('RENEWALS', lx, seam + (narrow ? 11 : 16));
           ctx.textBaseline = 'top';
         }
 
