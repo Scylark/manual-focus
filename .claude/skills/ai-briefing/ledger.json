@@ -1888,6 +1888,94 @@
     "slug": "rise-of-the-gtm-engineer"
   },
   {
+    "run_date": "2026-12-03",
+    "story": "OpenAI brings dots to ChatGPT Plus worldwide and to the UK, EEA and Switzerland (2 December 2026), with saved-login sign-in; Wallet checkout stays US only; ICO statement on the UK launch",
+    "primary_source": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "score": 8,
+    "decision": "published",
+    "slug": "chatgpt-dots-uk-plus-launch-brands"
+  },
+  {
+    "run_date": "2026-12-03",
+    "story": "OpenAI and Salesforce expand partnership, Salesforce plugin beta in ChatGPT with Marketing Cloud workflows and ChatGPT Ads conversions via Data 360 (2 December 2026)",
+    "primary_source": "https://openai.com/index/expanding-our-salesforce-partnership/",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-03",
+    "story": "Google folds its AI features page into the AI optimization guide, adds a content controls section and drops its list of AEO/GEO tactics to ignore (SER 2 December)",
+    "primary_source": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-03",
+    "story": "Gemini 4 Live powers Google Search Live with multimodal output, rolling out globally over coming weeks (SER 2 December)",
+    "primary_source": "https://www.seroundtable.com/google-search-live-gemini-4-42668.html",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-03",
+    "story": "Google Ads shows a new 'AI Disclosure, ad created or edited with AI' label format (SER 2 December, no new Google source)",
+    "primary_source": "https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html",
+    "score": 4,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-08",
+    "story": "WPP Media's end-of-year This Year Next Year forecast (7 December 2026) puts generative search ads at $9.8bn in 2026, $22.9bn in 2027 and over $120bn by 2030, up from $5.1bn for 2026 in June",
+    "primary_source": "https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026",
+    "score": 7,
+    "decision": "published",
+    "slug": "wpp-ai-search-ad-forecast-2027-budgets"
+  },
+  {
+    "run_date": "2026-12-08",
+    "story": "Google adds googsrc=ai-uk to organic links clicked by UK users in AI Overviews, AI Mode and Discover AI features (documented 1 December 2026, SER 7 December)",
+    "primary_source": "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic#ai-features",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-08",
+    "story": "Search Engine Land study, Google AI clicks up 1% as traditional clicks fall 14% (7 December), same figures as the Siege Media benchmark covered on 5 December",
+    "primary_source": "https://searchengineland.com/google-ai-clicks-rise-traditional-search-clicks-fall-study-503770",
+    "score": 5,
+    "decision": "skipped-duplicate",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-08",
+    "story": "Google Discover aligns with Search signals to target AI slop (Search Central Live Zurich, SER 7 December)",
+    "primary_source": "https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-42689.html",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-08",
+    "story": "Google AI Mode shows a navigational site card styled like a top web result (SER 4 December)",
+    "primary_source": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-08",
+    "story": "Google job posting hints at ads in the Gemini app (SER 7 December), no Google confirmation",
+    "primary_source": "https://www.seroundtable.com/google-ads-to-gemini-42692.html",
+    "score": 4,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
     "run_date": "2026-12-09",
     "story": "Google DeepMind releases Nano Banana 3 (8 December 2026), with layer splitting, hex colour and named-font control, in-image translation and 8K upscaling, in Search, Workspace, Adobe, Figma Weave, the Gemini API and Google Ads",
     "primary_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
