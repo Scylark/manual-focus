@@ -202,6 +202,55 @@ const related = allPosts
     });
     pre.append(button);
   });
+
+  // The channel tactics wheel (a figure written by scripts/tactics-wheel.mjs).
+  // Without this script every channel's tactics are listed. With it, a tap
+  // or Enter on a channel shows that channel's tactics, and the arrow keys
+  // move round the wheel.
+  document.querySelectorAll<HTMLElement>('.dg-wheel').forEach((wheel) => {
+    const segs = [...wheel.querySelectorAll<SVGGElement>('.tw-seg')];
+    const panels = [...wheel.querySelectorAll<HTMLElement>('.tw-panel')];
+    if (!segs.length) return;
+    const select = (id: string) => {
+      segs.forEach((s) => {
+        const on = s.dataset.ch === id;
+        s.classList.toggle('is-active', on);
+        s.setAttribute('aria-pressed', String(on));
+      });
+      panels.forEach((p) => p.classList.toggle('is-active', p.dataset.ch === id));
+    };
+    segs.forEach((s, i) => {
+      s.setAttribute('role', 'button');
+      s.setAttribute('tabindex', '0');
+      s.setAttribute('aria-controls', `tw-p-${s.dataset.ch}`);
+      s.addEventListener('click', () => select(s.dataset.ch!));
+      s.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(s.dataset.ch!); }
+        const step = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
+        if (step) {
+          e.preventDefault();
+          const next = segs[(i + step + segs.length) % segs.length];
+          next.focus();
+          select(next.dataset.ch!);
+        }
+      });
+    });
+    wheel.classList.add('tw-on');
+    select(segs[0].dataset.ch!);
+
+    // Shrink any channel label that runs longer than its arc, which happens
+    // when a phone falls back to a wider font than the condensed display face.
+    const fit = () => wheel.querySelectorAll<SVGTextElement>('.tw-lab').forEach((label) => {
+      const tp = label.querySelector('textPath');
+      const arc = tp && wheel.querySelector<SVGPathElement>(tp.getAttribute('href') ?? '');
+      if (!arc) return;
+      label.style.fontSize = '';
+      const room = arc.getTotalLength() * 0.88, used = label.getComputedTextLength();
+      if (used > room) label.style.fontSize = `${(parseFloat(getComputedStyle(label).fontSize) * room / used).toFixed(2)}px`;
+    });
+    fit();
+    document.fonts?.ready.then(fit);
+  });
 </script>
 
 <style>
