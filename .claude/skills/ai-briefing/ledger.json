@@ -1926,5 +1926,53 @@
     "score": 4,
     "decision": "skipped-unverifiable",
     "slug": null
+  },
+  {
+    "run_date": "2026-12-08",
+    "story": "WPP Media's end-of-year This Year Next Year forecast (7 December 2026) puts generative search ads at $9.8bn in 2026, $22.9bn in 2027 and over $120bn by 2030, up from $5.1bn for 2026 in June",
+    "primary_source": "https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026",
+    "score": 7,
+    "decision": "published",
+    "slug": "wpp-ai-search-ad-forecast-2027-budgets"
+  },
+  {
+    "run_date": "2026-12-08",
+    "story": "Google adds googsrc=ai-uk to organic links clicked by UK users in AI Overviews, AI Mode and Discover AI features (documented 1 December 2026, SER 7 December)",
+    "primary_source": "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic#ai-features",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-08",
+    "story": "Search Engine Land study, Google AI clicks up 1% as traditional clicks fall 14% (7 December), same figures as the Siege Media benchmark covered on 5 December",
+    "primary_source": "https://searchengineland.com/google-ai-clicks-rise-traditional-search-clicks-fall-study-503770",
+    "score": 5,
+    "decision": "skipped-duplicate",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-08",
+    "story": "Google Discover aligns with Search signals to target AI slop (Search Central Live Zurich, SER 7 December)",
+    "primary_source": "https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-42689.html",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-08",
+    "story": "Google AI Mode shows a navigational site card styled like a top web result (SER 4 December)",
+    "primary_source": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-08",
+    "story": "Google job posting hints at ads in the Gemini app (SER 7 December), no Google confirmation",
+    "primary_source": "https://www.seroundtable.com/google-ads-to-gemini-42692.html",
+    "score": 4,
+    "decision": "skipped-unverifiable",
+    "slug": null
   }
 ]
