@@ -1886,5 +1886,53 @@
     "score": null,
     "decision": "published-on-demand",
     "slug": "rise-of-the-gtm-engineer"
+  },
+  {
+    "run_date": "2026-12-09",
+    "story": "Google DeepMind releases Nano Banana 3 (8 December 2026), with layer splitting, hex colour and named-font control, in-image translation and 8K upscaling, in Search, Workspace, Adobe, Figma Weave, the Gemini API and Google Ads",
+    "primary_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "score": 8,
+    "decision": "published",
+    "slug": "nano-banana-3-brand-creative-teams"
+  },
+  {
+    "run_date": "2026-12-09",
+    "story": "ChatGPT Ads lets advertisers enable sponsored agent chats with a chat button on conversion campaigns (OpenAI help doc, SER 8 December)",
+    "primary_source": "https://help.openai.com/en/articles/20001651-setting-up-a-sponsored-business-agent-in-ads-manager",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-09",
+    "story": "Nick Fox tells Fortune Google is reinventing its search ads for AI Overviews and AI Mode, with no formats, dates or markets (SER 8 December)",
+    "primary_source": "https://x.com/thefox/status/2130365488631050428",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-09",
+    "story": "Google launches the December 2026 spam update, global, up to two weeks to roll out (8 December)",
+    "primary_source": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-09",
+    "story": "Google News adds generative AI story previews, audio briefings and multimedia (SER 8 December)",
+    "primary_source": "https://www.seroundtable.com/google-news-gai-features-42691.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-09",
+    "story": "OpenAI and Anthropic joint statement on cryptography advances and pulling post-quantum migration forward (5 December)",
+    "primary_source": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "score": 2,
+    "decision": "skipped-low-impact",
+    "slug": null
   }
 ]
