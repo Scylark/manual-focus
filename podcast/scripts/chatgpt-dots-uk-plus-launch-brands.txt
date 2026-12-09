@@ -1,0 +1,59 @@
+JAMES: [calmly] Picture a customer who never opens your website, but whose agent signs in to their account, finds last month's order and asks for a price match. Since the second of December, anyone in the UK paying for ChatGPT Plus can set that up. I'm James Vickers, this is Manual Focus, and Hannah's with me to work out what OpenAI switched on and what it didn't.
+
+HANNAH: Hi James. It's a bigger change for UK brands than the announcement makes it sound.
+
+JAMES: Start with the basics. What's a dot?
+
+HANNAH: A dot is OpenAI's always-on agent inside ChatGPT. It runs errands for you on its own computer in the cloud. When OpenAI launched them at DevDay on the twenty-ninth of September they were only on Pro and Business Premium, and when we covered that launch we couldn't confirm the UK was included. OpenAI's announcement on the second of December settles it. Dots now run on Plus as well, and OpenAI names the UK, the European Economic Area and Switzerland.
+
+JAMES: And what can a dot actually do on a brand's site?
+
+HANNAH: The new part is signing in. With the user's approval, a dot can fill in a login saved in one Password or ChatGPT's own password manager, and OpenAI says signing in from the cloud computer is now much smoother and more reliable. People can reach their dot in ChatGPT, in Slack, by phone or in Apple CarPlay.
+
+JAMES: [dryly] So the logged-in site, the bit we usually treat as private, becomes a page an agent reads.
+
+HANNAH: Exactly. Order history, saved baskets, loyalty balances, the returns form. If any of that sits behind a CAPTCHA, a texted one-time code or a cookie wall, the dot stalls.
+
+JAMES: Can it actually buy from a UK shop?
+
+HANNAH: Not all the way. The payment step runs through ChatGPT Wallet, and OpenAI says Wallet is for Plus and Pro users in the US. So a UK dot researches, compares, signs in and fills a basket, then hands back to the person. OpenAI's own example is a dot noticing a TV the user bought has dropped by three hundred dollars, and checking whether they can get a refund or a price match.
+
+JAMES: That's the bit I'd brief customer service on. Price-match and refund requests drafted by an agent, timed to your own price cuts, arriving straight through the sales.
+
+HANNAH: And it lands just after Meta's Muse. Muse launched free for UK adults on the twenty-third of November, and when we looked at Black Friday last week, Muse made up more than half the AI agent traffic on the retail sites DataDome protects. Muse can already pay in the UK through Stripe's Onelink or Shop Pay. Dots can't yet, but they reach paying ChatGPT customers.
+
+JAMES: [thoughtfully] So two agents, two routes to the same customers. Our view is that UK brands should treat a signed-in dot as a real customer from today, test the logged-in journey before Christmas returns start, and leave any Wallet work until OpenAI names a UK date.
+
+HANNAH: There's a second question too. Is your own team a deployer now?
+
+JAMES: Go on.
+
+HANNAH: The Information Commissioner's Office put out a statement the same day. Its chief executive, Paul Arnold, said OpenAI has committed to a voluntary monitoring and reporting scheme, and that every company developing or deploying an AI agent is responsible for its own compliance. Dots work across all Business seat types, and the partner logos include HubSpot and SharePoint. So a dot that reads your CRM is a deployment by your business.
+
+JAMES: Which means a policy before anyone switches one on, not after.
+
+HANNAH: And Enterprise teams can pilot them free until the thirteenth of January, so the real cost is writing the rules.
+
+JAMES: Get AI on this. First, the logged-in journey test.
+
+HANNAH: Give it the notes from a staff test where a dot tried to find an order, check a loyalty balance and start a return, and it turns them into a fix list, each stall with the page, what blocked it and who owns the fix. The test itself needs a person and a test account.
+
+JAMES: Second, the price-match and refund page.
+
+HANNAH: Give it your current terms and the returns form link, and it rewrites them as one plain page an agent can read, conditions, time limits and the form, and flags anything ambiguous for legal to check.
+
+JAMES: And third, the team policy.
+
+HANNAH: Give it the list of tools a dot could connect to in your business, and it drafts a dot policy, which connections are allowed, whether it can take write actions and who signs off, ready for whoever owns data protection to approve. The prompts are in the show notes.
+
+JAMES: So what don't we know?
+
+HANNAH: OpenAI hasn't given a UK date for Wallet, and it hasn't said which UK retailers are building plugins for dots. It publishes no user numbers, so nobody outside OpenAI knows how many Plus subscribers will switch one on. And the ICO hasn't said what OpenAI will report under the scheme, or whether any of it will be published.
+
+JAMES: The takeaway is that UK customers now have an agent that can sign in to your site, even if it can't pay yet, so get the logged-in journey working before the returns season. The full article, with the side-by-side of dots and Muse, is on manual-focus dot co dot uk.
+
+HANNAH: And ask your bot vendor how it treats signed agent traffic before you find out the hard way.
+
+JAMES: If you'd like the next episode to find you, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want a hand testing your site and your team's rules against AI agents, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Sign in as your customer before their agent does.
