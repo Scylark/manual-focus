@@ -3,6 +3,11 @@ title: "What ChatGPT dots reaching UK Plus users means for brands"
 date: 2026-12-03
 tags: ["ai-briefing", "ai", "go-to-market"]
 description: "OpenAI brought dots to ChatGPT Plus and the UK on 2 December 2026. UK customers now have an agent that logs in to your site but cannot pay through Wallet."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/chatgpt-dots-uk-plus-launch-brands.mp3"
+  duration: 391
+  bytes: 4687352
+  published: 2026-12-09
 faq:
   - question: "Are ChatGPT dots available in the UK?"
     answer: "Yes. OpenAI said on 2 December 2026 that it was bringing dots to ChatGPT Plus worldwide and expanding availability to the UK, the European Economic Area and Switzerland. Dots run on the Plus, Pro, Business Standard and Business Premium plans and are on by default for Enterprise. The ICO said the same day that dots are now available to premium subscribers in the UK."
