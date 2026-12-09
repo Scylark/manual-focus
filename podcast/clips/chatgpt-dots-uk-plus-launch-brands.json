@@ -1,0 +1,33 @@
+{
+  "slug": "chatgpt-dots-uk-plus-launch-brands",
+  "title": "What ChatGPT dots reaching UK Plus users means for brands",
+  "url": "https://manual-focus.co.uk/blog/chatgpt-dots-uk-plus-launch-brands/",
+  "clips": [
+    {
+      "from": "14.2",
+      "to": "18.1",
+      "why": "It opens on a plain question to the listener's own team, explains the ICO position in full, and lands on who owns the risk and what it really costs.",
+      "hook": "Give AI the notes from an agent login test on your site and get back a fix list with owners.",
+      "youtube": {
+        "title": "ChatGPT dots, the ICO and your marketing team's agent policy",
+        "description": "OpenAI's dots now run on ChatGPT Plus in the UK and can connect to business tools like HubSpot and SharePoint. The ICO says every company deploying an AI agent is responsible for its own compliance. James and Hannah explain why that means writing a policy before anyone switches one on.\n\nFull episode and article: https://manual-focus.co.uk/blog/chatgpt-dots-uk-plus-launch-brands/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Give AI the notes from an agent login test on your site and get back a fix list with owners.\n\nThis clip from Manual Focus covers the other side of ChatGPT dots. They now run on Plus in the UK and can connect to tools like HubSpot and SharePoint. The ICO says every company deploying an AI agent is responsible for its own compliance, so a dot reading your CRM is your deployment.\n\nWrite the policy before anyone switches one on. Give AI your list of tools and the data each holds, and it drafts a one-page policy for your data protection lead to approve.\n\nBoth podcast voices are AI-generated, mine cloned from my own.\n\nFull episode and article at https://manual-focus.co.uk/blog/chatgpt-dots-uk-plus-launch-brands/",
+      "words": 111,
+      "text": "Is your own team a deployer now? Go on. The Information Commissioner's Office put out a statement the same day. Its chief executive, Paul Arnold, said OpenAI has committed to a voluntary monitoring and reporting scheme, and that every company developing or deploying an AI agent is responsible for its own compliance. Dots work across all Business seat types, and the partner logos include HubSpot and SharePoint. So a dot that reads your CRM is a deployment by your business. Which means a policy before anyone switches one on, not after. And Enterprise teams can pilot them free until the thirteenth of January, so the real cost is writing the rules."
+    },
+    {
+      "from": "19.1",
+      "to": "22.1",
+      "why": "A self-contained pair of jobs to hand to AI, each saying what to give it and what comes back, ending on a finished thought.",
+      "hook": "Give AI the notes from an agent login test on your site and get back a fix list with owners.",
+      "youtube": {
+        "title": "Two AI jobs to get your site ready for ChatGPT dots",
+        "description": "Two jobs to hand to AI now that ChatGPT's dots can sign in to UK customers' accounts. One turns an agent login test into a fix list with owners. The other rewrites price-match and refund terms as one plain page an agent can read.\n\nFull episode and article: https://manual-focus.co.uk/blog/chatgpt-dots-uk-plus-launch-brands/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Give AI the notes from an agent login test on your site and get back a fix list with owners.\n\nSince 2 December, ChatGPT Plus users in the UK can send a dot, OpenAI's always-on agent, to sign in to their account on your site. If the order history or returns form sits behind a CAPTCHA, a texted code or a cookie wall, the dot stalls.\n\nHave someone run the test with a test account, then give AI their notes and screenshots. You get back a table of each stall, what blocked it, the likely fix and who owns it. A second job rewrites your price-match and refund terms as one plain page, with anything ambiguous flagged for legal.\n\nBoth podcast voices are AI-generated, mine cloned from my own.\n\nFull episode and article at https://manual-focus.co.uk/blog/chatgpt-dots-uk-plus-launch-brands/",
+      "words": 106,
+      "text": "Get AI on this. First, the logged-in journey test. Give it the notes from a staff test where a dot tried to find an order, check a loyalty balance and start a return, and it turns them into a fix list, each stall with the page, what blocked it and who owns the fix. The test itself needs a person and a test account. Second, the price-match and refund page. Give it your current terms and the returns form link, and it rewrites them as one plain page an agent can read, conditions, time limits and the form, and flags anything ambiguous for legal to check."
+    }
+  ]
+}
