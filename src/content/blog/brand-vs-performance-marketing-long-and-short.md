@@ -3,6 +3,11 @@ title: "Brand vs performance marketing and the Long and the Short of It"
 date: 2026-12-09
 tags: ["marketing-strategy", "brand", "basics"]
 description: "Brand marketing builds future demand while performance marketing converts it now. The evidence on splitting budget, with a channel tactics wheel."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/brand-vs-performance-marketing-long-and-short.mp3"
+  duration: 904
+  bytes: 10843891
+  published: 2026-12-10
 howToName: "How to rebalance brand and performance spend"
 howToSteps:
   - name: "Sort the media plan by job"
