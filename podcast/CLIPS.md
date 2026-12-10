@@ -31,7 +31,9 @@ node podcast/make-clips.mjs <slug>
    are spelt. The result is cached in `podcast/out/clips/<slug>/`.
 4. **Cut.** The passage is cut on word boundaries with short fades. Clips come
    from the middle of the episode, so the music bed is only in a clip if it
-   was already under that section.
+   was already under that section. The cut is measured and brought to
+   -14 LUFS, with a limiter holding true peaks under -1.5 dBTP, and
+   delivered as 48 kHz stereo.
 5. **Render.** `podcast/clip-graphics.py` draws the type and the rings with
    Pillow, and ffmpeg adds the waveform, the progress bar (the gradient bar at
    the top fills as the clip plays), the captions (a few words at a time, the
