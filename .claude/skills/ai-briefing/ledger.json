@@ -2022,5 +2022,13 @@
     "score": 2,
     "decision": "skipped-low-impact",
     "slug": null
+  },
+  {
+    "run_date": "2026-12-09",
+    "story": "On-demand article, brand vs performance marketing and Binet and Field's The Long and the Short of It, with a chart video and a channel tactics wheel",
+    "primary_source": "https://ipa.co.uk/media/14463/long_and_short_of_it_presentation_final_030424.pdf",
+    "score": null,
+    "decision": "published-on-demand",
+    "slug": "brand-vs-performance-marketing-long-and-short"
   }
 ]
