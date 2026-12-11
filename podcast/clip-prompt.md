@@ -8,7 +8,7 @@ pull request and edit the copy before anything is posted.
 ## Your job
 
 Pick the one or two best passages from this Manual Focus podcast episode to
-cut into vertical clips for YouTube Shorts and LinkedIn, then write the copy
+cut into vertical clips for YouTube Shorts, LinkedIn and X, then write the copy
 that goes with each clip. The script below has every sentence numbered
 `[turn.sentence]`. A passage runs from one sentence to another, and always
 covers whole sentences.
@@ -82,6 +82,12 @@ full episode and article at the post URL. Mention once, plainly, that the
 podcast voices are AI-generated. First person, short paragraphs separated by
 blank lines, no hashtags or one or two at most at the very end.
 
+**x.** A post for James's X account, 280 characters at most (count every
+space). One or two short sentences on the clip's point, written as James,
+then a last sentence saying the podcast voices are AI-generated. No link and
+no hashtags. The link to the full episode goes in the first reply, which the
+script adds.
+
 ## Answer format
 
 Return JSON only, no prose and no code fence, in exactly this shape:
@@ -94,7 +100,8 @@ Return JSON only, no prose and no code fence, in exactly this shape:
       "why": "One sentence on why this passage works cold.",
       "hook": "...",
       "youtube": { "title": "...", "description": "..." },
-      "linkedin": "..."
+      "linkedin": "...",
+      "x": "..."
     }
   ]
 }
