@@ -1,9 +1,11 @@
 // /llms.txt: a plain-text map of the site for AI assistants and answer
 // engines (https://llmstxt.org). Generated at build time from the content
 // collections so it never drifts from the pages it describes.
+import { isListed } from '../utils/blog';
 import { getCollection } from 'astro:content';
 import type { APIContext } from 'astro';
 import { SHOW, transcript } from '../utils/podcast';
+import { reports } from '../data/reports';
 
 const STACKS: Record<string, string> = {
   brand: 'Brand & positioning',
@@ -17,20 +19,31 @@ export async function GET(context: APIContext) {
   const site = context.site!.toString().replace(/\/$/, '');
   const playbooks = await getCollection('lens', (e) => e.data.status !== 'retired');
   const skills = await getCollection('lensSkills');
-  const posts = (await getCollection('blog')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+  const posts = (await getCollection('blog', isListed)).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
   const slugOf = (id: string) => id.split('/').pop()!.replace(/\.md$/, '');
 
   const lines: string[] = [
     '# Manual Focus',
     '',
-    '> Manual Focus is a London marketing agency for ambitious brands, with particular depth in endurance and sports. It is led by James Vickers, who co-founded RGT Cycling (acquired by Wahoo Fitness). Senior operators use AI as leverage across brand, demand and growth. Manual Focus also publishes The Lens, a free library of AI marketing playbooks and installable Claude skills.',
+    '> Manual Focus is a Sheffield marketing agency for endurance and sports brands, run by senior operators. James Vickers leads it. He was on the founding team at RGT Cycling, which Wahoo Fitness bought. He is a member of the CIM and the CIPR, accredited by the Institute of AI at Professional level (PIoAI). The team works as a fractional CMO or a strategic advisor. It also takes on fixed-price builds, with AI doing the heavy lifting. Manual Focus publishes The Lens, a free library of AI marketing playbooks with installable Claude skills. It also runs Light Meter, which shows which brands AI engines recommend. Its Rider Panel tests a product launch in a simulated world of 500 AI agents, each with their own kit and budget, in the UK or any other market.',
     '',
     '## Working with Manual Focus',
     '',
-    `- [Services](${site}/services/): Strategic Advisor, Fractional CMO, Build & Hand Over, and Manual Focus AI (done-for-you AI workflows)`,
+    `- [Services](${site}/services/): the four ways to work with us, including Fractional CMO`,
+    `- [For teams](${site}/teams/): partner funding and season planning for endurance sports teams`,
+    `- [Light Meter](${site}/light-meter/): AI visibility studies that show which brands AI recommends`,
+    `- [Light Meter Rider Panel](${site}/rider-panel/): market research that tests a product launch in a simulated world of AI agents before it happens`,
+    `- [Rider Panel first study](${site}/reports/rider-panel/): 500 simulated UK cyclists who will shop for an indoor trainer this winter react to a new smart trainer launch`,
+    `- [Rider Panel helmet launch study](${site}/reports/rider-panel-helmet-launch/): a new helmet brand's launch tested on 1,000 simulated UK cyclists and 14 market agents who decide how the trade responds`,
     `- [About](${site}/about/): James Vickers and the Foundry collective`,
     `- [FAQ](${site}/faq/): how engagements work`,
-    `- [Book a free working session](${site}/enquire/)`,
+    `- [Book a free working session](${site}/contact/)`,
+    `- [Website and brand brief](${site}/brief/): six questions for anyone planning a new website or a rebrand`,
+    '',
+    '## Research reports',
+    '',
+    `- [All research reports](${site}/reports/): every study on one page, newest first`,
+    ...reports.map((r) => `- [${r.name}](${site}${r.href}): ${r.figure} ${r.finding}`),
     '',
     '## The Lens (free AI marketing playbooks)',
     '',

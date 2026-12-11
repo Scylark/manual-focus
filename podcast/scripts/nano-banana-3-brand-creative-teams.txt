@@ -1,0 +1,63 @@
+JAMES: [dryly] The usual complaint from a brand team about AI images is that the colour's nearly right and the font's nearly right, and nearly is the problem. Yesterday Google released an image model aimed at exactly that. I'm James Vickers, this is Manual Focus, and Hannah's here to tell us whether nearly just became exactly.
+
+HANNAH: Hi James. Closer than before, with a few gaps you should know about before you plan around it.
+
+JAMES: So what did Google actually ship?
+
+HANNAH: It's called Nano Banana three. Google DeepMind announced it on the eighth of December and calls it its best and most precise image model yet. The headline is editing. You can tap, doodle or type to pick out one object and change it while the rest of the scene stays put. And it can split a flat image into layers, the background, the objects and the text, and fill in what was hidden behind each one.
+
+JAMES: And the brand controls?
+
+HANNAH: You can recolour an object to a specific hex code, the six-character code designers use for an exact brand colour. You can restyle text by naming a font. It keeps characters, products and layout steady across a run of edits, it can work from several reference images to hold a style, and it can translate the copy inside a finished visual. Output comes at one or two K, with upscaling to four K and eight K.
+
+JAMES: [thoughtfully] So the last ten per cent, the bit a designer used to fix by hand, is now something you can ask for. Where can people get it?
+
+HANNAH: That's the part that matters for governance. Google listed it in the Gemini app and in Google Search for everyone, with image creation in Search limited to signed-in over-eighteens wherever AI Mode runs. Paying Google AI subscribers get it in Docs, Slides and Drive. Designers get it through Google's Flow tool, Adobe and Figma Weave. And businesses get it through the API and, according to Google, in Google Ads.
+
+JAMES: Which means anyone in the company with a Slides licence can now make a campaign image.
+
+HANNAH: Pretty much. And the routes aren't equal. In a design tool the layered file lands where your studio already keeps version history. In Slides or Search it doesn't.
+
+JAMES: That's the bit I'd worry about. Our view is that this belongs inside the design stack, not around it. Write the rules for brand colour, fonts, product accuracy and AI labelling before someone in sales makes the January campaign in a deck.
+
+HANNAH: And localisation is where I'd look first. Translating copy inside an existing visual turns a resize job across a dozen markets into a review job. But a model that renders text fluently can also render a claim nobody approved, so the review has to be real.
+
+JAMES: What about paid? You mentioned Google Ads.
+
+HANNAH: Google already rolled the previous model, Nano Banana Pro, out to every active Google Ads account in Asset studio, its creative tool, with scenes of up to five products. The new announcement lists Google Ads too. But on the ninth the Asset studio help page still named Nano Banana Pro, so advertisers should check which model their account is running before they plan around layers and hex colours.
+
+JAMES: [calmly] And the social side. We covered Instagram's new AI label rule last Friday.
+
+HANNAH: Right, and this connects straight to it. Google says every Nano Banana three image carries its invisible SynthID watermark and C two P A Content Credentials, an industry metadata standard that records how a file was made. Instagram says it labels content when it detects C two P A signals. And since the second of December it stops recommending unlabelled realistic AI content to people who don't follow you.
+
+JAMES: So a photorealistic product scene made with this should carry the label, and you should assume Instagram can tell even if your team forgets.
+
+HANNAH: That's how I'd plan it.
+
+JAMES: Get AI on this. First, the one-page image rule.
+
+HANNAH: Give it your brand guidelines, your hex codes, your font names and a list of who signs off what, and it drafts a one-page rule for AI imagery, what the model may change, what it may never touch, and who approves. The sign-off itself stays with the head of brand.
+
+JAMES: Second, the localisation check.
+
+HANNAH: Give it the source copy, the translated visual's text and your approved claims list, and it hands back every line that differs in meaning from the original or makes a claim that isn't on the list, flagged for a native speaker to confirm.
+
+JAMES: And third, the social checklist.
+
+HANNAH: Give it your content calendar export with a note of how each asset was made, and it returns every post that needs Instagram's AI label, sorted by publish date, with anything it can't classify flagged for a person. The prompts are in the show notes.
+
+JAMES: So what don't we know?
+
+HANNAH: Google gave no price and no API model name, so you can't cost volume work yet. It says rolling out globally without naming the UK or the EU, and it doesn't say which features each route gets, so layers in Slides may not match layers in Flow. And Google hasn't said whether those C two P A credentials survive a trip through Adobe or Figma and compression for social.
+
+JAMES: [thoughtfully] Which decides whether Instagram's detection still works on the asset you actually post.
+
+HANNAH: Exactly. So I'd test that on one file before you rely on it either way.
+
+JAMES: The takeaway is that the new tools close the gap on brand colour and type, and they arrive in Slides and Search on the same day as the design tools, so write the rules now. The full article, with the grid of which route suits which job, is on manual-focus dot co dot uk.
+
+HANNAH: And try the layer split on three old campaign images before you change a single process.
+
+JAMES: Follow Manual Focus in Apple Podcasts, Spotify or wherever you listen, and the next one arrives without you looking for it. If you'd like help setting AI image rules your studio and agencies will keep to, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Check the hex code before you check the headline.

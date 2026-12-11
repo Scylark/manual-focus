@@ -1,0 +1,67 @@
+JAMES: Ask a head of SEO how many clicks AI Overviews sent their site last month and you'll get an estimate, because Google has never given anyone the number. A UK rule that Google has to meet by Thursday the third of December could change that. I'm James Vickers, this is Manual Focus, and Hannah's here to go through what the regulator has actually asked for.
+
+HANNAH: Hi James. And it's a lot more specific than most people realise.
+
+JAMES: [calmly] Start with the rule itself.
+
+HANNAH: It's called the publisher conduct requirement. The CMA, the UK's competition regulator, imposed it on Google on the third of June, and it's the first rule of its kind under the UK's new digital markets regime. Google got six months to comply. The CMA's own summary says it plainly. Google has until the third of December, with three more months for a page-level opt-out.
+
+JAMES: And what's in it?
+
+HANNAH: Four things. Controls so publishers can keep their content out of Google's AI training and out of grounding, which is the step where an AI answer gets written and checked against web pages. Transparency about how content is used and how people engage with it. Clear attribution in AI answers. And no punishing anyone who opts out.
+
+JAMES: The engagement part is the bit I care about. What does the CMA expect Google to report?
+
+HANNAH: The CMA published interpretative notes alongside the rule, and they're precise. Impressions, including where your content is attributed in the answer. Click-throughs from links in AI features, in a way you can identify so you can judge their quality. And click-through rate. All of it kept separate from organic results, and delivered through something like Search Console.
+
+JAMES: [thoughtfully] Compared with what we get today.
+
+HANNAH: Today the generative AI report in Search Console, which Google launched in June and rolled out worldwide by the end of August, shows impressions by page, country, device and date. No clicks, and no queries.
+
+JAMES: So is Google going to switch clicks on this week?
+
+HANNAH: Probably soon, but Google hasn't said so. On the twenty-ninth of November Barry Schwartz at Search Engine Roundtable reported, from a source he didn't name, that click data is coming to the report in the coming weeks. He was clear that his screenshot is a mock-up. Then Lily Ray pointed to the third of December deadline, and he updated the piece. Google itself has published nothing.
+
+JAMES: Here's the question I'd expect from a brand. Isn't this a fight between Google and the newspapers?
+
+HANNAH: That's how it's been covered, but the CMA defines a publisher as any party that makes content available on the web. So a retailer's category pages count, and so does a software company's guides. The rule covers AI answers shown to people in the UK.
+
+JAMES: [dryly] So every brand with a website turns out to be a publisher.
+
+HANNAH: As far as this rule goes, yes.
+
+JAMES: Then the big change is reporting. When we went through three AI traffic studies a few weeks ago, the whole argument was built on third-party samples, because nobody had Google's own numbers.
+
+HANNAH: And a first-party click figure changes that. A head of SEO could tell the board what AI Overviews and AI Mode send, page by page, instead of estimating. There's a comparison coming too. Schwartz points out OpenAI already gives businesses click data in its Business Hub, which we covered in mid-November.
+
+JAMES: Does the data change whether brands should opt out?
+
+HANNAH: It makes it a real decision. Google's controls page says its Search generative AI setting in Search Console manages whether your content is used for grounding or displayed, and that it isn't a ranking signal for the rest of Search. The CMA's notes say opting out shouldn't cost you your snippets either. Most brands will want to stay in, but a section with a click-through rate near zero now has the numbers to test it.
+
+JAMES: [calmly] My view is that the third of December is the day AI search reporting becomes measurable, and a number Google is legally obliged to supply beats any vendor's estimate. So, Get AI on this. What do you hand over first?
+
+HANNAH: The baseline. Give your AI the generative AI report export for the last three months, by page, country and device, and it groups the pages by type and hands you a table of what the report showed before clicks arrive.
+
+JAMES: Then the reporting.
+
+HANNAH: Give it last month's SEO report and your page groups, and it drafts the AI click-through rate section, with empty columns ready for when Google's numbers land, and a note on how to line them up with sessions in your analytics.
+
+JAMES: And the controls check, with one part staying with a person.
+
+HANNAH: Paste in your robots dot txt and your snippet settings, and it lists every section and what each control currently allows. Deciding whether to opt anything out is a human call. The prompts are in the show notes.
+
+JAMES: What don't we know?
+
+HANNAH: When clicks actually arrive. It could be the third, later in December, or after Google's holiday code freeze, which Schwartz says could push it back. The CMA's summary talks about metrics aggregated across AI Overviews and AI Mode, so the first version may not split the two. The rule covers UK users, and we don't know if Google will report clicks for other countries too, the way it made last week's core update notice global.
+
+JAMES: [thoughtfully] And queries?
+
+HANNAH: Not in the report today, and the CMA's notes don't ask for them. And Google's first compliance report to the CMA covers six months, so any gap may not be public until well into next year.
+
+JAMES: So the takeaway. Export your AI impressions this week, give the new click numbers a place in your reporting, and check your controls before anyone touches them. The full article, with the CMA's expectations set out against what Search Console shows today, is on manual-focus dot co dot uk.
+
+HANNAH: Worth reading before Thursday.
+
+JAMES: If this was useful, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen, and the next episode will be waiting for you. And if you'd like help building AI search reporting your board will trust, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Save that export.

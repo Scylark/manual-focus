@@ -1,7 +1,9 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import reportChrome from './integrations/report-chrome.mjs';
 import { readdirSync, readFileSync } from 'node:fs';
+import { reports, reportsUpdated } from './src/data/reports.ts';
 
 const SITE = 'https://manual-focus.co.uk';
 
@@ -20,6 +22,25 @@ const blogLastmod = new Map(
     })
     .filter(([, date]) => date),
 );
+
+// Unlisted posts are live but kept out of the sitemap until launch.
+const unlistedUrls = new Set(
+  readdirSync('./src/content/blog')
+    .filter((f) => f.endsWith('.md') && /^unlisted:\s*true\s*$/m.test(readFileSync(`./src/content/blog/${f}`, 'utf8')))
+    .map((f) => `${SITE}/blog/${f.replace(/\.md$/, '')}/`),
+);
+// Pages that are live but not launched yet (they also set noindex).
+for (const path of ['/rider-panel/method/']) unlistedUrls.add(`${SITE}${path}`);
+
+// Static research reports, from src/data/reports.ts (the same list as the
+// nav's Reports menu and the /reports/ page). Each report's lastmod is its
+// last edit date, or its publication date if it hasn't been edited. The
+// /reports/ page takes the newest of them.
+const reportUrls = reports.map((r) => `${SITE}${r.href}`);
+const reportLastmod = new Map([
+  ...reports.map((r) => [`${SITE}${r.href}`, r.updated ?? r.date]),
+  [`${SITE}/reports/`, reportsUpdated],
+]);
 
 // lastmod for Lens playbooks (updatedAt ?? publishedAt), keyed by URL.
 const lensLastmod = new Map(
@@ -47,9 +68,15 @@ export default defineConfig({
     format: 'directory',
   },
   integrations: [
+    // Static reports get the site header and footer after the build (integrations/report-chrome.mjs).
+    reportChrome(),
     sitemap({
+      // Static research reports in public/ aren't Astro pages, so list the
+      // indexable ones here.
+      customPages: reportUrls,
+      filter: (page) => !unlistedUrls.has(page),
       serialize(item) {
-        const date = blogLastmod.get(item.url) ?? lensLastmod.get(item.url);
+        const date = blogLastmod.get(item.url) ?? lensLastmod.get(item.url) ?? reportLastmod.get(item.url);
         if (date) item.lastmod = new Date(date).toISOString();
         return item;
       },

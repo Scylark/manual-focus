@@ -1,0 +1,43 @@
+{
+  "version": "1.2.0",
+  "title": "What Search Console's AI click data means for SEO teams",
+  "podcastName": "Manual Focus",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 27.7,
+      "title": "What Google shipped"
+    },
+    {
+      "startTime": 82.2,
+      "title": "Query groups and impression share"
+    },
+    {
+      "startTime": 118.2,
+      "title": "The CMA connection"
+    },
+    {
+      "startTime": 150.3,
+      "title": "Testing Google's click claims"
+    },
+    {
+      "startTime": 204.8,
+      "title": "Trackers and property groups"
+    },
+    {
+      "startTime": 253,
+      "title": "Get AI on this"
+    },
+    {
+      "startTime": 312.3,
+      "title": "What we don't know"
+    },
+    {
+      "startTime": 350.9,
+      "title": "The takeaway"
+    }
+  ]
+}

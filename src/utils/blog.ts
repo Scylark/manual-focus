@@ -1,5 +1,10 @@
 // Shared helpers for blog listings and post pages.
 
+// Unlisted posts are live at their URL but appear in no listing or feed.
+export function isListed(post: { data: { unlisted?: boolean } }): boolean {
+  return !post.data.unlisted;
+}
+
 // Tag slugs are lowercase-hyphenated ("ai", "fractional-cmo"). The old
 // approach — CSS text-transform: capitalize — rendered "ai" as "Ai" and
 // "cmo" as "Cmo". Format labels in JS instead so acronyms read correctly.
@@ -16,11 +21,14 @@ export function formatTag(tag: string): string {
     .join(' ');
 }
 
-// Estimated minutes to read a markdown body at ~220 wpm. Code blocks and
-// markdown punctuation are stripped so they don't inflate the word count.
+// Estimated minutes to read a markdown body at ~220 wpm. Code blocks,
+// inline SVG drawings, HTML tags and markdown punctuation are stripped so they
+// don't inflate the word count. Text inside HTML diagrams still counts.
 export function readingTime(markdown: string): number {
   const words = markdown
     .replace(/```[\s\S]*?```/g, ' ')
+    .replace(/<svg[\s\S]*?<\/svg>/g, ' ')
+    .replace(/<[^>]+>/g, ' ')
     .replace(/[#>*_`[\]()!]/g, ' ')
     .split(/\s+/)
     .filter(Boolean).length;

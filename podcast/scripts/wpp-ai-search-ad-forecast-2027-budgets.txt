@@ -1,0 +1,61 @@
+JAMES: [calmly] Most marketing teams are signing off their twenty twenty-seven budgets this month, and on the seventh of December one of the big agency groups published a forecast that says ads inside AI answers will more than double next year. I'm James Vickers, this is Manual Focus, and Hannah's here to help work out how much of that should change your plan.
+
+HANNAH: Hi James. Quite a lot of the planning, and much less of the spending, I'd say.
+
+JAMES: Start with who said what.
+
+HANNAH: It's WPP Media's This Year Next Year forecast, the end-of-year edition. WPP Media puts what it calls generative search advertising, so ads inside AI answers, at nine point eight billion dollars this year. It expects twenty-two point nine billion in twenty twenty-seven and more than a hundred and twenty billion by twenty thirty.
+
+JAMES: And the wider market?
+
+HANNAH: WPP Media raised its global growth forecast for this year from eight point nine per cent to eleven, and for next year from seven point one to eight and a half. The UK is the second-biggest market in the forecast after the US, at seventy point nine billion dollars this year, up eight point six per cent.
+
+JAMES: [thoughtfully] Twenty-two billion sounds big. How big is it next to normal search?
+
+HANNAH: Still small. WPP Media groups traditional and generative search into one channel it calls Intelligence, worth two hundred and seventy-nine and a half billion dollars this year. Generative search is about three and a half per cent of that. WPP Media hasn't published the twenty twenty-seven total, so we can't give next year's share without guessing.
+
+JAMES: Then why should a CMO care about three and a half per cent?
+
+HANNAH: Because of how fast WPP Media's own number moved. In the June edition it put this year's generative search figure at five point one billion. Six months later it's nine point eight. So the forecaster nearly doubled its estimate for the current year in half a year, and its own write-up says the channel is scaling faster than any it has tracked before.
+
+JAMES: [dryly] Which tells you as much about the forecast as about the channel.
+
+HANNAH: It does. And that's the honest way to read it. The direction is clear, but the size is loose.
+
+JAMES: Let's talk about what it means for the people listening. If I run paid search, what changes?
+
+HANNAH: The awkward part is that a lot of this spend is already in your account and you can't see it. When we covered ads in Google's AI Mode at the end of October, Google said every existing Search, Shopping and Performance Max campaign qualifies automatically. Bing's AI Overviews, which we covered in November, work the same way through existing campaigns. So few teams can say what share of their budget already lands inside an AI answer.
+
+JAMES: And the CMO?
+
+HANNAH: A pricing question. A channel that doubles in a year pulls new advertisers into a small amount of space, so prices are likely to rise as the auctions fill. The cheap learning comes early.
+
+JAMES: [thoughtfully] Cheap isn't the same as good, though. We covered the first study of ChatGPT ad returns last month.
+
+HANNAH: That was the working paper from Kaiser and Schulze. In US traffic a paid ChatGPT visit earned eighty-nine cents against two dollars forty-five for a paid Google visit. So you test for real sales, not for cheap clicks.
+
+JAMES: So our view, and it's in the article, is a ring-fenced test budget for ads inside AI answers, reported on its own, with an incrementality target. Incrementality meaning the sales you wouldn't have got anyway. The channel's growing too fast to leave unmeasured, and there's too little conversion data to fund it from a forecast.
+
+HANNAH: And for brand and SEO teams, WPP Media has a line that brands now compete to be recommended rather than found. The paid placement and the organic mention sit in the same answer. Search Console's new AI click data, which we covered last week, is the first way to measure the organic half from Google's side.
+
+JAMES: So, get AI on this. First, get AI on finding the AI line that's hiding in your current plan.
+
+HANNAH: Give it your twenty twenty-seven media plan and a campaign-level spend export from Google Ads and Microsoft Advertising. It hands back a draft budget line for ads in AI answers, separate from core search, with every assumption listed so finance can challenge it.
+
+JAMES: Second, get AI on running WPP Media's growth rates as a scenario.
+
+HANNAH: Give it your channel mix and last year's results, plus the growth figures from the article. It gives you two versions of twenty twenty-seven side by side, your own trend and the WPP Media case, and shows which channels lose money if AI search takes more.
+
+JAMES: And third, get AI on a monthly report that puts paid and organic AI visibility together.
+
+HANNAH: Set it as a monthly routine. Give it your AI ad spend and the AI Overview and AI Mode clicks from Search Console, and it gives you one page the board can read. The decision on what to move stays with a person.
+
+JAMES: The prompts are in the show notes. What don't we know?
+
+HANNAH: Quite a bit. WPP Media's public pages don't say which platforms count as generative search, so nobody outside its clients can say how much is Google, Microsoft or OpenAI. There's no UK figure for generative search. It doesn't say how much of the growth is new money and how much is moved out of normal search. The full method is for WPP clients only. And WPP sells media, so it has a commercial interest in growing channels.
+
+JAMES: [calmly] So the takeaway. Give ads inside AI answers their own line and their own test in your twenty twenty-seven plan, keep most of your search money where your conversion data supports it, and look again in June when the next edition comes out. The full article, with both forecast tables, is on manual-focus dot co dot uk.
+
+JAMES: If you'd like the next episode waiting for you, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want help putting a measurable AI search line into next year's plan, you can book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Find the line before you fund it.

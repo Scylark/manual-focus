@@ -1,0 +1,1164 @@
+---
+// Landing page for endurance sports teams. One idea carries it: a team's
+// season runs on partner money. The opening scene is a pinned canvas of
+// out-of-focus dots (every brand that could back a team). Scrolling
+// sharpens the ones that fit, gathers them into a team jersey, renewals
+// filling it from the hem up and new partners after them, then lays them
+// out as the season ahead, a course profile of races. Each beat introduces one strand
+// of the work. The example below is anonymous by agreement: the team, its
+// riders, staff, partners and owners are never named, and the page carries
+// no figures or targets (James, 7 Dec 2026). The sections reuse the
+// /business/ page's parts. Colours and fonts come from the theme tokens.
+import Base from '../layouts/Base.astro';
+import SEOHead from '../components/SEOHead.astro';
+import FocusObject from '../components/FocusObject.astro';
+import { url } from '../utils/paths';
+import '../styles/diagrams.css';
+
+const title = 'Partner funding and season planning for endurance sports teams';
+const description = 'Manual Focus runs the commercial side of endurance sports teams. We cost the season and find the partners who fund it.';
+const contact = `${url('/contact/')}?offer=team-support`;
+
+const steps = [
+  { name: 'Cost the season', q: 'What does the season need?', chip: 'Budget' },
+  { name: 'Agree the plan', q: 'What does the team offer partners?', chip: 'Owners sign off' },
+  { name: 'Research every brand', q: 'Who has a reason to say yes?', chip: 'AI research · people check' },
+  { name: 'Renew current partners', q: 'Who steps up first?', chip: 'Phone first' },
+  { name: 'Pitch new brands', q: 'What would this brand get?', chip: 'A page for each brand' },
+  { name: 'Run the pipeline', q: 'What moved this week?', chip: 'Weekly review' },
+  { name: 'Report to the owners', q: 'How is the season shaping up?', chip: 'One live plan', go: true },
+];
+
+const covers = [
+  {
+    tag: '/01 · PARTNER RESEARCH',
+    title: 'Finding the brands that fit',
+    items: [
+      'A conflict check on every brand against your partners and your rivals',
+      'A short list of brands worth a pitch written by hand',
+      'Title partner candidates from outside the sport',
+    ],
+  },
+  {
+    tag: '/02 · PARTNER FUNDING',
+    title: 'Funding the season',
+    items: [
+      'Renewal talks with the partners you already have',
+      'A page of the season programme made for each brand you pitch',
+      'A pipeline reviewed every week until the partner deadline',
+    ],
+  },
+  {
+    tag: '/03 · SEASON PLANNING',
+    title: 'Running the season',
+    items: [
+      'Options for the shape of the team, each one costed',
+      'A race calendar costed event by event',
+      'One live plan for the owners, updated as each deal lands',
+    ],
+  },
+];
+---
+<Base title={title} description={description} hideNavUntilScroll>
+  <SEOHead slot="seo" type="service" title={title} description={description} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'For teams', url: '/teams/' }]} />
+
+  <!-- THE SCENE. Hero plus the three strands, on one pinned stage. Without
+       JavaScript or with reduced motion the panels stack as plain sections. -->
+  <section class="scene" data-scene>
+    <div class="scene-stage">
+      <canvas class="scene-canvas" aria-hidden="true"></canvas>
+
+      <div class="container scene-inner">
+        <div class="scene-panel scene-panel-hero" data-beat="0">
+          <div class="eyebrow">MANUAL FOCUS · SHEFFIELD · TEAMS</div>
+          <h1 class="scene-headline">
+            Partner funding<br/>
+            and season planning<br/>
+            <em class="gradient-text">for endurance sports teams.</em>
+          </h1>
+          <p class="scene-lead">
+            <span class="lead-full">
+              Manual Focus runs the commercial side of endurance sports teams. We cost the
+              season and find the partners who fund it. The owners see every deal as it
+              lands. We ran this work for a professional cycling team.
+            </span>
+            <span class="lead-short">
+              We cost an endurance team's season and find the partners who fund it.
+            </span>
+          </p>
+          <div class="scene-ctas">
+            <a href={contact} class="btn-cta">Book a free working session</a>
+            <a href="#example" class="btn-ghost">See how the work ran</a>
+          </div>
+        </div>
+
+        <div class="scene-panel" data-beat="1">
+          <div class="eyebrow">01 · PARTNER RESEARCH</div>
+          <h2 class="scene-h2">Finding the brands that fit the team</h2>
+          <p class="scene-copy">
+            Plenty of brands look like a fit until you check. Some already back a rival
+            team. Others clash with a partner you have. We research every brand first, so
+            the team only pitches the ones with a reason to say yes.
+          </p>
+          <a href="#example" class="scene-link">How the research works</a>
+        </div>
+
+        <div class="scene-panel" data-beat="2">
+          <div class="eyebrow">02 · PARTNER FUNDING</div>
+          <h2 class="scene-h2">Signing the partners who fund the season</h2>
+          <p class="scene-copy">
+            We go to the partners you already have first, to renew them and ask the strongest
+            to put in more. After that, every new brand hears from a named person, with a
+            pitch and a page of the season programme written for that brand.
+          </p>
+          <a href="#example" class="scene-link">How the outreach ran</a>
+        </div>
+
+        <div class="scene-panel" data-beat="3">
+          <div class="eyebrow">03 · SEASON PLANNING</div>
+          <h2 class="scene-h2">Running the season on a costed plan</h2>
+          <p class="scene-copy">
+            We cost every race on the calendar and every rider contract. The owners get one
+            plan that shows what the season costs and who pays for it, updated as each deal
+            lands.
+          </p>
+          <a href="#covers" class="scene-link">What the work covers</a>
+        </div>
+      </div>
+
+      <div class="scene-scale mono" aria-hidden="true">
+        <span class="scene-scale-track"><span class="scene-scale-fill"></span></span>
+        <ol>
+          <li>The field</li>
+          <li>The fit</li>
+          <li>The deals</li>
+          <li>The season</li>
+        </ol>
+      </div>
+      <div class="scene-hint mono" aria-hidden="true">Scroll to pull focus</div>
+    </div>
+  </section>
+
+  <!-- EXAMPLE. The cycling team stays unnamed. No figures, targets or dates
+       that could identify it (James, 7 Dec 2026). -->
+  <section class="section section-alt tm-example" id="example-section">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">EXAMPLE</div>
+        <div class="ring-slot"><FocusObject size={260} tiltX={58} tiltY={18} spin={-140} scrollSpin={90} enterFrom="right" /></div>
+        <h2 id="example" class="tm-h2 reveal">Partner funding for a professional cycling team</h2>
+        <p class="tm-copy reveal">
+          We ran the partner programme for a professional cycling team ahead of its new
+          season. The team stays unnamed here. This is how the work ran, step by step.
+        </p>
+      </div>
+
+      <div class="post-content tm-figure reveal">
+        <figure class="dg dg-chain">
+          <div class="dg-head">
+            <span class="dg-kicker">Partner funding · the workflow</span>
+            <span class="dg-title">From the season budget to signed partners</span>
+          </div>
+          <ol class="dg-list dg-steps">
+            {steps.map((s, i) => (
+              <li class:list={['dg-step', 'dg-card', { 'dg-go': s.go }]}>
+                <span class="dg-num">{i + 1}</span>
+                <span>
+                  <span class="dg-strong">{s.name}</span>
+                  <span class="dg-q">{s.q}</span>
+                  <span class="dg-chip">{s.chip}</span>
+                </span>
+              </li>
+            ))}
+          </ol>
+          <div class="dg-note">
+            Each brand got an email that opened with a line written for it. A link took it to
+            a page of the season programme made for that brand. A named person sent every
+            email from their own mailbox.
+          </div>
+        </figure>
+      </div>
+
+      <div class="tm-result reveal">
+        <p class="tm-result-label mono">THE RESULT</p>
+        <p class="tm-result-claim">The season is funded and the owners are happy with the work.</p>
+        <p class="tm-result-copy">
+          Most current partners raised their commitment. Some moved from supplying product to
+          paying cash. New partners signed from the outreach.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT THE WORK COVERS -->
+  <section class="section tm-covers" id="covers-section">
+    <div class="container">
+      <div class="eyebrow">WHAT THE WORK COVERS</div>
+      <h2 id="covers" class="tm-h2 reveal">What the work covers</h2>
+      <div class="ways-grid stagger">
+        {covers.map((c) => (
+          <article class="way-card">
+            <div class="way-num mono">{c.tag}</div>
+            <h3>{c.title}</h3>
+            <ul class="tm-list">
+              {c.items.map((item) => <li>{item}</li>)}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO START -->
+  <section class="section section-alt tm-start" id="start-section">
+    <div class="container">
+      <div class="eyebrow">HOW TO START</div>
+      <h2 id="start" class="tm-h2 reveal">How to start</h2>
+      <p class="tm-copy reveal">
+        Partner deals take months to land, so the work starts long before the first race.
+        We work as a team's commercial lead on a retainer through the season. It suits team owners and managers who need
+        partner income to run the season.
+      </p>
+      <p class="tm-note reveal">
+        Every engagement starts with a free 30-minute working session. The other ways to work
+        with us are on the <a href={url('/services/')}>services page</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- CTA CLOSE -->
+  <section class="section cta-close dwell-pin">
+    <div class="dwell-pin-stage">
+      <FocusObject size={520} tiltX={60} tiltY={-20} spin={160} scrollSpin={100} style="top: -100px; left: -120px;" enterFrom="left" />
+      <FocusObject size={360} tiltX={50} tiltY={25} spin={-130} scrollSpin={-90} style="bottom: -80px; right: -60px;" enterFrom="right" />
+      <div class="container cta-close-inner">
+        <h2 class="cta-headline reveal">
+          Book a free<br/>
+          <span class="gradient-text">working session</span>
+        </h2>
+        <p class="cta-sub reveal">Bring the season you're planning. We'll work out the shape of the work in 30 minutes.</p>
+        <ol class="cta-steps stagger">
+          <li><span class="mono">01</span> We meet for a free 30-minute working session</li>
+          <li><span class="mono">02</span> You get a written scope with the cost before anything starts</li>
+          <li><span class="mono">03</span> Work starts, with a plan in the first month</li>
+        </ol>
+        <a href={contact} class="btn-cta reveal">Book a free working session</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  /* ============================
+     THE SCENE
+     Static by default: the panels stack as ordinary blocks. The script
+     adds .is-live, which makes the section tall, pins the stage and lets
+     the canvas and the panels follow the scroll. The same scene as the
+     /business/ page, with its own picture.
+     ============================ */
+  .scene { position: relative; background: var(--color-bg); }
+  .scene-stage { position: relative; }
+  .scene-canvas { display: none; }
+  .scene-inner { position: relative; z-index: 2; padding-block: var(--space-xl); display: grid; gap: var(--space-xl); }
+  .scene-scale, .scene-hint { display: none; }
+
+  .scene-headline {
+    font-size: clamp(2.1rem, 4.9vw, 4.5rem);
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    margin-top: var(--space-sm);
+  }
+  .scene-headline em { font-style: italic; }
+  .scene-lead {
+    margin-top: var(--space-md);
+    font-size: var(--font-size-lg);
+    line-height: 1.5;
+    color: var(--color-text);
+    max-width: 58ch;
+  }
+  .scene-ctas { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-md); }
+  .scene-h2 { font-size: clamp(2rem, 4.6vw, 4.25rem); line-height: 0.98; max-width: 14ch; }
+  .scene-copy {
+    margin-top: var(--space-md);
+    font-size: var(--font-size-lg);
+    line-height: 1.5;
+    color: var(--color-text-secondary);
+    max-width: 44ch;
+  }
+  .scene-link {
+    display: inline-block;
+    margin-top: var(--space-md);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-text);
+    text-decoration: underline;
+    text-decoration-color: var(--color-cta-start);
+    text-underline-offset: 0.4em;
+  }
+  .scene-link::after { content: ' ↓'; }
+
+  .scene.is-live { height: 460vh; }
+  .scene.is-live .scene-stage {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100svh;
+    overflow: hidden;
+  }
+  .scene.is-live .scene-canvas {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+  }
+  .scene.is-live .scene-inner { position: absolute; inset: 0; padding-block: 0; display: block; }
+  .scene.is-live .scene-panel {
+    --base: -50%;
+    position: absolute;
+    left: var(--space-md);
+    top: 50%;
+    width: min(46%, 620px);
+    opacity: 0;
+    pointer-events: none;
+    transform: translate3d(0, calc(var(--base) + var(--dy, 0px)), 0);
+    will-change: opacity, transform;
+  }
+  .scene.is-live .scene-panel-hero { width: min(82%, 1040px); opacity: 1; pointer-events: auto; }
+
+  .scene.is-live .scene-scale {
+    display: block;
+    position: absolute;
+    z-index: 3;
+    left: var(--space-md);
+    right: var(--space-md);
+    bottom: 1.5rem;
+    max-width: calc(var(--max-width) - 2 * var(--space-md));
+    margin-inline: auto;
+  }
+  .scene-scale-track { display: block; height: 1px; background: var(--color-line); }
+  .scene-scale-fill { display: block; height: 1px; width: 0; background: var(--color-cta-gradient); }
+  .scene-scale ol {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0.6rem 0 0;
+    padding: 0;
+  }
+  .scene-scale li {
+    font-size: 0.62rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    transition: color 0.3s ease;
+  }
+  .scene-scale li.is-active { color: var(--color-text); }
+  .scene.is-live .scene-hint {
+    display: block;
+    position: absolute;
+    z-index: 3;
+    right: var(--space-md);
+    bottom: 4.5rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+  }
+
+  .lead-short { display: none; }
+
+  /* ============================
+     SECTION HEADS. Copy on the left, the spinning rings in a slot of
+     their own on the right, as on /business/.
+     ============================ */
+  .tm-example { overflow: hidden; }
+  .tm-example > .container { position: relative; z-index: 2; }
+  .sec-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "eyebrow ring"
+      "h2      ring"
+      "copy    ring";
+    column-gap: var(--space-lg);
+    align-items: start;
+  }
+  .sec-head > .eyebrow { grid-area: eyebrow; justify-self: start; }
+  .sec-head > .tm-h2 { grid-area: h2; }
+  .sec-head > .tm-copy { grid-area: copy; }
+  .ring-slot {
+    grid-area: ring;
+    align-self: center;
+    position: relative;
+    width: clamp(150px, 17vw, 250px);
+    aspect-ratio: 1;
+  }
+  .ring-slot :global(.focus-object) { inset: 0; width: 100%; transform: translate(0, 30px); }
+  .ring-slot :global(.focus-object.has-entered) { transform: translate(0, 0); }
+  .ring-slot :global(.focus-object__scroll) { transform: rotateZ(var(--scroll-rot, 0deg)); }
+
+  .tm-h2 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    max-width: 1000px;
+    position: relative;
+    z-index: 2;
+  }
+  .tm-copy {
+    margin-top: var(--space-md);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-lg);
+    line-height: 1.6;
+    max-width: 760px;
+  }
+  .tm-note {
+    margin-top: var(--space-md);
+    color: var(--color-text-secondary);
+    max-width: 760px;
+    line-height: 1.6;
+  }
+  .tm-note a {
+    color: var(--color-text);
+    text-decoration: underline;
+    text-decoration-color: var(--color-cta-start);
+    text-underline-offset: 0.2em;
+  }
+  .tm-figure { margin-top: var(--space-lg); }
+  .tm-figure :global(.dg) { margin: 0; }
+
+  /* ============================
+     THE RESULT. One statement, set large, with the detail under it.
+     ============================ */
+  .tm-result {
+    position: relative;
+    margin-top: var(--space-lg);
+    padding: clamp(1.5rem, 3.5vw, 2.75rem);
+    border: 1px solid var(--color-line);
+    border-radius: 12px;
+    background: var(--color-bg);
+    overflow: hidden;
+  }
+  .tm-result::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--color-cta-gradient);
+  }
+  .tm-result p { margin: 0; }
+  .tm-result-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+    color: var(--color-cta-start);
+  }
+  .tm-result .tm-result-claim {
+    margin-top: var(--space-sm);
+    max-width: 28ch;
+    text-wrap: balance;
+    font-family: var(--font-display);
+    font-size: clamp(1.7rem, 3.6vw, 3rem);
+    line-height: 1.02;
+    text-transform: uppercase;
+    color: var(--color-text);
+  }
+  .tm-result .tm-result-copy {
+    margin-top: var(--space-md);
+    max-width: 62ch;
+    font-size: var(--font-size-lg);
+    line-height: 1.55;
+    color: var(--color-text);
+  }
+
+  /* ============================
+     CARDS. The home page's way-card grid.
+     ============================ */
+  .ways-grid {
+    margin-top: var(--space-lg);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1px;
+    background: var(--color-line);
+    border: 1px solid var(--color-line);
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+    z-index: 2;
+  }
+  .way-card {
+    position: relative;
+    padding: var(--space-md);
+    background: var(--color-bg);
+    transition: background 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .way-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(60% 50% at 0% 0%, rgba(255, 45, 120, 0.08), transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+  }
+  .way-card:hover::before { opacity: 1; }
+  .way-card > * { position: relative; z-index: 1; }
+  .way-num {
+    font-size: 0.7rem;
+    color: var(--color-text-secondary);
+    letter-spacing: 0.12em;
+    margin-bottom: var(--space-md);
+  }
+  .way-card h3 {
+    font-size: clamp(1.25rem, 1.8vw, 1.75rem);
+    margin-bottom: var(--space-sm);
+  }
+  .tm-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 0.65rem;
+  }
+  .tm-list li {
+    position: relative;
+    padding-left: 1rem;
+    line-height: 1.5;
+    color: color-mix(in srgb, var(--color-text) 86%, transparent);
+  }
+  .tm-list li::before {
+    content: '·';
+    position: absolute;
+    left: 0;
+    color: var(--color-cta-start);
+    font-weight: 700;
+  }
+  @media (min-width: 1024px) {
+    .ways-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  /* ============================
+     CTA CLOSE, as on the home page
+     ============================ */
+  .cta-close {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+  }
+  .cta-close-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-md);
+    position: relative;
+    z-index: 2;
+  }
+  .cta-headline {
+    font-size: clamp(2rem, 6vw, 5rem);
+    max-width: 1100px;
+    line-height: 1;
+  }
+  .cta-sub {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-lg);
+    max-width: 540px;
+  }
+  .cta-steps {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: var(--space-xs);
+    text-align: left;
+  }
+  .cta-steps li {
+    font-size: var(--font-size-body);
+    color: var(--color-text);
+  }
+  .cta-steps .mono {
+    color: var(--color-cta-start);
+    margin-right: var(--space-xs);
+  }
+
+  /* ============================
+     DWELL-PIN. The same sticky stage the home page uses.
+     ============================ */
+  .section.dwell-pin,
+  .dwell-pin {
+    padding-block: 0;
+    position: relative;
+    background: var(--color-bg);
+    overflow: visible;
+  }
+  .dwell-pin::after {
+    content: "";
+    display: block;
+    height: 50vh;
+    background: inherit;
+  }
+  .dwell-pin-stage {
+    position: sticky;
+    top: 0;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    padding-block: var(--space-lg);
+    width: 100%;
+    background: var(--color-bg);
+    overflow: hidden;
+  }
+  .dwell-pin-stage > .container { width: 100%; }
+
+  /* Short desktop windows. The hero takes the short lead so the scene
+     still pins. */
+  @media (max-height: 760px) and (min-width: 768px) {
+    .scene-headline { font-size: clamp(1.8rem, 6.4vh, 3.5rem); }
+    .scene-lead { font-size: clamp(0.95rem, 2.5vh, 1.2rem); }
+    .scene-h2 { font-size: clamp(1.6rem, 6vh, 3.25rem); }
+    .scene-copy { font-size: clamp(0.95rem, 2.5vh, 1.2rem); margin-top: var(--space-sm); }
+    .scene-link { margin-top: var(--space-sm); }
+  }
+  @media (max-height: 700px) and (min-width: 768px) {
+    .lead-full { display: none; }
+    .lead-short { display: inline; }
+    .scene .eyebrow { margin-bottom: var(--space-sm); }
+    .scene-lead { margin-top: var(--space-sm); }
+    .scene-ctas { margin-top: 1.25rem; }
+    .scene-ctas .btn-cta, .scene-ctas .btn-ghost { padding: 0.8rem 1.5rem; font-size: 0.9rem; }
+  }
+  @media (min-width: 769px) and (max-width: 1100px) {
+    .cta-headline { font-size: clamp(2rem, 5.5vw, 3.25rem); }
+  }
+
+  /* Phones. Everything is sized to fit the short screen a phone browser
+     leaves once its toolbars are showing, so the scene still pins. These
+     rules sit last so they win over the base rules above. */
+  @media (max-width: 767px) {
+    .scene.is-live { height: 420vh; }
+    .lead-full { display: none; }
+    .lead-short { display: inline; }
+    .scene .eyebrow { font-size: 0.62rem; letter-spacing: 0.14em; margin-bottom: 0.75rem; }
+    .scene .eyebrow::before { width: 1.5rem; }
+    .scene-headline { font-size: clamp(1.6rem, 7.5vw, 2.6rem); margin-top: 0; }
+    .scene-lead { font-size: 1rem; margin-top: var(--space-sm); }
+    .scene-ctas { flex-direction: column; align-items: flex-start; gap: 0.85rem; margin-top: 1.25rem; }
+    .scene-ctas .btn-ghost {
+      border: 0;
+      padding: 0.25rem 0;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-decoration: underline;
+      text-decoration-color: var(--color-cta-start);
+      text-underline-offset: 0.4em;
+    }
+    .scene-h2 { font-size: clamp(1.5rem, 6.8vw, 2.2rem); max-width: none; }
+    .scene-copy { font-size: 0.95rem; margin-top: var(--space-sm); }
+    .scene-link { margin-top: var(--space-sm); font-size: 0.7rem; }
+    .scene.is-live .scene-panel {
+      --base: 0%;
+      left: 1.25rem;
+      right: 1.25rem;
+      width: auto;
+      top: auto;
+      bottom: 4rem;
+    }
+    .scene.is-live .scene-panel-hero { --base: -50%; top: 50%; bottom: auto; width: auto; }
+    .scene.is-live .scene-scale { left: 1.25rem; right: 1.25rem; bottom: 1rem; }
+    .scene-scale li { font-size: 0.55rem; letter-spacing: 0.12em; }
+    .scene.is-live .scene-hint { display: none; }
+
+    .sec-head {
+      grid-template-areas:
+        "eyebrow ring"
+        "h2      h2"
+        "copy    copy";
+      column-gap: var(--space-sm);
+    }
+    .sec-head > .eyebrow { align-self: end; }
+    .ring-slot { width: 84px; align-self: end; margin-bottom: 0.4rem; }
+    .section { overflow-x: clip; }
+    .section.dwell-pin::after { height: 80vh; }
+    .tm-h2 { font-size: clamp(1.75rem, 7vw, 2.5rem); }
+    .tm-copy { font-size: 1rem; }
+    .tm-result .tm-result-claim { font-size: clamp(1.45rem, 7vw, 2rem); }
+    .tm-result .tm-result-copy { font-size: 1rem; }
+    .cta-headline { font-size: clamp(1.75rem, 8vw, 3rem); }
+    .btn-cta, .btn-ghost { padding: 0.85rem 1.4rem; font-size: 0.85rem; }
+    .way-card { padding: 1.5rem 1.25rem; }
+  }
+  @media (max-width: 767px) and (max-height: 620px) {
+    .scene-headline { font-size: 1.5rem; }
+    .scene-h2 { font-size: 1.35rem; }
+    .scene-copy { font-size: 0.9rem; line-height: 1.45; }
+  }
+</style>
+
+<script>
+  // The funding scene. One canvas of dots, driven by scroll position.
+  //   Beat 0  field    every brand that could back a team, out of focus
+  //   Beat 1  fit      the brands that fit sharpen and gather, the rest fade
+  //   Beat 2  kit      they fill a team jersey, renewals from the hem up in
+  //                    one colour, then new partners in another, until the
+  //                    kit is full
+  //   Beat 3  season   the kit lays out as the season ahead, a course profile
+  //                    of races across the months
+  // Colours come from the theme tokens and follow the light and dark toggle.
+  // With reduced motion the script never starts and the panels stay stacked.
+  const scene = document.querySelector<HTMLElement>('[data-scene]');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (scene && !reduceMotion) {
+    const stage = scene.querySelector<HTMLElement>('.scene-stage')!;
+    const inner = scene.querySelector<HTMLElement>('.scene-inner')!;
+    const canvas = scene.querySelector<HTMLCanvasElement>('.scene-canvas')!;
+    const ctx = canvas.getContext('2d');
+    const panels = Array.from(scene.querySelectorAll<HTMLElement>('.scene-panel'));
+    const ticks = Array.from(scene.querySelectorAll<HTMLElement>('.scene-scale li'));
+    const fill = scene.querySelector<HTMLElement>('.scene-scale-fill');
+    const hint = scene.querySelector<HTMLElement>('.scene-hint');
+
+    if (ctx) {
+      // The pinned layout only goes live when every panel fits the stage.
+      // On a short screen (a small phone, a phone on its side) a panel
+      // would be clipped, so the scene stays as plain stacked sections.
+      let live = false;
+      // On phones the canvas action sits in a band under the nav. The band
+      // takes whatever height the tallest strand panel leaves free.
+      const SLIM_TOP = 92;
+      let slimBottom = SLIM_TOP + 140;
+      const fitsStage = () => {
+        scene.classList.add('is-live');
+        const h = stage.clientHeight;
+        let ok: boolean;
+        if (stage.clientWidth >= 768) {
+          ok = panels.every((el) => el.offsetHeight <= h - 112);
+        } else {
+          const tallest = Math.max(...panels.slice(1).map((el) => el.offsetHeight));
+          slimBottom = Math.min(h - 64 - tallest - 38, SLIM_TOP + h * 0.42);
+          ok = panels[0].offsetHeight <= h - 96 && slimBottom - SLIM_TOP >= 118;
+        }
+        scene.classList.toggle('is-live', ok);
+        return ok;
+      };
+      const applyFit = () => {
+        const ok = fitsStage();
+        if (ok === live) return;
+        live = ok;
+        if (!live) {
+          panels.forEach((el) => {
+            el.style.opacity = '';
+            el.style.pointerEvents = '';
+            el.style.removeProperty('--dy');
+          });
+        }
+      };
+
+      type RGB = [number, number, number];
+      type Dot = {
+        nx: number; ny: number; ax: number; ay: number;
+        depth: number; phase: number; delay: number; u: number;
+        fit: boolean; bx: number; by: number; sx: number; sy: number;
+        noise: RGB; c1: RGB; c2: RGB; c3: RGB;
+      };
+
+      // Seeded, so the field looks the same on every visit.
+      let seed = 20261207;
+      const rnd = () => {
+        seed = (seed + 0x6d2b79f5) | 0;
+        let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+
+      const CAPTIONS = ['Every brand that could back a team', 'The brands that fit', 'Renewals first, then new partners', 'The season, costed race by race'];
+      const MONTHS = ['Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep'];
+      const slim0 = window.innerWidth < 768;
+      const COUNT = slim0 ? 440 : 980;
+      // The kit. A plain short-sleeved jersey on a grid of dots, one dot per
+      // partner. The outline is in units of the grid, top down, left half
+      // only. It mirrors to the right and the round neck is cut from the top.
+      const KIT_COLS = slim0 ? 16 : 24;
+      const KIT_ROWS = slim0 ? 14 : 23;
+      const KIT_HALF: [number, number][] = [[0.41, 0], [0.27, 0.05], [0.02, 0.25], [0.11, 0.44], [0.25, 0.35], [0.255, 1]];
+      const KIT_OUTLINE = [...KIT_HALF, ...KIT_HALF.slice().reverse().map(([u, v]): [number, number] => [1 - u, v])];
+      const NECK_RX = 0.09;
+      const NECK_RY = 0.08;
+      const inKit = (u: number, v: number) => {
+        if (((u - 0.5) / NECK_RX) ** 2 + (v / NECK_RY) ** 2 < 1) return false;
+        let inside = false;
+        for (let i = 0, j = KIT_OUTLINE.length - 1; i < KIT_OUTLINE.length; j = i++) {
+          const [ui, vi] = KIT_OUTLINE[i];
+          const [uj, vj] = KIT_OUTLINE[j];
+          if ((vi > v) !== (vj > v) && u < ((uj - ui) * (v - vi)) / (vj - vi) + ui) inside = !inside;
+        }
+        return inside;
+      };
+      // Cells run from the hem up, so the order they are listed in is the
+      // order they fill. by counts rows from the bottom.
+      const kitCells: { bx: number; by: number }[] = [];
+      for (let by = 0; by < KIT_ROWS; by++) {
+        for (let bx = 0; bx < KIT_COLS; bx++) {
+          if (inKit((bx + 0.5) / KIT_COLS, (KIT_ROWS - by - 0.5) / KIT_ROWS)) kitCells.push({ bx, by });
+        }
+      }
+      const FIT = kitCells.length;
+      // Renewals take whole rows from the hem up, a little under half the
+      // kit. New partners fill the rest, the chest and the sleeves.
+      let RENEW_ROWS = 0;
+      for (let n = 0; n < FIT * 0.45; RENEW_ROWS++) n += kitCells.filter((c) => c.by === RENEW_ROWS).length;
+      // The season. Columns of dots whose tops trace a course profile, with
+      // three climbs through the year. Every column holds at least two dots.
+      const SEASON_COLS = slim0 ? 24 : 36;
+      const profile = (x: number) =>
+        0.3 + 0.6 * Math.exp(-(((x - 0.2) / 0.09) ** 2)) + 0.95 * Math.exp(-(((x - 0.53) / 0.11) ** 2))
+        + 0.5 * Math.exp(-(((x - 0.83) / 0.07) ** 2)) + 0.07 * Math.sin(x * 29);
+      const raw = Array.from({ length: SEASON_COLS }, (_, c) => profile((c + 0.5) / SEASON_COLS));
+      const rawSum = raw.reduce((n, v) => n + v, 0);
+      const heights = raw.map((v) => Math.max(2, Math.floor((v / rawSum) * FIT)));
+      let spare = FIT - heights.reduce((n, v) => n + v, 0);
+      const byShare = raw.map((v, c) => ({ c, f: (v / rawSum) * FIT - Math.floor((v / rawSum) * FIT) })).sort((a, b) => b.f - a.f);
+      for (let i = 0; spare > 0; i = (i + 1) % SEASON_COLS, spare--) heights[byShare[i].c]++;
+      for (let i = SEASON_COLS - 1; spare < 0; i = (i + SEASON_COLS - 1) % SEASON_COLS) {
+        if (heights[i] > 2) { heights[i]--; spare++; }
+      }
+      const MAX_H = Math.max(...heights);
+
+      const dots: Dot[] = [];
+      for (let i = 0; i < COUNT; i++) {
+        const fit = i < FIT;
+        dots.push({
+          nx: rnd(), ny: rnd(), ax: (rnd() + rnd()) / 2, ay: (rnd() + rnd()) / 2,
+          depth: 0.25 + rnd() * 0.75, phase: rnd() * Math.PI * 2, delay: rnd() * 0.35,
+          u: rnd(), fit,
+          bx: fit ? kitCells[i].bx : 0, by: fit ? kitCells[i].by : 0, sx: 0, sy: 0,
+          noise: [0, 0, 0], c1: [0, 0, 0], c2: [0, 0, 0], c3: [0, 0, 0],
+        });
+      }
+      // The kit's left columns become the early season, so the dots travel
+      // a short way when the kit lays out as the calendar.
+      const fits = dots.filter((d) => d.fit).sort((a, b) => a.bx - b.bx || a.by - b.by);
+      let k = 0;
+      heights.forEach((h, c) => {
+        for (let r = 0; r < h; r++, k++) { fits[k].sx = c; fits[k].sy = r; }
+      });
+
+      // Theme colours.
+      let cA: RGB = [255, 45, 120];
+      let cB: RGB = [192, 38, 211];
+      let cC: RGB = [0, 229, 255];
+      let cMuted: RGB = [134, 129, 122];
+      let cText: RGB = [242, 237, 230];
+      const hex = (v: string, fallback: RGB): RGB => {
+        const m = v.trim().match(/^#([0-9a-f]{6})$/i);
+        if (!m) return fallback;
+        const n = parseInt(m[1], 16);
+        return [n >> 16, (n >> 8) & 255, n & 255];
+      };
+      const mix = (a: RGB, b: RGB, t: number): RGB => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+      const grad = (u: number): RGB => (u < 0.5 ? mix(cA, cB, u * 2) : mix(cB, cC, (u - 0.5) * 2));
+      const readColours = () => {
+        const cs = getComputedStyle(document.documentElement);
+        cA = hex(cs.getPropertyValue('--color-cta-start'), cA);
+        cB = hex(cs.getPropertyValue('--color-cta-mid'), cB);
+        cC = hex(cs.getPropertyValue('--color-cta-end'), cC);
+        cMuted = hex(cs.getPropertyValue('--color-text-muted'), cMuted);
+        cText = hex(cs.getPropertyValue('--color-text'), cText);
+        for (const d of dots) {
+          d.noise = grad(d.u);
+          if (!d.fit) continue;
+          d.c1 = grad(d.u);
+          // Two solid colours, so renewals and new partners read apart.
+          d.c2 = d.by < RENEW_ROWS ? cA : cC;
+          d.c3 = grad(d.sx / (SEASON_COLS - 1));
+        }
+      };
+      readColours();
+      new MutationObserver(readColours).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+      // Geometry. The action sits right of the copy on wide screens and
+      // above it on phones.
+      let W = 0;
+      let H = 0;
+      let dpr = 1;
+      let narrow = false;
+      let ready = false;
+      const box = { x0: 0, y0: 0, x1: 0, y1: 0 };
+      const FRAME_PAD = 22;
+      let colL = 0;
+      let colR = 0;
+      const resize = () => {
+        applyFit();
+        const r = stage.getBoundingClientRect();
+        W = r.width;
+        H = r.height;
+        narrow = W < 768;
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.round(W * dpr);
+        canvas.height = Math.round(H * dpr);
+        const ir = inner.getBoundingClientRect();
+        const gutter = parseFloat(getComputedStyle(inner).paddingLeft) || 0;
+        colL = ir.left - r.left + gutter;
+        colR = ir.right - r.left - gutter;
+        if (narrow) {
+          box.x0 = W * 0.09; box.x1 = W * 0.91; box.y0 = SLIM_TOP; box.y1 = slimBottom;
+        } else {
+          box.x0 = colL + (colR - colL) * 0.56 + FRAME_PAD; box.x1 = colR - FRAME_PAD; box.y0 = H * 0.2; box.y1 = H * 0.78;
+        }
+        // Sizing a canvas clears it, so repaint straight away.
+        if (ready) draw(performance.now());
+      };
+      resize();
+      new ResizeObserver(resize).observe(stage);
+
+      const clamp = (v: number) => (v < 0 ? 0 : v > 1 ? 1 : v);
+      const seg = (p: number, a: number, b: number) => clamp((p - a) / (b - a));
+      const ease = (t: number) => t * t * (3 - 2 * t);
+      const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
+
+      let target = 0;
+      let smooth = 0;
+      let pos = 0;
+      const measure = () => {
+        const r = scene.getBoundingClientRect();
+        const travel = r.height - window.innerHeight;
+        target = travel > 0 ? clamp(-r.top / travel) : 0;
+      };
+
+      // Keyboard users tab into panels that are faded out. Bring the
+      // matching beat on screen when one takes focus.
+      const HOLDS = [0, 0.38, 0.68, 0.96];
+      panels.forEach((el, i) => {
+        el.addEventListener('focusin', () => {
+          if (!live || Math.abs(pos - i) < 0.4) return;
+          const r = scene.getBoundingClientRect();
+          window.scrollTo({ top: window.scrollY + r.top + HOLDS[i] * (r.height - window.innerHeight), behavior: 'instant' as ScrollBehavior });
+        });
+      });
+
+      const corner = (x: number, y: number, dx: number, dy: number, len: number) => {
+        ctx.beginPath();
+        ctx.moveTo(x + dx * len, y);
+        ctx.lineTo(x, y);
+        ctx.lineTo(x, y + dy * len);
+        ctx.stroke();
+      };
+      const rgba = (c: RGB, a: number) => `rgba(${c[0] | 0},${c[1] | 0},${c[2] | 0},${a.toFixed(3)})`;
+
+      let running = false;
+      let raf = 0;
+      let last = 0;
+      const frame = (now: number) => {
+        if (!running) return;
+        raf = requestAnimationFrame(frame);
+        draw(now);
+      };
+      const draw = (now: number) => {
+        if (!live) return;
+        measure();
+        // Ease towards the scroll position by elapsed time, so the motion
+        // feels the same at any frame rate.
+        const dt = last ? Math.min((now - last) / 1000, 1) : 1;
+        last = now;
+        smooth += (target - smooth) * (1 - Math.exp(-dt * 9));
+        if (Math.abs(target - smooth) < 0.0004) smooth = target;
+
+        const t = now / 1000;
+        const t1 = seg(smooth, 0.13, 0.31);
+        const t2 = seg(smooth, 0.43, 0.61);
+        const t3 = seg(smooth, 0.73, 0.9);
+        pos = t1 + t2 + t3;
+
+        // Copy panels cross-fade around their beat.
+        panels.forEach((el, i) => {
+          const d = pos - i;
+          const o = clamp(1 - Math.abs(d) * 2.4);
+          el.style.opacity = o.toFixed(3);
+          el.style.setProperty('--dy', `${(-d * 44).toFixed(1)}px`);
+          el.style.pointerEvents = o > 0.6 ? 'auto' : 'none';
+        });
+        const active = Math.round(pos);
+        ticks.forEach((el, i) => el.classList.toggle('is-active', i === active));
+        if (fill) fill.style.width = `${(smooth * 100).toFixed(2)}%`;
+        if (hint) hint.style.opacity = clamp(1 - t1 * 3).toFixed(2);
+
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, W, H);
+
+        const bw = box.x1 - box.x0;
+        const bh = box.y1 - box.y0;
+        const bokeh = narrow ? 9 : 15;
+
+        // The kit. It sits left in the frame, with its labels to its right.
+        const labelRoom = narrow ? 84 : 150;
+        const gap2 = Math.max(4.5, Math.min(narrow ? 9.5 : 14, (bh - (narrow ? 34 : 70)) / KIT_ROWS, (bw * 0.96 - labelRoom) / KIT_COLS));
+        const kitW = KIT_COLS * gap2;
+        const kitH = KIT_ROWS * gap2;
+        const kitX0 = narrow ? box.x0 + 2 : box.x0 + bw * 0.04;
+        const kitBase = box.y0 + bh / 2 + kitH / 2 + (narrow ? 6 : 10);
+        const r2 = Math.min(narrow ? 2.4 : 3.3, gap2 * 0.34);
+
+        // The season. Columns across the frame, months along the base.
+        const colW3 = bw / SEASON_COLS;
+        const gap3 = Math.max(3.5, Math.min(narrow ? 9 : 13, (bh - (narrow ? 30 : 66)) / MAX_H, colW3 * 1.05));
+        const base3 = box.y1 - (narrow ? 20 : 34);
+        const r3 = Math.min(narrow ? 2.1 : 3, colW3 * 0.3, gap3 * 0.36);
+
+        // Soft dots sit quieter behind the copy than beside it.
+        const colW0 = colR - colL;
+        const quiet = (x: number) => (narrow ? 0.55 : 0.32 + 0.68 * ease(clamp((x - (colL + colW0 * 0.4)) / (colW0 * 0.34))));
+
+        for (const d of dots) {
+          const e1 = ease(clamp(t1 * 1.35 - d.delay));
+          const x0 = d.nx * W;
+          const y0 = d.ny * H;
+          const drift = 14 * d.depth;
+          let x: number;
+          let y: number;
+          let radius: number;
+          let alpha: number;
+          let rgb: RGB;
+          const soft = 0.07 + d.depth * 0.13;
+
+          if (!d.fit) {
+            // Not a fit. Stays soft, drifts out and fades.
+            const e2 = ease(clamp(t2 * 1.35 - d.delay));
+            x = x0 + (x0 - W / 2) * 0.08 * e1 + Math.sin(t * 0.25 + d.phase) * drift;
+            y = y0 + (y0 - H / 2) * 0.08 * e1 + Math.cos(t * 0.21 + d.phase) * drift;
+            radius = 3 + d.depth * bokeh;
+            alpha = soft * quiet(x) * (1 - 0.6 * e1) * (1 - 0.7 * e2);
+            rgb = mix(d.noise, cMuted, e1);
+          } else {
+            // The kit fills from the hem up as the beat plays. Renewals
+            // land in the first half of the beat, new partners in the second.
+            const s2 = d.by < RENEW_ROWS
+              ? 0.2 * (d.by / Math.max(1, RENEW_ROWS - 1))
+              : 0.46 + 0.1 * ((d.by - RENEW_ROWS) / Math.max(1, KIT_ROWS - 1 - RENEW_ROWS));
+            const e2 = ease(clamp((t2 - s2 - d.delay * 0.08) / 0.41));
+            const e3 = ease(clamp(t3 * 1.35 - (d.sx / SEASON_COLS) * 0.3));
+            const x1 = box.x0 + (0.06 + 0.88 * d.ax) * bw;
+            const y1 = box.y0 + (0.1 + 0.8 * d.ay) * bh;
+            const x2 = kitX0 + (d.bx + 0.5) * gap2;
+            const y2 = kitBase - (d.by + 0.5) * gap2;
+            const x3 = box.x0 + (d.sx + 0.5) * colW3;
+            const y3 = base3 - (d.sy + 0.5) * gap3;
+            const calm = 1 - 0.75 * e1 - 0.25 * e2;
+            x = lerp(lerp(lerp(x0, x1, e1), x2, e2), x3, e3) + Math.sin(t * 0.25 + d.phase) * drift * calm;
+            y = lerp(lerp(lerp(y0, y1, e1), y2, e2), y3, e3) + Math.cos(t * 0.21 + d.phase) * drift * calm;
+            const r1 = narrow ? 2.4 : 3.2;
+            radius = lerp(lerp(lerp(3 + d.depth * bokeh, r1, e1), r2, e2), r3, e3);
+            alpha = lerp(soft * quiet(x), 0.95, e1);
+            rgb = mix(mix(mix(d.noise, d.c1, e1), d.c2, e2), d.c3, e3);
+          }
+
+          if (alpha < 0.006) continue;
+          ctx.beginPath();
+          ctx.arc(x, y, radius, 0, Math.PI * 2);
+          ctx.fillStyle = rgba(rgb, alpha);
+          ctx.fill();
+          if (radius > 6) {
+            ctx.lineWidth = 1;
+            ctx.strokeStyle = rgba(rgb, alpha * 1.4);
+            ctx.stroke();
+          }
+        }
+
+        // Viewfinder brackets. They frame the whole stage at first, then
+        // close on the action as the focus pulls.
+        const eb = ease(t1);
+        const pad = narrow ? 14 : FRAME_PAD;
+        const inset = narrow ? 14 : 28;
+        const bx0 = lerp(inset, box.x0 - pad, eb);
+        const by0 = lerp(inset, box.y0 - pad, eb);
+        const bx1 = lerp(W - inset, box.x1 + pad, eb);
+        const by1 = lerp(H - inset, box.y1 + pad, eb);
+        const len = narrow ? 12 : 18;
+        ctx.lineWidth = 1.5;
+        ctx.strokeStyle = rgba(cText, lerp(0.22, 0.5, eb));
+        corner(bx0, by0, 1, 1, len);
+        corner(bx1, by0, -1, 1, len);
+        corner(bx0, by1, 1, -1, len);
+        corner(bx1, by1, -1, -1, len);
+
+        // Captions and labels, set in the site's mono face.
+        const mono = getComputedStyle(document.documentElement).getPropertyValue('--font-mono') || 'monospace';
+        const size = narrow ? 8.5 : 11;
+        ctx.font = `500 ${size}px ${mono}`;
+        (ctx as CanvasRenderingContext2D & { letterSpacing?: string }).letterSpacing = narrow ? '1px' : '2.4px';
+        ctx.textBaseline = 'top';
+        ctx.textAlign = 'left';
+        CAPTIONS.forEach((label, i) => {
+          if (i === 0) return;
+          const o = clamp(1 - Math.abs(pos - i) * 2.2);
+          if (o <= 0.01) return;
+          ctx.fillStyle = rgba(cText, o * 0.75);
+          ctx.fillText(label.toUpperCase(), bx0 + len + 6, by0 + 1);
+        });
+
+        // Beat 2. A faint outline of the kit, so the jersey reads while it
+        // fills, and the two bands named at the side in their own colours.
+        // A rule runs from the body's edge, where the colours meet, to the
+        // labels. There is no target and no scale.
+        const lo = clamp(1 - Math.abs(pos - 2) * 2.2);
+        if (lo > 0.01) {
+          const pad = gap2 * 0.55;
+          const px = (u: number) => kitX0 - pad + u * (kitW + pad * 2);
+          const py = (v: number) => kitBase - kitH - pad + v * (kitH + pad * 2);
+          ctx.beginPath();
+          KIT_OUTLINE.forEach(([u, v], i) => (i ? ctx.lineTo(px(u), py(v)) : ctx.moveTo(px(u), py(v))));
+          ctx.ellipse(kitX0 + kitW / 2, kitBase - kitH, Math.max(2, NECK_RX * kitW - pad * 0.6), Math.max(2, NECK_RY * kitH - pad * 0.6), 0, 0, Math.PI);
+          ctx.closePath();
+          ctx.lineWidth = 1;
+          ctx.strokeStyle = rgba(cText, lo * 0.2);
+          ctx.stroke();
+          const lx = kitX0 + kitW + (narrow ? 12 : 22);
+          const seam = kitBase - RENEW_ROWS * gap2;
+          ctx.strokeStyle = rgba(cText, lo * 0.25);
+          ctx.beginPath();
+          ctx.moveTo(px(0.745) + 4, seam);
+          ctx.lineTo(lx + (narrow ? 60 : 96), seam);
+          ctx.stroke();
+          ctx.textBaseline = 'middle';
+          ctx.fillStyle = rgba(cC, lo * 0.95);
+          ctx.fillText('NEW PARTNERS', lx, seam - (narrow ? 11 : 16));
+          ctx.fillStyle = rgba(cA, lo * 0.95);
+          ctx.fillText('RENEWALS', lx, seam + (narrow ? 11 : 16));
+          ctx.textBaseline = 'top';
+        }
+
+        // Beat 3. The baseline of the season with the months under it.
+        const so = clamp(1 - Math.abs(pos - 3) * 2.2);
+        if (so > 0.01) {
+          ctx.strokeStyle = rgba(cText, so * 0.18);
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(box.x0, base3 + 2);
+          ctx.lineTo(box.x1, base3 + 2);
+          ctx.stroke();
+          ctx.textAlign = 'center';
+          ctx.fillStyle = rgba(cText, so * 0.6);
+          MONTHS.forEach((m, i) => {
+            ctx.fillText(m.toUpperCase(), box.x0 + bw * ((i + 0.5) / MONTHS.length), base3 + (narrow ? 7 : 10));
+          });
+          ctx.textAlign = 'left';
+        }
+      };
+
+      ready = true;
+      draw(performance.now());
+      const start = () => { if (!running) { running = true; last = 0; raf = requestAnimationFrame(frame); } };
+      const stop = () => { running = false; cancelAnimationFrame(raf); };
+      new IntersectionObserver((entries) => {
+        entries.forEach((e) => (e.isIntersecting && !document.hidden ? start() : stop()));
+      }, { rootMargin: '10% 0px 10% 0px' }).observe(scene);
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) stop();
+        else if (scene.getBoundingClientRect().bottom > 0 && scene.getBoundingClientRect().top < window.innerHeight) start();
+      });
+    }
+  }
+</script>

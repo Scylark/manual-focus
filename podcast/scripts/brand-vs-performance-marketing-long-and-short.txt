@@ -1,0 +1,151 @@
+JAMES: [calmly] Ask most finance directors which half of the marketing budget works, and they'll point at the half with a sales number next to it. This Basics episode is about the other half, brand building, and how much of your money it should get against performance marketing. I'm James Vickers, this is Manual Focus, and Hannah's here to take it from the research up.
+
+HANNAH: Hi James. It's a good one to do, because the research here is unusually strong.
+
+JAMES: Start with the words, then. There are a lot of them.
+
+HANNAH: There are. Brand building means creating memories that make people more likely to choose you later. It needs broad reach and repetition. Brand marketing is the everyday name for the same thing. Sales activation is anything aimed at an immediate response from people ready to buy, usually an offer or a reason to act now.
+
+JAMES: And performance marketing?
+
+HANNAH: Activation bought on digital channels and judged by clicks or sales. Direct response is the older name for advertising that asks for an action and counts the replies. Then there's the one that trips people up, brand activation. That usually means an experience, a pop-up shop or a sampling tour, and it can do either job.
+
+JAMES: So brand activation and sales activation are different things, despite the names.
+
+HANNAH: Quite different. We'll mostly say brand building and sales activation, because those are the researchers' terms, and they name the job rather than the channel.
+
+JAMES: Who are the researchers?
+
+HANNAH: Les Binet and Peter Field. In twenty thirteen they published The Long and the Short of It for the IPA, the Institute of Practitioners in Advertising. They went through nine hundred and ninety-six campaigns for seven hundred brands in eighty-three categories, all from the IPA's effectiveness databank.
+
+JAMES: [thoughtfully] And the chart everyone remembers comes from that.
+
+HANNAH: It does. Show someone one offer-led, rational ad, and sales jump, then fall back quickly. Show them one emotional brand ad, and the effect is smaller, but it fades slowly. Now repeat both. The rational ads give you a run of spikes, and brand perceptions don't move. The emotional ads climb in steps, because each exposure starts from a slightly higher base.
+
+JAMES: The article describes it as a ramp with bumps on top. There's a short animation of the chart on the post, if you'd like to see it drawn.
+
+HANNAH: And the timing is the whole story. In the same deck, emotional campaigns reported very large profit effects in thirteen per cent of cases after one year, and forty-three per cent after three years or more. Rational campaigns went from ten per cent to twenty-three.
+
+JAMES: Which is the problem in a sentence. Most dashboards only show the bumps, because the ramp takes years to appear. And three years is longer than most people get to defend a budget.
+
+HANNAH: So, the question you actually wanted answered.
+
+JAMES: How much goes on each. Go on.
+
+HANNAH: The twenty thirteen work found very large effects peaked when about forty per cent of the budget went on activation. That's where the sixty-forty rule comes from, sixty brand and forty activation. Their twenty eighteen follow-up, called Effectiveness in Context, put the peak at sixty-two per cent brand.
+
+JAMES: And what happens if you get it badly wrong?
+
+HANNAH: Spending nothing on brand lost fifty-six per cent of the effectiveness. Spending everything on brand lost twenty. So both extremes hurt, but starving the brand hurts more.
+
+JAMES: When we did the above the line Basics episode back in October, we gave the sixty-forty split about a minute. What I'd add now is that it's an average, and it moves a long way by sector.
+
+HANNAH: It does. Financial services peaked at eighty per cent brand. Retail sat at sixty-four, fast-moving consumer goods at sixty, other services at fifty-one, and not-for-profit at forty-four. For business-to-business, a later report with the LinkedIn B-to-B Institute put it nearer forty-six per cent brand.
+
+JAMES: That's a big spread.
+
+HANNAH: Twenty-nine points across the sectors. The twenty eighteen report has a rule of thumb that explains some of it. Put less into whichever job comes easily. Online research makes activation easier when people are weighing up a big purchase, so high-consideration categories peaked at sixty-nine per cent brand, against sixty-one for low-consideration ones.
+
+JAMES: And a young company? Nobody starting out can put sixty per cent into brand.
+
+HANNAH: There's guidance for that from Tracksuit, a brand tracking company. Their UK and US head of insights, Leanne Tomasevic, wrote an IPA article suggesting thirty brand to seventy activation in a start-up's first months, fifty-fifty at product-market fit, and sixty-forty once you're established. I'd treat that as advice. It isn't a measured result like the IPA work.
+
+JAMES: Tracksuit's the other big source in the article. What did they do with Google?
+
+HANNAH: Tracksuit surveys consumers continuously on brand awareness. This year it joined that data with Google's for a report called Return on Awareness. Thirty-one brands in fifteen categories, in Australia and New Zealand, from July twenty twenty-four to June twenty twenty-five.
+
+JAMES: And the headline?
+
+HANNAH: At thirty per cent awareness, each five-point gain in awareness came with about five more points of share of search. Share of search is your brand's searches as a share of all the brand searches in your category. At sixty per cent awareness, the same gain bought about half as much.
+
+JAMES: So awareness feeds search, and search is the bit the performance team can see.
+
+HANNAH: Right. And the report cites Les Binet's finding that share of search often moves six to twelve months before market share. So it's an early sign that the ramp is building, long before the sales show it.
+
+JAMES: [thoughtfully] For me that's the most useful thing in the article. It gives a brand team something to report every month that finance will recognise. Put awareness, searches and sales side by side and you can see where growth stalls.
+
+HANNAH: Low awareness is a top-of-funnel problem. Healthy awareness with few searches points to weak consideration.
+
+JAMES: And searches that don't turn into sales point to conversion.
+
+HANNAH: There's an earlier Tracksuit study with TikTok too, called The Awareness Advantage. High-awareness advertisers got two point eight six times the conversion rates of low-awareness ones. So brand building makes the activation work harder as well.
+
+JAMES: Which is the argument I'd take to a performance team that thinks brand is somebody else's budget. Let's get practical. Which channels build the brand, and which ones sell?
+
+HANNAH: Binet and Field sorted UK media that way in twenty thirteen. TV with sponsorship was the biggest brand channel, at twenty-seven per cent of UK spend in twenty eleven. Online search led activation at seventeen per cent. And campaigns that used both kinds of channel were twice as efficient as campaigns using brand channels alone.
+
+JAMES: Anything more recent?
+
+HANNAH: Thinkbox, the marketing body for UK commercial TV, published Profit Ability Two. It pooled econometric models from a hundred and forty-one brands and one point eight billion pounds of media spend, between twenty twenty-one and twenty twenty-three. Advertising returned one pound eighty-seven of profit for every pound in the short term, and four pounds eleven over two years.
+
+JAMES: And by channel?
+
+HANNAH: Within the first week, generic paid search delivered thirty point five per cent of the profit, with linear TV second on twenty point five. Thinkbox left brand search and affiliates out, as what it calls fulfilment media. Those are the channels that help a sale happen without creating the demand.
+
+JAMES: Fulfilment is the word I'd want every marketer to learn. In most teams, brand search and voucher code sites sit in the performance column, and they look brilliant.
+
+HANNAH: Because they sit right next to the sale.
+
+JAMES: So the platform reports give them credit for demand the brand work created. Cut brand to fund more of them and the pool they collect from shrinks, and the dashboards won't show it for months.
+
+HANNAH: Which is why the article sorts tactics into four jobs rather than two. Brand building, sales activation and fulfilment, plus a fourth for tactics that do both.
+
+JAMES: That's the tactics wheel on the post. Twelve channels and forty-eight tactics.
+
+HANNAH: The top half of the wheel mostly builds memory. TV, online video, audio, outdoor, PR and sponsorship. The bottom half mostly prompts a sale, from search and retail media to email and affiliates. Paid social and creators sit on the line, because the same platform does both jobs depending on how you buy it.
+
+JAMES: Give me one channel doing both.
+
+HANNAH: Paid social. Optimise for reach and it builds the brand. Optimise for conversions and it activates. Or podcasts, where a host read on a show people trust can build the brand and sell in the same minute.
+
+JAMES: [chuckles] I'll take that one. And which tactic on the wheel would make a performance team most uncomfortable?
+
+HANNAH: Paid search on your own brand name. The wheel says judge it by the sales you lose when you pause it.
+
+JAMES: [dryly] Which is a test most teams would rather not run. But it's the honest number.
+
+JAMES: So, our view at Manual Focus. Brand building needs its own ring-fenced budget, judged every quarter on awareness and share of search rather than every week on cost per sale. Teams shift money towards whatever reports fastest. The IPA's own summary of the twenty thirteen study warned that relying on very short-term online metrics has dangerous implications for long-term success.
+
+HANNAH: And AI search adds to the case. Return on Awareness argues that an AI answer surfaces one or two brands, where a page of results used to offer many.
+
+JAMES: Our own study at the start of December compared Google's first page with fourteen thousand one hundred and thirteen AI answers. The AI engines named brands more often when Google's first page already mentioned them.
+
+HANNAH: So being talked about on the pages that rank goes with being named. One more reason not to starve the brand.
+
+JAMES: The other thing I'd carry over is from our strategy and campaigns Basics episode, one idea running through both. If the brand film and the retargeting ads look like two different companies, neither one is helping the other.
+
+HANNAH: The article agrees. One idea in both makes each easier to recognise.
+
+JAMES: So how would a team actually rebalance? The article has five steps.
+
+HANNAH: The one I'd underline is buying brand media for reach. In the twenty thirteen deck, campaigns aimed at the whole market recorded six point seven very large effects on average, against two point two for campaigns aimed at existing customers.
+
+JAMES: So brand money shouldn't sit on your own customer list. Most of the rest I'd hand over. Get AI on this, first. Sorting this year's plan into the four jobs.
+
+HANNAH: Give it your media plan by line item, and it hands back a table that puts each line into brand building, both, sales activation or fulfilment, with the totals and your split. Ask it to flag anything like brand search, voucher codes or cashback that's been counted as performance.
+
+JAMES: Second, the benchmark. Get AI to set that split against the research.
+
+HANNAH: Give it your category, your stage and those totals, with the article's benchmark table. It tells you how far you are from the starting split and which way to move.
+
+JAMES: And third, the monthly brand number.
+
+HANNAH: Give it your awareness survey results and the branded search volumes for you and your main competitors. It works out your share of search each month and sets it next to awareness. Run it as a monthly routine, so nobody has to remember. The prompts are in the show notes.
+
+JAMES: Where do people go wrong with all this?
+
+HANNAH: Treating sixty-forty as a law, for a start. The ratios are averages. Then reading too much into one study. Return on Awareness covers thirty-one brands in two markets over one year. It shows awareness and search moving together, which falls short of proof that one causes the other.
+
+JAMES: And every source here wants something.
+
+HANNAH: They do. Tracksuit sells tracking and Google sells ads, while Thinkbox exists to promote TV. None of that makes them wrong, but it's worth knowing. And the twenty thirteen channel list predates TikTok and retail media, so the wheel's sorting of the newer tactics is our judgement.
+
+JAMES: The mistake I'd add is judging both jobs on the same clock. Activation weekly, on sales. Brand building monthly, on awareness and share of search, then yearly on price sensitivity. Put both on one weekly dashboard and brand will lose that argument every time.
+
+HANNAH: And nobody has long-run data yet on how brand building shows up in AI answers. That's the open question I'd most like answered.
+
+JAMES: [calmly] So the takeaway. Fund the ramp as well as the bumps, and judge each one on its own clock. The full article, with the budget table, the chart animation and the tactics wheel, is on manual-focus dot co dot uk.
+
+JAMES: If you'd like the rest of the Basics series as it comes out, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want a second pair of eyes on the split between brand and performance in your own plan, you can book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. And good luck with the budget round, everyone.

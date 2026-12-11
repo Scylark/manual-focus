@@ -1,0 +1,65 @@
+JAMES: Two days ago we said AI click data from Google was coming, probably soon, with no date. It arrived on Tuesday the first of December, worldwide, inside Search Console. I'm James Vickers, this is Manual Focus, and Hannah's back to go through what's actually in the release.
+
+HANNAH: Hi James. It's a bigger release than the rumour suggested.
+
+JAMES: [calmly] Then start with what Google shipped.
+
+HANNAH: Three Google posts went out on the same day, two on Search Central and one on Google's main blog. The headline is clicks and average click-through rate in the generative AI performance report. That's the Search Console report for AI Overviews and AI Mode, plus Discover, and since June it had shown impressions only.
+
+JAMES: And beyond clicks?
+
+HANNAH: Three more pieces. Query groups, which cluster similar searches into top, trending up and trending down, in a new generative AI card in the Insights report. AI impression share, which tells you how often Google's AI answers for a query group link to your site at least once. And reporting for verified YouTube, TikTok, Instagram and X accounts, grouped with your website into one brand view.
+
+JAMES: Why groups and not the actual queries?
+
+HANNAH: Google says individual queries stay hidden because of its privacy standards. So you see themes, not the words people typed. And impression share comes in five bands, nought to twenty per cent up to eighty to a hundred, and only for groups with more than a hundred impressions.
+
+JAMES: [dryly] Twenty-point bands. That's a coarse ruler.
+
+HANNAH: It is. A small gain won't show up. But it's Google's own measure, for whole topics, and nobody outside Google could give you that before.
+
+JAMES: When we covered the CMA deadline on the thirtieth of November, the UK rule said Google had until the third of December to report AI impressions, clicks and click-through rate. Did Google say this was the CMA?
+
+HANNAH: No. Google's announcement doesn't mention the CMA at all. Barry Schwartz at Search Engine Roundtable pointed that out, and also that the rule only covers the UK, yet Google switched the data on globally.
+
+JAMES: So the regulator asked for UK numbers and everyone got them. What does Google say the numbers show?
+
+HANNAH: Two claims. Half of sites with daily AI impressions get a higher click-through rate from AI features than from Search overall. And nearly a third of AI feature clicks go to a site the person hasn't visited from Search in the past year. Google gave no method or sample for either.
+
+JAMES: [thoughtfully] Which is why the first job for any SEO team is to check that fifty per cent against their own site. Compare AI click-through rate with the standard report, same pages, same months. A reference guide with lots of AI impressions and almost no clicks is a very different asset from a product page that wins both.
+
+HANNAH: And that difference now connects to the controls the CMA rule brings in. If a section of your site gets cited constantly and clicked rarely, you have the numbers to make a decision about it.
+
+JAMES: Where does this leave the third-party AI visibility tools? Including our own Light Meter.
+
+HANNAH: They still answer questions Google won't. Which prompt, which competitor got named instead of you, and what happens on ChatGPT or Perplexity. What Google adds is a first-party number for its own AI answers.
+
+JAMES: Our view is that Google's own AI clicks and impression share should become the headline AI figures in a UK team's monthly report from December, with the trackers covering everything Google can't see.
+
+HANNAH: And brand teams should look at the property groups. If your YouTube channel is getting cited in AI answers, you'll see those clicks next to the website's for the first time.
+
+JAMES: [dryly] Which means social and SEO will have to agree who owns one number. So, what do you hand to AI this week?
+
+HANNAH: Start with the gap analysis.
+
+JAMES: Get AI on this. Export your generative AI report and the standard Performance report for the same months, and have it find the pages where AI click-through rate falls furthest behind.
+
+HANNAH: Give it both exports, by page, and it hands back the twenty pages with the most AI impressions, ranked by that gap, with a note on what kind of page each one is. A person still decides whether to rewrite, leave or opt out.
+
+JAMES: Second, when the query groups card reaches your property, get AI to map those groups to your content plan.
+
+HANNAH: Give it the query groups, their impression share bands and your list of topic clusters. It comes back with a table of which groups you already cover, which you don't, and which sit in the bottom band. Set it as a monthly routine, because the trending groups will move.
+
+JAMES: The prompts are in the show notes.
+
+HANNAH: Now, what we don't know. Google hasn't said how far back the click data goes. It hasn't said whether the report splits AI Overviews from AI Mode, or whether these clicks also sit inside the standard Performance report, which matters if you add the two together.
+
+JAMES: And for anyone reporting through dashboards?
+
+HANNAH: Neither post mentions the Search Console API. Query groups and impression share have no firm dates and start with a subset of properties. And the CMA will judge compliance through its own process, so shipping worldwide doesn't tell you whether the regulator thinks it goes far enough.
+
+JAMES: So the takeaway is this. From Tuesday, Google's AI answers come with Google's own click numbers, so pull your baseline this week and check the claims yourself. The full article, with the table of every new metric, is on manual-focus dot co dot uk.
+
+JAMES: If you'd like the next one to land on its own, follow Manual Focus in Spotify, Apple Podcasts or wherever you listen. And if you want help turning these numbers into a report your board will trust, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Go and check that fifty per cent on your own site.

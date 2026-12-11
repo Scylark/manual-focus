@@ -1,0 +1,69 @@
+JAMES: On Tuesday's episode Hannah signed off by telling you to check Google's fifty per cent claim on your own site. Two days later an agency had checked it across a hundred and forty-three sites. I'm James Vickers, this is Manual Focus, and Hannah's here to tell us whether Google's number survived.
+
+HANNAH: Hi James. Mostly, though it comes with a twist that changes how you should report it.
+
+JAMES: [calmly] Who did the checking?
+
+HANNAH: Siege Media, a US content and SEO agency. Marianna Mankle there pulled Search Console data for a hundred and forty-three client and partner sites on the first of December, the day Google added clicks to the AI report. Every site had at least twenty thousand AI impressions since May. They compared the summer with September to November and used the median site, so a few giants don't skew it.
+
+JAMES: And how far back does the data go? We said on Tuesday Google hadn't told us.
+
+HANNAH: Siege says Google backfilled the report to the eighteenth of May. So sites already have more than six months of AI clicks sitting there.
+
+JAMES: Good. What did they find?
+
+HANNAH: Google's AI features sent fifteen point nine million clicks to those sites in the autumn. At the median site, AI clicks went up one per cent on the summer, while ordinary web search clicks fell fourteen per cent. AI Overviews and AI Mode now earn thirteen point six per cent of the median site's Google clicks.
+
+JAMES: [dryly] So roughly one click in seven. Is that AI growing, or everything else shrinking?
+
+HANNAH: Mostly shrinking. Siege says so itself. Google clicks for August to November were down twenty-eight per cent on a year earlier at the median site, and only about one site in five grew.
+
+JAMES: Then the claim. Google said half of sites get a higher click-through rate from AI features than from Search overall.
+
+HANNAH: Siege found AI ahead at forty-three per cent of its sites. The baselines differ slightly, because Siege compared AI with the rest of web search once AI is taken out. But Google published no method at all, so forty-three is the safer number to plan with.
+
+JAMES: You said there was a twist.
+
+HANNAH: Site-wide, the median AI click-through rate was one point oh seven per cent, against one point four six for regular results. Compare each page with itself, though, and AI links win on nine of ten page types.
+
+JAMES: [thoughtfully] Let me guess the tenth. The homepage.
+
+HANNAH: The homepage. People searching your brand name click it at over four per cent in normal results, and homepages carry a tenth of AI impressions. On business software homepages, AI click-through rate was about six per cent of the regular rate.
+
+JAMES: Which means anyone reporting one site-wide AI number to their board is reporting the brand search effect. Our view is that you report AI by page type, each against its own regular click-through rate, and stop quoting the site-wide figure.
+
+HANNAH: And industry matters too. In five of the seven industries, about one per cent of people who see an AI link click it. So the result depends on how well normal results already do. Finance looks great because regular results there get under half a per cent. Health looks weak because they get over two and a half.
+
+JAMES: Where does that leave content teams? Guides are what most of us have been writing for AI search.
+
+HANNAH: That's the uncomfortable part. Blog and comparison pages draw sixty-one per cent of AI impressions and have the lowest AI click-through rates, under one per cent for blogs and about half a per cent for comparisons. Siege puts it down to the answer already covering what the page would tell you.
+
+JAMES: When we covered the SISTRIX citation study in October, advice and how-to content made up nearly half of what AI answers cited. So the guides get cited most and clicked least.
+
+HANNAH: And the one number that looks really good, AI visitors converting at nearly twice the rate of Google organic, only covers chatbot referrals like ChatGPT and Perplexity. Google Analytics still counts AI Overview clicks as organic, so it can't see them separately.
+
+JAMES: [dryly] And there's a core update due this month to muddy the water. So what do you hand to AI before it lands?
+
+HANNAH: Start with the export.
+
+JAMES: Get AI on this. Give it your Search Console AI report and your standard Performance report, by page, since the eighteenth of May, and have it build your own page-type benchmark.
+
+HANNAH: It sorts every URL into homepage, guide, comparison, product and category, works out AI and regular click-through rate for each group, and puts your numbers next to Siege's medians for the same page type in your industry. You get a short table and a list of the page types falling furthest behind.
+
+JAMES: Second, before anyone cuts a page that's losing traffic, get AI to check its AI clicks.
+
+HANNAH: Give it the list of pages on the cut or rewrite list and the same exports. It flags any page whose AI clicks are holding or growing while web clicks fall, because nearly a third of Siege's sites saw exactly that. Run it every month alongside your content review.
+
+JAMES: The prompts are in the show notes.
+
+HANNAH: Now, what the study can't tell you. Siege doesn't say where its sites' traffic comes from, and as a US agency the sample is probably US-weighted, so UK teams should treat the medians as a range. Some industries have only nine sites, and page types come from URL paths.
+
+JAMES: And the comparison itself?
+
+HANNAH: Summer against autumn, so seasonality is mixed in, and there's no year-on-year view for AI clicks until twenty twenty-seven. AI Overviews and AI Mode are reported together. And Siege sells GEO services, though to be fair it published the weak homepage and software results too.
+
+JAMES: So the takeaway. Google's fifty per cent looks closer to forty-three, but the useful finding is that AI links beat normal results page by page almost everywhere except your homepage, so measure it that way. The full article, with the industry table, is on manual-focus dot co dot uk.
+
+JAMES: If you want the next one to turn up without thinking about it, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you'd like a hand building a page-type AI report for your own site, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Leave the homepage out of the average.

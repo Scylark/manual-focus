@@ -17,6 +17,8 @@ interface Props {
   modifiedTime?: Date;
   /** Keep the page out of search results (404 and similar). */
   noindex?: boolean;
+  /** Also tell crawlers not to follow the page's links. */
+  nofollow?: boolean;
 }
 
 const {
@@ -28,6 +30,7 @@ const {
   publishedTime,
   modifiedTime,
   noindex = false,
+  nofollow = false,
 } = Astro.props;
 // Snippet-length description, cut at a sentence where possible.
 const description = fitDescription(rawDescription);
@@ -42,7 +45,7 @@ const fullTitle = brandTitle(title);
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
-  {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonicalUrl} />}
+  {noindex ? <meta name="robots" content={nofollow ? 'noindex, nofollow' : 'noindex'} /> : <link rel="canonical" href={canonicalUrl} />}
 
   {/* Theme bootstrap — runs before the body paints so the right theme is
       applied without a flash. ALWAYS lands in dark mode on page load —
@@ -207,6 +210,14 @@ const fullTitle = brandTitle(title);
         }, { rootMargin: '150% 0% 50% 0%' });
         revealItems.forEach(el => visObs.observe(el));
 
+        // Items inside a pinned (.dwell-pin) stage stop moving once the
+        // stage sticks, so revealing off their own top froze anything
+        // low in the stage part-way (body copy and CTAs held at ~30%
+        // opacity for the whole pin). Those items are capped so they
+        // finish revealing by the moment the pin starts.
+        const pinOf = new Map<HTMLElement, HTMLElement | null>();
+        revealItems.forEach(el => pinOf.set(el, el.closest<HTMLElement>('.dwell-pin')));
+
         let pending = false;
         function update() {
           const vh = window.innerHeight;
@@ -216,7 +227,11 @@ const fullTitle = brandTitle(title);
           const window70 = vh * 0.7;
           nearViewport.forEach(el => {
             const rect = el.getBoundingClientRect();
-            const raw = (vh - rect.top) / window70;
+            const pin = pinOf.get(el);
+            const top = pin
+              ? Math.min(rect.top, pin.getBoundingClientRect().top + vh * 0.3)
+              : rect.top;
+            const raw = (vh - top) / window70;
             const p = raw < 0 ? 0 : raw > 1 ? 1 : raw;
             const prev = lastP.get(el);
             if (prev !== undefined && Math.abs(p - prev) < 0.01) return;
