@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<title>O2C scroll concept, blue | Manual Focus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0b0c;
+    --fg: #f2f2f0;
+    --muted: #85827e;
+    --blue: #0032a0;
+    --film: #d6cbbb;
+    --pad: clamp(20px, 5vw, 72px);
+    --edge: 44px;
+    --out: cubic-bezier(.2, .8, .2, 1);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--bg); }
+  body {
+    color: var(--fg);
+    font-family: "Geist", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  header {
+    position: fixed; inset: 0 0 auto 0; z-index: 40;
+    display: flex; justify-content: center; align-items: center;
+    padding: 22px var(--pad);
+  }
+  header img { height: 18px; display: block; }
+  .progress { position: fixed; top: 0; left: 0; height: 2px; width: 100%; background: var(--blue); transform-origin: 0 50%; transform: scaleX(0); z-index: 41; }
+
+  /* Film texture over everything */
+  .grain {
+    position: fixed; inset: -120px; z-index: 30; pointer-events: none;
+    background: url("grain.png") 0 0 / 200px 200px;
+    opacity: .28;
+    animation: grain .9s steps(1, end) infinite;
+  }
+  @keyframes grain {
+    0%   { transform: translate(0, 0); }
+    11%  { transform: translate(-41px, 23px); }
+    22%  { transform: translate(17px, -59px); }
+    33%  { transform: translate(-83px, -11px); }
+    44%  { transform: translate(61px, 47px); }
+    55%  { transform: translate(-7px, 89px); }
+    66%  { transform: translate(97px, -31px); }
+    77%  { transform: translate(-61px, 71px); }
+    88%  { transform: translate(29px, 13px); }
+  }
+  .leak {
+    position: fixed; inset: 0; z-index: 25; pointer-events: none; opacity: 0;
+    mix-blend-mode: screen;
+    background:
+      radial-gradient(42% 75% at -6% 30%, rgba(255, 80, 20, .8), rgba(255, 80, 20, 0) 72%),
+      radial-gradient(22% 60% at 0% 62%, rgba(255, 196, 120, .55), rgba(255, 196, 120, 0) 70%),
+      radial-gradient(28% 40% at 106% 82%, rgba(255, 140, 50, .45), rgba(255, 140, 50, 0) 70%);
+    animation: drift 9s ease-in-out infinite alternate;
+  }
+  @keyframes drift { to { transform: translate3d(3vw, -4vh, 0) scale(1.08); } }
+
+  /* Type */
+  .kicker {
+    display: flex; align-items: center; gap: 12px;
+    font-size: 12px; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; color: rgba(255, 255, 255, .65);
+    margin-bottom: 16px;
+  }
+  .kicker::before { content: ""; width: 28px; height: 2px; background: var(--blue); }
+  h1, h2 { font-weight: 600; text-transform: uppercase; letter-spacing: -.015em; line-height: .94; }
+  h1 { font-size: clamp(36px, min(5.4vw, 8vh), 92px); }
+  h2 { font-size: clamp(30px, min(4.4vw, 7vh), 72px); }
+  .lede { margin-top: 18px; font-size: clamp(15px, 1.2vw, 18px); line-height: 1.5; color: rgba(255, 255, 255, .65); max-width: 40ch; }
+
+  /* Copy blocks: each headline line slides up out of a mask */
+  .beat {
+    position: absolute; left: var(--pad); bottom: clamp(40px, 10vh, 120px);
+    max-width: min(560px, 86vw);
+    pointer-events: none;
+  }
+  .beat.hero { max-width: min(940px, 86vw); }
+  .beat .kicker, .beat .lede { opacity: 0; transform: translateY(14px); transition: opacity .45s ease, transform .6s var(--out); }
+  .beat.on .kicker { opacity: 1; transform: none; }
+  .beat.on .lede { opacity: 1; transform: none; transition-delay: .28s; }
+  .ln { display: block; overflow: hidden; padding-bottom: .04em; }
+  .ln > span { display: block; transform: translateY(108%); transition: transform .55s cubic-bezier(.6, 0, .8, .2); }
+  .beat.on .ln > span { transform: none; transition: transform .9s var(--out); }
+  .beat.on .ln:nth-child(2) > span { transition-delay: .09s; }
+  .beat.on .ln:nth-child(3) > span { transition-delay: .18s; }
+  .beat.right { left: auto; right: calc(var(--pad) + var(--edge)); text-align: right; }
+  .beat.right .kicker { justify-content: flex-end; }
+  .beat.right .lede { margin-left: auto; }
+
+  /* 1. The turn */
+  #turn { height: 1125vh; position: relative; }   /* set again by the script from PLAN */
+  .stage { position: sticky; top: 0; height: 100vh; overflow: hidden; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .cue {
+    position: absolute; right: calc(var(--pad) + var(--edge)); bottom: clamp(40px, 10vh, 120px);
+    font-size: 12px; font-weight: 600; text-transform: uppercase; color: rgba(255, 255, 255, .65);
+    transition: opacity .4s ease;
+  }
+  .loading {
+    position: absolute; inset: 0; display: grid; place-items: center;
+    color: var(--film); font: 500 12px/1 ui-monospace, Menlo, monospace; letter-spacing: .2em;
+  }
+
+  /* Film edge: sprocket holes and frame numbers that advance as you scroll */
+  .edge {
+    position: absolute; top: 0; bottom: 0; right: 0; width: var(--edge); overflow: hidden; pointer-events: none;
+    background: rgba(18, 14, 11, .82);
+    border-left: 1px solid rgba(255, 255, 255, .04);
+  }
+  .reel {
+    position: absolute; left: 0; right: 0; top: 0; will-change: transform;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='20'%3E%3Crect x='7' y='5' width='10' height='11' rx='2' fill='%23000'/%3E%3C/svg%3E") 0 0 / var(--edge) calc(var(--edge) * .4545) repeat-y;
+  }
+  .fr {
+    height: 72px; position: relative;
+    color: var(--film); font: 500 10px/1 ui-monospace, Menlo, monospace; letter-spacing: .1em;
+  }
+  .fr span { position: absolute; right: 7px; writing-mode: vertical-rl; white-space: nowrap; }
+  .fr .n { top: 8px; }
+  .fr .a { top: 42px; opacity: .6; }
+  .gate { position: absolute; right: var(--edge); top: 32%; width: 16px; height: 1px; background: var(--film); }
+  .readout {
+    position: absolute; right: calc(var(--edge) + 24px); top: 32%; transform: translateY(-50%);
+    text-align: right; color: var(--film); font: 500 11px/1.5 ui-monospace, Menlo, monospace; letter-spacing: .08em;
+  }
+  .readout b { display: block; font-size: 20px; font-weight: 500; letter-spacing: .02em; }
+  .readout span { color: var(--muted); }
+
+  /* 2. Why O2C: the statement lights up word by word */
+  #why { height: 260vh; position: relative; }
+  #why .stage { display: grid; place-items: center; padding: 0 var(--pad); }
+  .why-inner { max-width: 1120px; width: 100%; }
+  #whyText {
+    font-size: clamp(25px, min(3.9vw, 6.2vh), 60px); font-weight: 600; line-height: 1.06;
+    letter-spacing: -.02em; text-transform: uppercase;
+  }
+  #whyText span { opacity: .15; transition: opacity .3s ease; }
+  #whyText span.lit { opacity: 1; }
+
+  /* 3. The sole */
+  #sole { height: 340vh; position: relative; }
+  #sole .stage { display: grid; place-items: center; }
+  #sole .stage::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(ellipse at 50% 55%, transparent 45%, rgba(0, 0, 0, .7));
+  }
+  .sole-wrap {
+    position: relative; width: min(980px, 88vw, 150vh); aspect-ratio: 1600 / 625;
+    margin-top: 12vh;
+    will-change: transform, opacity;
+  }
+  .sole-wrap img { width: 100%; height: 100%; display: block; }
+  .sheen {
+    position: absolute; inset: 0;
+    -webkit-mask: url("sole.webp") center / 100% 100% no-repeat;
+            mask: url("sole.webp") center / 100% 100% no-repeat;
+    background: linear-gradient(100deg, transparent 42%, rgba(255, 255, 255, .42) 50%, transparent 58%);
+    background-size: 260% 100%;
+    mix-blend-mode: screen;
+  }
+  .glow {
+    position: absolute; left: 50%; top: 56%; width: 120vw; height: 80vh; transform: translate(-50%, -50%);
+    background: radial-gradient(closest-side, rgba(0, 50, 160, .22), transparent 70%);
+    pointer-events: none; opacity: 0;
+  }
+  #sole .beat { bottom: clamp(36px, 8vh, 100px); z-index: 2; }
+  #sole .beat.top { top: clamp(90px, 14vh, 150px); bottom: auto; }
+
+  /* Labels pinned to the sole */
+  .pin { position: absolute; left: var(--x); top: var(--y); width: 0; height: 0; z-index: 2; }
+  .pin::before {
+    content: ""; position: absolute; left: -5px; top: -5px; width: 10px; height: 10px; border-radius: 50%;
+    background: var(--blue); box-shadow: 0 0 0 1.5px #fff;
+    transform: scale(0); transition: transform .4s var(--out);
+  }
+  .pin i {
+    position: absolute; left: -.5px; width: 1px; height: calc(var(--sh, 300px) * var(--len));
+    background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .35);
+    transform: scaleY(0); transition: transform .5s var(--out);
+  }
+  .pin span {
+    position: absolute; left: 0; transform: translateX(-50%); white-space: nowrap;
+    font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+    opacity: 0; transition: opacity .4s ease;
+  }
+  .pin.down i { top: 0; transform-origin: 50% 0; }
+  .pin.down span { top: calc(var(--sh, 300px) * var(--len) + 9px); }
+  .pin.up i { bottom: 0; transform-origin: 50% 100%; }
+  .pin.up span { bottom: calc(var(--sh, 300px) * var(--len) + 9px); }
+  .pins.on .pin::before { transform: scale(1); }
+  .pins.on .pin i { transform: scaleY(1); transition-delay: .1s; }
+  .pins.on .pin span { opacity: 1; transition-delay: .4s; }
+  .pins.on .pin:nth-child(2)::before { transition-delay: .15s; }
+  .pins.on .pin:nth-child(2) i { transition-delay: .25s; }
+  .pins.on .pin:nth-child(2) span { transition-delay: .55s; }
+  .pins.on .pin:nth-child(3)::before { transition-delay: .3s; }
+  .pins.on .pin:nth-child(3) i { transition-delay: .4s; }
+  .pins.on .pin:nth-child(3) span { transition-delay: .7s; }
+
+  /* 4. Proof */
+  #proof { padding: clamp(100px, 18vh, 200px) var(--pad) clamp(90px, 16vh, 180px); }
+  #proof .lede { max-width: 46ch; }
+  .stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    margin-top: clamp(44px, 9vh, 100px); border-top: 1px solid rgba(255, 255, 255, .16);
+  }
+  .stats > div { padding: 26px 20px 0 0; }
+  .stats b {
+    display: block; font-size: clamp(52px, 8.2vw, 132px); font-weight: 600; line-height: .95;
+    letter-spacing: -.04em; font-variant-numeric: tabular-nums;
+  }
+  .stats b small { font-size: .42em; font-weight: 600; letter-spacing: 0; margin-left: .08em; vertical-align: .55em; color: rgba(255, 255, 255, .65); }
+  .stats span {
+    display: block; margin-top: 14px; max-width: 22ch;
+    font-size: 13px; font-weight: 600; line-height: 1.35; text-transform: uppercase; color: rgba(255, 255, 255, .65);
+  }
+  .rise { opacity: 0; transform: translateY(26px); transition: opacity .6s ease, transform .9s var(--out); }
+  .seen .rise { opacity: 1; transform: none; }
+  .seen .rise:nth-child(2) { transition-delay: .08s; }
+  .seen .rise:nth-child(3) { transition-delay: .16s; }
+  .seen .rise:nth-child(4) { transition-delay: .24s; }
+
+  /* 5. Close */
+  #close {
+    min-height: 100vh; display: grid; place-items: center; text-align: center;
+    padding: 120px var(--pad); background: var(--blue);
+  }
+  #close img { height: clamp(36px, 6vw, 64px); margin: 0 auto 40px; display: block; }
+  #close p.sub { margin: 18px 0 36px; font-size: clamp(15px, 1.3vw, 19px); font-weight: 600; text-transform: uppercase; color: rgba(255, 255, 255, .8); }
+  .btn {
+    display: inline-block; padding: 11px 28px; border: 1px solid #fff;
+    color: #fff; text-decoration: none;
+    font-size: 16px; font-weight: 600; text-transform: uppercase;
+    transition: background .2s ease, color .2s ease;
+  }
+  .btn:hover { background: #fff; color: var(--blue); }
+  .note { margin: 48px auto 0; max-width: 62ch; font-size: 12px; line-height: 1.5; color: rgba(255, 255, 255, .6); }
+  .note a { color: inherit; text-underline-offset: 2px; }
+
+  /* The site's blue ticker band */
+  .band { background: var(--blue); overflow: hidden; padding: 13px 0; }
+  /* Blue blocks sit above the film grain and get a softer grain of their own, so the brand blue stays true */
+  .band, #close { position: relative; z-index: 31; isolation: isolate; }
+  .band::after, #close::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: url("grain.png") 0 0 / 200px 200px; mix-blend-mode: soft-light; opacity: .5;
+  }
+  .band .track { display: flex; width: max-content; will-change: transform; }
+  .band span { font-size: 15px; font-weight: 600; text-transform: uppercase; color: #fff; padding: 0 3.2em; white-space: nowrap; }
+
+  @media (max-width: 720px) {
+    :root { --edge: 26px; }
+    .readout, .gate { display: none; }
+    .fr { height: 56px; font-size: 8px; }
+    .fr span { right: 3px; }
+    .fr .a { top: 32px; }
+    .beat.right { left: var(--pad); right: auto; text-align: left; }
+    .beat.right .kicker { justify-content: flex-start; }
+    .beat.right .lede { margin-left: 0; }
+    .beat { max-width: calc(100vw - var(--pad) * 2 - var(--edge)); }
+    #sole .beat { max-width: calc(100vw - var(--pad) * 2); }
+    .pin span { font-size: 10px; }
+    .pin.p3 { --len: .56 !important; }
+    .stats { grid-template-columns: 1fr 1fr; row-gap: 40px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .grain, .leak { animation: none; }
+    .ln > span, .beat .kicker, .beat .lede, .rise { transition-duration: .01s !important; transition-delay: 0s !important; }
+  }
+
+  /* ---- This version: no film grain, light leaks, film edge or camera shake */
+  :root { --edge: 0px; }
+  .grain, .leak, .edge, .gate, .readout { display: none !important; }
+  .band::after, #close::after { content: none; }
+
+  /* Chapter list along the top, with the angle on the right */
+  .chapters {
+    position: absolute; top: 0; left: var(--pad); right: var(--pad); height: 62px;
+    display: flex; align-items: center; justify-content: space-between; pointer-events: none;
+  }
+  .chapters b { font-size: 12px; font-weight: 600; letter-spacing: .06em; font-variant-numeric: tabular-nums; color: var(--ch-on); }
+  .chapters ol { list-style: none; display: flex; gap: 26px; counter-reset: ch; }
+  .chapters li {
+    counter-increment: ch; position: relative; display: flex; gap: 8px;
+    font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--ch-off); transition: color .35s ease;
+  }
+  .chapters li::before { content: "0" counter(ch); font-variant-numeric: tabular-nums; }
+  .chapters li::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: -9px; height: 1px; background: currentColor;
+    transform: scaleX(0); transform-origin: 0 50%; transition: transform .5s var(--out);
+  }
+  .chapters li.on { color: var(--ch-on); }
+  .chapters li.on::after { transform: none; }
+  @media (max-width: 720px) { .chapters { display: none; } }
+
+  :root { --bg: #00277d; --ink: #0b0b0c; --ink-2: rgba(11, 11, 12, .62); --ch-on: #fff; --ch-off: rgba(255, 255, 255, .4); }
+  .loading { color: #fff; }
+  .progress { background: var(--ink); }
+  #turn .kicker::before { background: #fff; }
+  header .lb { display: none; }
+  header.on-light .lw { display: none; }
+  header.on-light .lb { display: block; }
+
+  /* White pages after the turn */
+  .band { background: #fff; border-top: 1px solid var(--blue); border-bottom: 1px solid var(--blue); }
+  .band span { color: var(--blue); }
+  #why { background: #fff; color: var(--blue); }
+  #whyText span { opacity: .14; }
+  #sole { background: #eeeeec; color: var(--ink); }
+  #sole .stage::after { background: radial-gradient(ellipse at 50% 55%, transparent 50%, rgba(0, 0, 0, .07)); }
+  .glow { background: radial-gradient(closest-side, rgba(0, 50, 160, .12), transparent 70%); }
+  .sole-wrap img { filter: drop-shadow(0 34px 30px rgba(0, 0, 0, .28)); }
+  .pin i { background: var(--ink); box-shadow: none; }
+  .pin span { color: var(--ink); }
+  #proof { background: #fff; color: var(--ink); }
+  .stats { border-top-color: rgba(11, 11, 12, .16); }
+  .stats b { color: var(--blue); }
+  #why .kicker, #sole .kicker, #sole .lede, #proof .kicker, #proof .lede, .stats span, .stats b small { color: var(--ink-2); }
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+<div class="leak" id="leak" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<header id="hdr">
+  <img class="lw" src="logo-white.svg" alt="O2C">
+  <img class="lb" src="logo-blue.svg" alt="">
+</header>
+
+<section id="turn" aria-label="The shoe turns a full circle as you scroll, pausing at four angles">
+  <div class="stage">
+    <canvas id="canvas"></canvas>
+    <div class="loading" id="loading">LOADING</div>
+    <p class="sr-only">Labels on the shoe: wider forefoot; toe box, midfoot, arch and heel; shaped heel cup.</p>
+
+    <div class="beat hero" data-hold="0">
+      <div class="kicker">O2C Road</div>
+      <h1><span class="ln"><span>Real performance</span></span><span class="ln"><span>starts at the foot.</span></span></h1>
+      <p class="lede">Cycling shoes built for comfort and performance, on decades of experience.</p>
+    </div>
+    <div class="beat" data-hold="1">
+      <div class="kicker">01 / Fit</div>
+      <h2><span class="ln"><span>Standard</span></span><span class="ln"><span>and wide.</span></span></h2>
+      <p class="lede">Cut wider than most on purpose, so your midfoot and forefoot can relax instead of fighting the shoe.</p>
+    </div>
+    <div class="beat" data-hold="2">
+      <div class="kicker">02 / Last</div>
+      <h2><span class="ln"><span>Your foot isn't</span></span><span class="ln"><span>symmetrical.</span></span></h2>
+      <p class="lede">So the shoe isn't either. Heel, arch, midfoot and toe box are each shaped around how the foot naturally moves.</p>
+    </div>
+    <div class="beat right" data-hold="3">
+      <div class="kicker">03 / Heel</div>
+      <h2><span class="ln"><span>Held, not</span></span><span class="ln"><span>squeezed.</span></span></h2>
+      <p class="lede">Comfort and support where you need it most. The heel stays planted through every pedal stroke.</p>
+    </div>
+    <div class="beat right" data-hold="4">
+      <div class="kicker">04 / O2C</div>
+      <h2><span class="ln"><span>Obsess to</span></span><span class="ln"><span>Compete.</span></span></h2>
+      <p class="lede">Fit, biomechanics and efficiency, taken seriously.</p>
+    </div>
+
+    <nav class="chapters" aria-hidden="true">
+      <ol id="chList"><li>Fit</li><li>Last</li><li>Heel</li><li>O2C</li></ol>
+      <b id="chDeg">000°</b>
+    </nav>
+    <div class="edge" aria-hidden="true"><div class="reel" id="reel"></div></div>
+    <div class="gate" aria-hidden="true"></div>
+    <div class="readout" aria-hidden="true"><b id="fno">1</b><span id="deg">0°</span></div>
+    <div class="cue" id="cue">Scroll to turn</div>
+  </div>
+</section>
+
+<div class="band" data-light aria-hidden="true"><div class="track"></div></div>
+
+<section id="why" data-light aria-label="Why O2C">
+  <div class="stage">
+    <div class="why-inner">
+      <div class="kicker">Why O2C</div>
+      <p id="whyText">No two feet are symmetrical. So no O2C shoe is either. Each one starts with a true anatomical last, shaped around how your foot behaves under load. More power through the pedal. Fewer hot spots. A fit that holds from the first climb to the final sprint.</p>
+    </div>
+  </div>
+</section>
+
+<section id="sole" data-light aria-label="The carbon sole">
+  <div class="stage">
+    <div class="glow" id="glow"></div>
+    <div class="sole-wrap" id="soleWrap">
+      <img src="sole.webp" alt="The O2C unidirectional carbon fiber sole">
+      <div class="sheen" id="sheen"></div>
+      <div class="pins" id="pins">
+        <div class="pin up" style="--x:92%;--y:46%;--len:.62"><i></i><span>Heel pad</span></div>
+        <div class="pin down" style="--x:37%;--y:60%;--len:.52"><i></i><span>Three-bolt cleat mount</span></div>
+        <div class="pin down p3" style="--x:66%;--y:76%;--len:.36"><i></i><span>Unidirectional carbon</span></div>
+      </div>
+    </div>
+    <div class="beat top" id="soleBeat1">
+      <div class="kicker">05 / Sole</div>
+      <h2><span class="ln"><span>Carbon.</span></span><span class="ln"><span>On every shoe.</span></span></h2>
+    </div>
+    <div class="beat" id="soleBeat2">
+      <p class="lede">Carbon soles run across the whole O2C range, not only the top model.</p>
+    </div>
+  </div>
+</section>
+
+<section id="proof" data-light aria-label="Proven at the top">
+  <div class="kicker rise">06 / Proof</div>
+  <h2 class="rise">Proven<br>at the top.</h2>
+  <p class="lede rise">Founder Steven Nemeth spent nearly two decades making shoes for elite riders. O2C is that knowledge, distilled.</p>
+  <div class="stats" id="stats">
+    <div class="rise"><b data-count="20" data-prefix="~">~20</b><span>Years making shoes for elite riders</span></div>
+    <div class="rise"><b data-count="100" data-suffix="%">100%</b><span>Of O2C shoes on carbon soles</span></div>
+    <div class="rise"><b data-count="2">2</b><span>Fits: standard and wide</span></div>
+    <div class="rise"><b data-count="4.82" data-decimals="2" data-suffix="★">4.82★</b><span>Average from 17 customer reviews</span></div>
+  </div>
+</section>
+
+<div class="band" data-light aria-hidden="true"><div class="track"></div></div>
+
+<section id="close">
+  <div>
+    <img src="logo-white.svg" alt="O2C">
+    <h2>Obsess to Compete.</h2>
+    <p class="sub">Marginal gains aren't optional.</p>
+    <a class="btn" href="https://o2c-cycling.com/">Shop all</a>
+    <p class="note">A concept by <a href="https://manual-focus.co.uk/">Manual Focus</a> for O2C, built from 33 handheld photos of the real shoe. Not an official O2C page: the copy is adapted from o2c-cycling.com and has not been approved by O2C.</p>
+  </div>
+</section>
+
+<script>
+(() => {
+  const FRAMES = 33;
+  const SRC_W = 1600, SRC_H = 1000;
+  const SHOE_CX = 800, SHOE_CY = 485, SHOE_H = 470;   // where the shoe sits in every frame
+
+  // This version's look: O2C blue stage, a still camera, a pale word behind the shoe
+  const LOOK = {
+    weave: false, smear: true, bg: "#00277d",
+    stage: ["rgb(20,74,194)", "rgb(17,70,188)", "rgb(10,62,176)", "rgb(4,54,162)", "rgb(0,46,146)", "rgb(0,39,125)"],
+    word(word, x, y) { ctx.globalAlpha *= 0.13; ctx.fillStyle = "#fff"; ctx.fillText(word, x, y); },
+  };
+
+  // The turn pauses at four angles so the copy and labels can be read, then moves on.
+  // [what happens, how many screen-heights of scrolling it lasts]. Pauses are at frames 1, 9, 17, 25 and 33.
+  // Make a pause longer here to give its copy more time on screen.
+  const HOLDS = [0, 8, 16, 24, 32];
+  const PLAN = [["hold", 45], ["turn", 105], ["hold", 140], ["turn", 105], ["hold", 155],
+                ["turn", 105], ["hold", 140], ["turn", 105], ["hold", 125]];
+  // A giant word drifts slowly behind the shoe during each turn
+  const WORDS = ["Wide", "Anatomical", "Held", "Obsess"];
+  // Labels drawn on the shoe at each pause, in frame pixels (1600 x 1000)
+  const CALLOUTS = {
+    1: [{ measure: true, x1: 610, x2: 991, y: 792, from: 671, label: "Wider forefoot" }],
+    2: [{ x: 368, y: 538, to: [368, 398], pos: "above", label: "Toe box" },
+        { x: 785, y: 538, to: [785, 800], pos: "below", label: "Midfoot" },
+        { x: 1056, y: 618, to: [1056, 800], pos: "below", label: "Arch" },
+        { x: 1306, y: 465, to: [1306, 232], pos: "above", label: "Heel" }],
+    3: [{ x: 801, y: 517, to: [1011, 517], pos: "right", label: "Shaped heel cup",
+          alt: { to: [801, 800], pos: "below" } }],   // on a phone the label drops below the shoe
+  };
+
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const $ = id => document.getElementById(id);
+  const canvas = $("canvas");
+  const ctx = canvas.getContext("2d");
+  const turn = $("turn");
+  const beats = [...turn.querySelectorAll(".beat")];
+  const reel = $("reel"), fno = $("fno"), deg = $("deg"), cue = $("cue");
+  const progressBar = $("progress"), leak = $("leak");
+  const whySec = $("why"), whyText = $("whyText");
+  const soleSec = $("sole"), soleWrap = $("soleWrap"), sheen = $("sheen"), pins = $("pins");
+  const glow = $("glow"), soleBeat1 = $("soleBeat1"), soleBeat2 = $("soleBeat2");
+  const bands = [...document.querySelectorAll(".band .track")];
+  const chItems = [...$("chList").children], chDeg = $("chDeg");
+  const hdr = $("hdr"), lights = [...document.querySelectorAll("[data-light]")];
+  for (const b of bands) b.innerHTML = "<span>Obsess to Compete</span>".repeat(16);
+
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const ease = t => 1 - Math.pow(1 - t, 3);
+  const smooth = t => t * t * (3 - 2 * t);
+
+  // ---- Timeline
+  const TOTAL = PLAN.reduce((sum, [, vh]) => sum + vh, 0);
+  let acc = 0;
+  const TL = PLAN.map(([type, vh], k) => { const s = { type, len: vh / TOTAL, start: acc, n: k >> 1 }; acc += s.len; return s; });
+  function locate(p) {
+    let s = TL[TL.length - 1];
+    for (const seg of TL) if (p < seg.start + seg.len) { s = seg; break; }
+    const u = clamp((p - s.start) / s.len);
+    const pf = s.type === "hold" ? HOLDS[s.n] : HOLDS[s.n] + (HOLDS[s.n + 1] - HOLDS[s.n]) * smooth(u);
+    return { type: s.type, n: s.n, u, pf };
+  }
+
+  // ---- Frames
+  const images = [];
+  let loaded = 0;
+  for (let i = 0; i < FRAMES; i++) {
+    const img = new Image();
+    img.decoding = "async";
+    img.src = `frames/orbit_${String(i + 1).padStart(3, "0")}.webp`;
+    img.onload = () => {
+      loaded++;
+      const l = $("loading");
+      if (l) l.textContent = loaded === FRAMES ? "" : `LOADING ${loaded}/${FRAMES}`;
+      if (loaded === FRAMES && l) l.remove();
+      kick();
+    };
+    images.push(img);
+  }
+  const ready = i => images[i] && images[i].complete && images[i].naturalWidth;
+
+  // ---- Film edge: one block per frame, with blank leader either side
+  const FR_H = () => (innerWidth <= 720 ? 56 : 72);
+  const LEAD = 12;
+  reel.innerHTML = Array.from({ length: FRAMES + LEAD * 2 }, (_, k) => {
+    const n = k - LEAD + 1;
+    const inside = n >= 1 && n <= FRAMES;
+    const label = inside ? `${n}` : "";
+    const sub = inside ? (n % 6 === 1 ? "O2C 400" : `▸ ${n}A`) : (k % 6 === 0 ? "O2C 400" : "");
+    return `<div class="fr"><span class="n">${label}</span><span class="a">${sub}</span></div>`;
+  }).join("");
+
+  // ---- Why O2C: wrap each word so it can light up
+  const words = whyText.textContent.trim().split(/\s+/);
+  whyText.innerHTML = words.map(w => `<span>${w}</span>`).join(" ");
+  const wordEls = [...whyText.children];
+
+  turn.style.height = `${TOTAL + 100}vh`;
+
+  // ---- Canvas
+  let DPR = 1;
+  function resize() {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(canvas.clientWidth * DPR);
+    canvas.height = Math.round(canvas.clientHeight * DPR);
+    soleWrap.style.setProperty("--sh", `${soleWrap.clientHeight}px`);
+    kick();
+    onScroll();
+  }
+
+  // ---- State
+  let pTarget = 0, pSmooth = 0, lastPf = 0, vel = 0, lastT = 0;
+  let step = -1, nz = 0.5;
+  let inView = true, raf = 0;
+
+  function render(now) {
+    const t = reduce ? 0 : now / 1000;
+    const dt = Math.max(1 / 240, Math.min(0.1, (now - lastT) / 1000 || 1 / 60));
+    lastT = now;
+
+    pSmooth = reduce ? pTarget : pSmooth + (pTarget - pSmooth) * (1 - Math.pow(0.0015, dt));
+    if (Math.abs(pTarget - pSmooth) < 1e-4) pSmooth = pTarget;
+    const loc = locate(pSmooth);
+    const pf = loc.pf;
+    vel = vel * 0.8 + ((pf - lastPf) / dt) * 0.2;
+    lastPf = pf;
+    const index = clamp(Math.round(pf), 0, FRAMES - 1);
+
+    // 24fps noise for a touch of gate weave
+    const s24 = Math.floor(t * 24);
+    if (s24 !== step) { step = s24; nz = Math.random(); }
+
+    // Film edge and copy
+    const frH = FR_H(), gateY = canvas.clientHeight * 0.32;
+    reel.style.transform = `translate3d(0, ${(gateY - (pf + 0.5 + LEAD) * frH).toFixed(1)}px, 0)`;
+    const whole = Math.floor(pf + 1e-6);
+    fno.textContent = `${whole + 1}${pf - whole > 0.5 ? "A" : ""}`;
+    deg.textContent = `${Math.round(pf * 360 / FRAMES)}°`;
+    cue.style.opacity = pSmooth > 0.012 ? 0 : 1;
+    for (const b of beats) {
+      const j = +b.dataset.hold;
+      const on = (loc.type === "hold" && loc.n === j)
+        || (loc.type === "turn" && loc.n === j - 1 && loc.u > 0.78)    // the shoe is settling into this angle
+        || (loc.type === "turn" && loc.n === j && loc.u < 0.1);        // the shoe has only just moved off
+      b.classList.toggle("on", on);
+    }
+
+
+    // Chapter list
+    const active = loc.type === "hold" ? loc.n : (loc.u > 0.5 ? loc.n + 1 : loc.n);
+    chItems.forEach((li, k) => li.classList.toggle("on", k + 1 === active));
+    chDeg.textContent = `${String(Math.round(pf * 360 / FRAMES)).padStart(3, "0")}°`;
+
+    if (ready(index)) draw(index, t, loc);
+
+    const settling = Math.abs(pTarget - pSmooth) > 1e-4 || Math.abs(vel) > 0.05;
+    raf = (inView && (!reduce || settling)) ? requestAnimationFrame(render) : 0;
+  }
+
+  const FONT = '"Geist", "Helvetica Neue", Arial, sans-serif';
+
+  function draw(i, t, loc) {
+    const img = images[i];
+    const w = canvas.width, h = canvas.height, d = DPR;
+
+    // Layout: the shoe sits in the upper-middle band so the copy has room below it.
+    const portrait = h > w;
+    const s = Math.min(w / (portrait ? 1380 : 1700), (h * 0.165) / 235);
+    const cx = w / 2, cy = h * (portrait ? 0.4 : 0.38);
+    const dx = cx - SHOE_CX * s, dy = cy - SHOE_CY * s;
+    const px = d / s;                       // one CSS pixel, in frame units
+    const small = canvas.clientWidth <= 720;
+
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = LOOK.bg;
+    ctx.fillRect(0, 0, w, h);
+
+    // Hand-held camera: slow drift, tiny roll, and 24fps gate weave.
+    // Everything below is drawn in frame pixels, so labels stay glued to the shoe.
+    const wx = (reduce || !LOOK.weave) ? 0 : (Math.sin(t * 0.83) * 2.4 + Math.sin(t * 1.71 + 1.3) * 1.3 + Math.sin(t * 3.9 + 0.4) * 0.4) * d;
+    const wy = (reduce || !LOOK.weave) ? 0 : (Math.sin(t * 0.67 + 2) * 2 + Math.sin(t * 1.53 + 0.2) * 1.1 + (nz - 0.5) * 0.8) * d;
+    const rot = (reduce || !LOOK.weave) ? 0 : Math.sin(t * 0.51 + 1) * 0.0028 + Math.sin(t * 1.37) * 0.0012;
+    const cr = Math.cos(rot), sr = Math.sin(rot);
+    ctx.setTransform(cr, sr, -sr, cr, cx - cr * cx + sr * cy + wx, cy - sr * cx - cr * cy + wy);
+    ctx.translate(dx, dy);
+    ctx.scale(s, s);
+
+    // Soft spotlight behind the shoe (the same one the original frames had baked in)
+    ctx.save();
+    ctx.translate(800, 600);
+    ctx.scale(768, 550);
+    const g = ctx.createRadialGradient(0, 0, 0, 0, 0, 1);
+    LOOK.stage.forEach((c, k) => g.addColorStop(k / (LOOK.stage.length - 1), c));
+    ctx.fillStyle = g;
+    ctx.fillRect(-1, -1, 2, 2);
+    ctx.restore();
+
+    // Giant word drifting slowly behind the shoe while it turns
+    if (loc.type === "turn") {
+      const word = WORDS[loc.n].toUpperCase();
+      const vw = w / s;                                  // screen width, in frame pixels
+      const setType = size => {
+        ctx.font = `700 ${size}px ${FONT}`;
+        if ("letterSpacing" in ctx) ctx.letterSpacing = `${-0.03 * size}px`;
+        return ctx.measureText(word).width;
+      };
+      let size = SHOE_H * 1.3;
+      let tw = setType(size);
+      const widest = vw * (portrait ? 2.2 : 0.96);       // on a wide screen a long word shrinks to fit, so it can be read whole
+      if (tw > widest) { size *= widest / tw; tw = setType(size); }
+      // The word's centre moves from just right of the middle to just left of it. A word wider than
+      // the screen moves far enough to show its first letter at the start and its last at the end.
+      const travel = Math.max(vw * 0.3, tw - vw * 0.88);
+      const x = SHOE_CX + travel * (0.5 - loc.u) - tw / 2;
+      ctx.globalAlpha = Math.pow(Math.sin(Math.PI * clamp(loc.u)), 0.55);
+      ctx.textAlign = "left";
+      ctx.textBaseline = "alphabetic";
+      LOOK.word(word, x, SHOE_CY + size * 0.355, px);
+      ctx.globalAlpha = 1;
+      if ("letterSpacing" in ctx) ctx.letterSpacing = "0px";
+    }
+
+    // Smear when scrolling fast, then the shoe itself
+    ctx.imageSmoothingQuality = "high";
+    const smear = clamp(Math.abs(vel) * 1.1, 0, 46) * px;
+    if (LOOK.smear && !reduce && smear > 3 * px) {
+      const dir = Math.sign(vel);
+      for (let n = 3; n >= 1; n--) {
+        ctx.globalAlpha = 0.22 / n;
+        ctx.drawImage(img, -dir * smear * n / 3, 0, SRC_W, SRC_H);
+      }
+      ctx.globalAlpha = 1;
+    }
+    ctx.drawImage(img, 0, 0, SRC_W, SRC_H);
+
+    // Labels at each pause: they draw in, sit, and draw out before the shoe moves on
+    const list = loc.type === "hold" ? CALLOUTS[loc.n] : null;
+    if (list) {
+      const a = smooth(clamp((loc.u - 0.04) / 0.13)) * (1 - smooth(clamp((loc.u - 0.87) / 0.1)));
+      if (a > 0.001) {
+        const fs = (small ? 10 : 11) * px;
+        ctx.font = `600 ${fs}px ${FONT}`;
+        if ("letterSpacing" in ctx) ctx.letterSpacing = `${0.08 * fs}px`;
+        list.forEach((c, n) => drawCallout(small && c.alt ? { ...c, ...c.alt } : c, clamp(a * 1.25 - n * 0.08), px, t + n * 0.37));
+        if ("letterSpacing" in ctx) ctx.letterSpacing = "0px";
+      }
+    }
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+  }
+
+  // A white hairline with a dark edge, so it reads on the white shoe and on black
+  function hairline(x1, y1, x2, y2, px, dash) {
+    ctx.setLineDash(dash || []);
+    ctx.lineCap = "butt";
+    ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2);
+    ctx.strokeStyle = "rgba(0,0,0,.4)"; ctx.lineWidth = 3 * px; ctx.stroke();
+    ctx.strokeStyle = "#fff"; ctx.lineWidth = 1 * px; ctx.stroke();
+    ctx.setLineDash([]);
+  }
+
+  function drawCallout(c, a, px, t) {
+    if (a <= 0) return;
+    const label = c.label.toUpperCase();
+    ctx.fillStyle = "#fff";
+    if (c.measure) {
+      // A dimension line across the toe box
+      const mid = (c.x1 + c.x2) / 2, half = (c.x2 - c.x1) / 2 * ease(a);
+      ctx.globalAlpha = a * 0.7;
+      hairline(c.x1, c.from, c.x1, c.y, px, [3 * px, 4 * px]);
+      hairline(c.x2, c.from, c.x2, c.y, px, [3 * px, 4 * px]);
+      ctx.globalAlpha = a;
+      hairline(mid - half, c.y, mid + half, c.y, px);
+      hairline(mid - half, c.y - 6 * px, mid - half, c.y + 6 * px, px);
+      hairline(mid + half, c.y - 6 * px, mid + half, c.y + 6 * px, px);
+      ctx.globalAlpha = clamp((a - 0.55) / 0.45);
+      ctx.textAlign = "center"; ctx.textBaseline = "top";
+      ctx.fillText(label, mid, c.y + 14 * px);
+      ctx.globalAlpha = 1;
+      return;
+    }
+    const [tx, ty] = c.to, k = ease(a);
+    ctx.globalAlpha = a;
+    hairline(c.x, c.y, c.x + (tx - c.x) * k, c.y + (ty - c.y) * k, px);
+    // Pulsing ring, then the dot
+    if (!reduce) {
+      const f = (t * 0.7) % 1;
+      ctx.globalAlpha = a * (1 - f) * 0.55;
+      ctx.beginPath(); ctx.arc(c.x, c.y, (5 + 11 * f) * px, 0, Math.PI * 2);
+      ctx.strokeStyle = "#fff"; ctx.lineWidth = 1 * px; ctx.stroke();
+      ctx.globalAlpha = a;
+    }
+    ctx.beginPath(); ctx.arc(c.x, c.y, 5 * px * k, 0, Math.PI * 2);
+    ctx.fillStyle = "#0032a0"; ctx.fill();
+    ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.5 * px; ctx.stroke();
+    // Label
+    ctx.globalAlpha = clamp((a - 0.55) / 0.45);
+    ctx.fillStyle = "#fff";
+    if (c.pos === "above") { ctx.textAlign = "center"; ctx.textBaseline = "bottom"; ctx.fillText(label, tx, ty - 8 * px); }
+    else if (c.pos === "below") { ctx.textAlign = "center"; ctx.textBaseline = "top"; ctx.fillText(label, tx, ty + 9 * px); }
+    else { ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.fillText(label, tx + 10 * px, ty); }
+    ctx.globalAlpha = 1;
+  }
+
+  function sectionProgress(el) {
+    const r = el.getBoundingClientRect();
+    return clamp(-r.top / (r.height - innerHeight));
+  }
+
+  let ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      ticking = false;
+      const max = document.documentElement.scrollHeight - innerHeight;
+      const pg = clamp(scrollY / max);
+      progressBar.style.transform = `scaleX(${pg})`;
+      // The logo turns blue over the white pages
+      hdr.classList.toggle("on-light", lights.some(el => { const r = el.getBoundingClientRect(); return r.top <= 40 && r.bottom >= 40; }));
+      bands.forEach((b, n) => {
+        const unit = b.scrollWidth / 2;
+        b.style.transform = `translate3d(${(-((scrollY * 0.4 + n * 180) % unit)).toFixed(1)}px, 0, 0)`;
+      });
+      // Light leaks bloom in a few times down the page
+      leak.style.opacity = (Math.pow(Math.max(0, Math.sin(pg * Math.PI * 7 + 0.5)), 8) * 0.7).toFixed(3);
+
+      pTarget = sectionProgress(turn);
+      kick();
+
+      // Why O2C: words light up as you scroll through
+      const y = sectionProgress(whySec);
+      const lit = Math.round(clamp((y - 0.06) / 0.8) * wordEls.length);
+      wordEls.forEach((el, n) => el.classList.toggle("lit", n < lit));
+
+      // The sole rises in, a light sweeps across the carbon, then the labels land
+      const q = sectionProgress(soleSec);
+      const rise = ease(clamp(q / 0.32));
+      soleWrap.style.opacity = rise;
+      soleWrap.style.transform =
+        `translateY(${(1 - rise) * 38}vh) rotate(${(1 - rise) * -9}deg) scale(${0.86 + rise * 0.14})`;
+      const sweep = clamp((q - 0.2) / 0.45);
+      sheen.style.backgroundPosition = `${100 - sweep * 100}% 0`;
+      glow.style.opacity = rise * 0.8;
+      soleBeat1.classList.toggle("on", q > 0.26);
+      pins.classList.toggle("on", q > 0.6);
+      soleBeat2.classList.toggle("on", q > 0.7);
+    });
+  }
+
+  function kick() {
+    if (!raf && inView) raf = requestAnimationFrame(render);
+  }
+
+  // ---- Proof: numbers count up when they come into view
+  const proof = $("proof");
+  function countUp(el) {
+    const end = +el.dataset.count, dec = +(el.dataset.decimals || 0);
+    const pre = el.dataset.prefix || "", suf = el.dataset.suffix ? `<small>${el.dataset.suffix}</small>` : "";
+    const paint = v => { el.innerHTML = `${pre}${v.toFixed(dec)}${suf}`; };
+    if (reduce) return paint(end);
+    const t0 = performance.now();
+    (function tick(now) {
+      const k = clamp((now - t0) / 1500);
+      paint(end * ease(k));
+      if (k < 1) requestAnimationFrame(tick);
+    })(t0);
+  }
+  for (const el of proof.querySelectorAll("[data-count]")) {
+    const suf = el.dataset.suffix ? `<small>${el.dataset.suffix}</small>` : "";
+    el.innerHTML = `${el.dataset.prefix || ""}${(+el.dataset.count).toFixed(+(el.dataset.decimals || 0))}${suf}`;
+  }
+  new IntersectionObserver(([e], io) => {
+    if (!e.isIntersecting) return;
+    proof.classList.add("seen");
+    proof.querySelectorAll("[data-count]").forEach(countUp);
+    io.disconnect();
+  }, { threshold: 0.2 }).observe(proof);
+
+  new IntersectionObserver(([e]) => { inView = e.isIntersecting; kick(); }).observe(turn);
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", resize);
+  if (document.fonts && document.fonts.load) {
+    Promise.all([document.fonts.load('700 100px "Geist"'), document.fonts.load('600 12px "Geist"')]).then(kick, kick);
+  }
+  resize();
+})();
+</script>
+</body>
+</html>
