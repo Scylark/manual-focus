@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 // Cuts one or two vertical clips (1080x1920, 30 to 60 seconds) from a
-// podcast episode for YouTube Shorts and LinkedIn, with their copy.
+// podcast episode for YouTube Shorts, LinkedIn and X, with their copy.
 //
 // 1. Choosing. Claude reads the script, show notes and post against the
 //    rubric in podcast/clip-prompt.md and picks whole-sentence passages that
 //    make sense cold, preferring a sharp "so what" or a "Get AI on this" job,
-//    and writes the Shorts title and description and a LinkedIn draft. The
+//    and writes the Shorts title and description, a LinkedIn draft and an
+//    X post. The
 //    choice and copy are saved to podcast/clips/<slug>.json, which is kept in
 //    git so James can read and edit it in the PR; later runs reuse it. Pass
 //    --repick to ask Claude again. It runs through the `claude` CLI; if that
@@ -172,7 +173,7 @@ function passage(clip) {
 function copyProblems(clip) {
   const problems = [];
   const fixed = /^(Full episode and article|Listen on|The voices are)/;
-  const prose = [clip.hook, clip.youtube.title, clip.linkedin,
+  const prose = [clip.hook, clip.youtube.title, clip.linkedin, clip.x ?? '',
     ...clip.youtube.description.split('\n').filter((l) => !fixed.test(l))].join('\n');
   if (/—|–/.test(prose)) problems.push('a dash');
   if (/;/.test(prose)) problems.push('a semicolon');
@@ -182,6 +183,14 @@ function copyProblems(clip) {
   if (!clip.youtube.description.includes(postUrl)) problems.push('no post link in the description');
   if (!/#Shorts/.test(clip.youtube.description)) problems.push('no #Shorts');
   if (!/AI-generated/i.test(clip.linkedin)) problems.push('no AI-voices line in the LinkedIn post');
+  // X posts go out from a free account, so 280 characters. The link goes in
+  // the first reply, since X shows posts with links to fewer people.
+  if (!clip.x) problems.push('no X post');
+  else {
+    if ([...clip.x].length > 280) problems.push(`an X post of ${[...clip.x].length} characters (280 at most)`);
+    if (/https?:\/\/|\.co\.uk/.test(clip.x)) problems.push('a link in the X post (it goes in the first reply)');
+    if (!/AI-generated/i.test(clip.x)) problems.push('no AI-voices line in the X post');
+  }
   const banned = /\b(delve|foster|leverage|utili[sz]e|facilitate|empower|streamline|robust|cutting-edge|game[- ]changer|transformative|elevate|unlock|supercharge|harness|landscape)\b/i;
   const hit = prose.match(banned);
   if (hit) problems.push(`"${hit[0]}"`);
@@ -395,6 +404,12 @@ for (const [n, clip] of choice.clips.entries()) {
     '## LinkedIn',
     '',
     clip.linkedin,
+    '',
+    '## X',
+    '',
+    clip.x ?? '(no X post yet; add an "x" field to the clip in podcast/clips)',
+    '',
+    `**First reply:** Full episode and article ${postUrl}`,
     '',
   ].join('\n');
   writeFileSync(join(paths.out, `${name}.md`), copy);

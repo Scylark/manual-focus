@@ -407,7 +407,7 @@ rejects the post, delete the file named at the end of the post's
 ## Step 7c. Pick the clips (post days with an episode)
 
 Each episode gets one or two vertical clips (1080x1920, 30 to 60 seconds) for
-YouTube Shorts and LinkedIn, with their copy. Skip this step when step 7b
+YouTube Shorts, LinkedIn and X, with their copy. Skip this step when step 7b
 didn't publish an episode. Like the episode, the clips never block the post:
 if this step fails, carry on to step 8 and say why in the summary.
 
@@ -419,8 +419,9 @@ if this step fails, carry on to step 8 and say why in the summary.
    you are the picker: read that file, follow it exactly, save your JSON
    answer as `podcast/clips/<slug>.json` and run the command again.
 2. Fix every `WARN` line it prints (passage length, a colon or dash in the
-   copy, a missing link or #Shorts) by editing `podcast/clips/<slug>.json`,
-   and read each clip's `text` back to check it makes sense with no context.
+   copy, a missing link or #Shorts, an X post over 280 characters) by
+   editing `podcast/clips/<slug>.json`, and read each clip's `text` back to
+   check it makes sense with no context.
 3. On James's Mac it then aligns the script to the published MP3 with
    ElevenLabs, renders the clips and writes `<slug>-<n>.mp4`, a review frame
    and the copy to `podcast/out/clips/<slug>/` (git ignores it). Where the
@@ -460,8 +461,8 @@ has one shape every day.
      show notes' prompts; or
      `Episode skipped` and the reason (the preflight lines or the error).
   4. `## Clips`: for each clip, the passage (from/to and its length), the
-     YouTube title and description and the LinkedIn draft, and whether it
-     was rendered or needs `node podcast/make-clips.mjs <slug>` on the Mac.
+     YouTube title and description, the LinkedIn draft and the X post, and
+     whether it was rendered or needs `node podcast/make-clips.mjs <slug>` on the Mac.
 - End the run with the approval message below as your final reply, exactly
   in this shape. It's what James sees in the Claude app.
 

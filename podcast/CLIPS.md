@@ -1,8 +1,8 @@
 # Podcast clips
 
 Every episode gets one or two vertical clips (1080x1920, 30 to 60 seconds)
-for YouTube Shorts and LinkedIn, each with a Shorts title and description and
-a LinkedIn draft in James's voice.
+for YouTube Shorts, LinkedIn and X, each with a Shorts title and description,
+a LinkedIn draft and an X post in James's voice.
 
 ## Making them
 
@@ -23,7 +23,8 @@ node podcast/make-clips.mjs <slug>
 2. **Check.** It prints a `WARN` for a passage outside 65 to 150 words and
    for copy that breaks the house rules (a colon, dash or semicolon, an
    exclamation mark, a banned word, no post link, no #Shorts, no line saying
-   the voices are AI-generated). To move a clip, edit `from` and `to` in the
+   the voices are AI-generated, or an X post over 280 characters or with a
+   link in it). To move a clip, edit `from` and `to` in the
    JSON; the `text` field updates on the next run.
 3. **Time.** ElevenLabs forced alignment matches the script to the published
    episode MP3 and returns each word's start and end. It's more exact than
@@ -63,6 +64,10 @@ Uploading is manual for now. For each clip:
   since the voices are AI-generated. James publishes.
 - **LinkedIn.** Post the MP4 natively, not as a YouTube link, with the
   LinkedIn draft from the same file.
+- **X.** Post the MP4 natively from James's account (@james_vickers) with
+  the X post from the same file, then reply to it with the first-reply line,
+  which carries the link. Posts with a link in them reach fewer people on X,
+  the same reason the LinkedIn link goes in the first comment.
 
 If James grants YouTube Data API access, an upload script can stage these as
 unlisted Shorts for him to publish.
