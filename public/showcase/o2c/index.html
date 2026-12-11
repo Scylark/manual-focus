@@ -401,13 +401,13 @@
   const WORDS = ["Wide", "Anatomical", "Held", "Obsess"];
   // Labels drawn on the shoe at each pause, in frame pixels (1600 x 1000)
   const CALLOUTS = {
-    1: [{ measure: true, x1: 612, x2: 988, y: 792, from: 668, label: "Wider forefoot" }],
-    2: [{ x: 350, y: 545, to: [350, 398], pos: "above", label: "Toe box" },
-        { x: 780, y: 545, to: [780, 800], pos: "below", label: "Midfoot" },
-        { x: 1060, y: 628, to: [1060, 800], pos: "below", label: "Arch" },
-        { x: 1318, y: 470, to: [1318, 232], pos: "above", label: "Heel" }],
-    3: [{ x: 800, y: 530, to: [1010, 530], pos: "right", label: "Shaped heel cup",
-          alt: { to: [800, 800], pos: "below" } }],   // on a phone the label drops below the shoe
+    1: [{ measure: true, x1: 610, x2: 991, y: 792, from: 671, label: "Wider forefoot" }],
+    2: [{ x: 368, y: 538, to: [368, 398], pos: "above", label: "Toe box" },
+        { x: 785, y: 538, to: [785, 800], pos: "below", label: "Midfoot" },
+        { x: 1056, y: 618, to: [1056, 800], pos: "below", label: "Arch" },
+        { x: 1306, y: 465, to: [1306, 232], pos: "above", label: "Heel" }],
+    3: [{ x: 801, y: 517, to: [1011, 517], pos: "right", label: "Shaped heel cup",
+          alt: { to: [801, 800], pos: "below" } }],   // on a phone the label drops below the shoe
   };
 
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
