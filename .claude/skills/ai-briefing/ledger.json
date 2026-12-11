@@ -2030,5 +2030,53 @@
     "score": null,
     "decision": "published-on-demand",
     "slug": "brand-vs-performance-marketing-long-and-short"
+  },
+  {
+    "run_date": "2026-12-11",
+    "story": "Google adds AI Overview and AI Mode data to the Search Console API (9 December 2026) and a Generative AI report to Google Analytics (10 December 2026)",
+    "primary_source": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+    "score": 7,
+    "decision": "published",
+    "slug": "google-analytics-ai-search-report-api"
+  },
+  {
+    "run_date": "2026-12-11",
+    "story": "Meta Muse adds Adobe, HubSpot, Hootsuite and other integrations and a Meta One test (TechCrunch 10 December)",
+    "primary_source": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-11",
+    "story": "Google updates its Search Quality Rater Guidelines, 189 pages, no change to rating guidance (10 December)",
+    "primary_source": "https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-11",
+    "story": "ChatGPT Ads adds shareable Business Agent links, an Ask [brand] ad layout and in-ChatGPT product feed set-up (SER 10 December, advertiser email)",
+    "primary_source": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-11",
+    "story": "Google launches Gemini Minis, AI subagents across Workspace (TechCrunch 9 December)",
+    "primary_source": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-11",
+    "story": "HubSpot to acquire AI marketing startup Tofu (Agile Brand Guide roundup, 9 December), not verified at source",
+    "primary_source": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-10-2026/",
+    "score": 4,
+    "decision": "skipped-unverifiable",
+    "slug": null
   }
 ]

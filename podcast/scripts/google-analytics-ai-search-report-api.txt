@@ -1,0 +1,61 @@
+JAMES: [calmly] If your boss opens Google Analytics on Monday, there's a decent chance they'll find a report on AI Overviews and AI Mode they've never seen before. Google added it on the tenth of December, a day after it opened the same data to developers. I'm James Vickers, this is Manual Focus, and Hannah's here to say what's in it and what it still can't tell you.
+
+HANNAH: Hi James. It's a quieter release than the one last week, but it may matter more to the people who sign off budgets.
+
+JAMES: Last week being the first of December, when Search Console got AI clicks.
+
+HANNAH: Right. When we covered that, we said Google hadn't mentioned the API, the programming interface analysts use to pull Search Console data into dashboards. On the ninth of December Daniel Waisberg, Google's Search Advocate, announced it on the Search Central blog. There's a new optional setting called scope. Set it to generative AI and you get clicks, impressions and click-through rate from AI Overviews, AI Mode and the AI features in Discover.
+
+JAMES: How far back?
+
+HANNAH: To the eighteenth of May twenty twenty-six. Google says the numbers match the reports inside Search Console, and anything already built on the API keeps working unchanged. What you don't get is average position or individual queries.
+
+JAMES: [dryly] So the same privacy line as before.
+
+HANNAH: The same line. Then on the tenth, Google Analytics added a Generative AI report. You find it under Reports, then Search Console, once your Search Console property is linked to a web data stream. It shows impressions, clicks and click-through rate for each page, and you can break it down by country and device.
+
+JAMES: And is it in everyone's account yet?
+
+HANNAH: Probably not. Barry Schwartz at Search Engine Roundtable said he couldn't see it in his own account on the day, so expect it to roll out over a while.
+
+JAMES: [thoughtfully] Here's what I'd want to know as a marketing director. Up to now, the AI search number reached the board as a screenshot from the SEO lead, or a figure from some tracking tool. What changes?
+
+HANNAH: The number now sits in the tool leadership already opens, using Google's own definitions. A chief marketing officer can see AI Overview and AI Mode clicks next to the channel reports they already review, without asking anyone for an export.
+
+JAMES: So the whole leadership team watches the same line. And for the analysts?
+
+HANNAH: The API is the bigger deal for them. One scheduled job can pull AI clicks for every site, every market and every page group, and drop it into a dashboard next to paid search. If you run a dozen country sites, you stop doing a dozen manual exports. And the same release brings platform properties into the API, so a verified YouTube channel, Instagram, TikTok or X account can be pulled into the same report as the website.
+
+JAMES: Now, the catch. Can I see what those AI clicks are worth?
+
+HANNAH: Not from this report. Google's help page says the AI metrics are shown separately, and they aren't combined with Analytics metrics like active users, sessions or key events. So you can't filter your sales down to people who came from an AI Overview.
+
+JAMES: [calmly] Which means anyone quoting revenue from AI search off this report is guessing.
+
+HANNAH: They'd be building a model, at best. You'd have to join AI clicks by landing page to the conversions on those same pages, yourself.
+
+JAMES: Our view is that the Analytics report becomes the board view, the API becomes the working data, and nobody reports a revenue figure for AI search until they've done that join and checked it against a period before the eighteenth of May. When we looked at Siege Media's benchmark on the fifth of December, they'd worked from the Search Console screens, so I'd expect a new wave of studies built on the API in the new year.
+
+HANNAH: That seems likely, and it'll make the benchmarks easier to repeat.
+
+JAMES: Right, so what do you hand over? Get AI on this. First, the weekly report. Someone has to pull this data every week, and that's a job for AI, not a person.
+
+HANNAH: Give it the generative AI data by page and country, either from the API pull your analyst sets up or a weekly export, and set it as a weekly routine. It hands back a short table of the pages that gained or lost AI clicks, with the change flagged, and a note on anything that looks odd.
+
+JAMES: Second, the join. Get AI on this too, the work of matching AI clicks to conversions.
+
+HANNAH: Attach the page-level AI clicks and a landing-page report of sessions and key events for the same weeks. It returns a table by page with AI clicks, sessions and key events side by side, labelled as an estimate, and it should tell you where the pages don't match up rather than paper over it.
+
+JAMES: [dryly] And a person still decides whether to believe it.
+
+HANNAH: Always. The third one is the set-up check. Give it a list of your sites, markets and social accounts, and it tells you which ones are linked to Analytics and verified in Search Console, and which aren't. The prompts are in the show notes.
+
+JAMES: What don't we know yet?
+
+HANNAH: Neither Google page says whether you can split AI Overviews from AI Mode, so both seem to report them together. AI impression share and query groups, the two most useful Search Console metrics for content planning, aren't in the API announcement. And there's no rollout timetable for the Analytics report, and no word on whether the AI numbers will ever be joined to sessions or key events.
+
+JAMES: [thoughtfully] So the takeaway. Link Search Console to Analytics this week, get a weekly AI pull running, and hold off on any revenue claim until you've built the join. The full article, with a table of which tool answers which question, is on manual-focus dot co dot uk.
+
+JAMES: If you'd rather this show turned up without you hunting for it, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want an AI search report your board can trust, built in your own Analytics, you can book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Check the link before you check the numbers.
