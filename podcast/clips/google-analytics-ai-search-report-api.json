@@ -1,0 +1,33 @@
+{
+  "slug": "google-analytics-ai-search-report-api",
+  "title": "What Google's AI search data in GA4 means for marketing teams",
+  "url": "https://manual-focus.co.uk/blog/google-analytics-ai-search-report-api/",
+  "clips": [
+    {
+      "from": "11.1",
+      "to": "13.1",
+      "why": "James opens with a plain marketing director's question about how AI search numbers reach the board, and Hannah answers with what changes for leadership, so it stands alone without the earlier set-up.",
+      "hook": "Your AI search number no longer has to reach the board as a screenshot.",
+      "youtube": {
+        "title": "AI Overview and AI Mode clicks now sit in Google Analytics",
+        "description": "Google Analytics now has a Generative AI report with clicks from AI Overviews and AI Mode. James and Hannah talk about what changes when that number sits in the tool leadership already opens, using Google's own definitions.\n\nFull episode and article: https://manual-focus.co.uk/blog/google-analytics-ai-search-report-api/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Your AI search number no longer has to reach the board as a screenshot.\n\nOn 10 December Google added a Generative AI report to Google Analytics. It shows clicks, impressions and click-through rate from AI Overviews and AI Mode by page, country and device.\n\nUp to now that number reached the board as a screenshot from the SEO lead or a figure from a tracking tool. Now it sits in the tool leadership already opens, using Google's own definitions, so the whole team watches the same line.\n\nIt still can't tell you what an AI click is worth, because Google keeps these metrics apart from sessions and key events.\n\nHannah and I talk it through in this clip. The podcast voices are AI-generated.\n\nFull episode and article at https://manual-focus.co.uk/blog/google-analytics-ai-search-report-api/",
+      "words": 85,
+      "text": "Here's what I'd want to know as a marketing director. Up to now, the AI search number reached the board as a screenshot from the SEO lead, or a figure from some tracking tool. What changes? The number now sits in the tool leadership already opens, using Google's own definitions. A chief marketing officer can see AI Overview and AI Mode clicks next to the channel reports they already review, without asking anyone for an export. So the whole leadership team watches the same line."
+    },
+    {
+      "from": "21.2",
+      "to": "22.2",
+      "why": "James names a weekly reporting job and Hannah says exactly what to give the AI and what it hands back, which makes sense to anyone who runs search reporting.",
+      "hook": "Hand AI your weekly Search Console AI data and it returns the pages that gained or lost AI clicks.",
+      "youtube": {
+        "title": "A weekly AI search report you can hand to AI",
+        "description": "Someone has to pull AI search data every week, and it's a job you can give to AI. Hannah explains what to give it from Search Console and the table of gains and losses it hands back.\n\nFull episode and article: https://manual-focus.co.uk/blog/google-analytics-ai-search-report-api/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Hand AI your weekly Search Console AI data and it returns the pages that gained or lost AI clicks.\n\nSince 9 December the Search Console API returns clicks, impressions and click-through rate from AI Overviews and AI Mode, back to 18 May 2026. Someone has to pull that every week, and I don't think it should be a person.\n\nGive the AI the generative AI data by page and country, from an API pull your analyst sets up or a weekly export, and set it to run every Monday. It hands back a short table of pages that gained or lost AI clicks, with the change flagged and a note on anything that looks odd.\n\nIt still can't tell you what an AI click is worth, because Google doesn't join these numbers to sessions or key events.\n\nThe podcast voices are AI-generated. The prompt is in the show notes, and the full episode and article are at https://manual-focus.co.uk/blog/google-analytics-ai-search-report-api/",
+      "words": 82,
+      "text": "Get AI on this. First, the weekly report. Someone has to pull this data every week, and that's a job for AI, not a person. Give it the generative AI data by page and country, either from the API pull your analyst sets up or a weekly export, and set it as a weekly routine. It hands back a short table of the pages that gained or lost AI clicks, with the change flagged, and a note on anything that looks odd."
+    }
+  ]
+}

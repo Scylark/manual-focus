@@ -1,0 +1,39 @@
+{
+  "version": "1.2.0",
+  "title": "What Google's AI search data in GA4 means for marketing teams",
+  "podcastName": "Manual Focus",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 40.7,
+      "title": "The Search Console API"
+    },
+    {
+      "startTime": 93.9,
+      "title": "The new GA4 report"
+    },
+    {
+      "startTime": 127.3,
+      "title": "What changes for leadership and analysts"
+    },
+    {
+      "startTime": 191.3,
+      "title": "What an AI click is worth"
+    },
+    {
+      "startTime": 257.3,
+      "title": "Get AI on this"
+    },
+    {
+      "startTime": 334.4,
+      "title": "What we don't know"
+    },
+    {
+      "startTime": 361.6,
+      "title": "The takeaway"
+    }
+  ]
+}
