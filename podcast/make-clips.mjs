@@ -34,7 +34,7 @@
 // python3 with Pillow, and macOS's Arial Narrow and Menlo fonts.
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, statSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -51,6 +51,8 @@ const LEAD_IN = 0.12; // audio kept before the first word
 const TAIL = 0.35; // audio kept after the last word
 const FADE_IN = 0.06;
 const FADE_OUT = 0.2;
+const LOUDNESS = -14; // LUFS, the working target for Shorts and LinkedIn
+const TRUE_PEAK = -1.5; // dBTP, under the -1 ceiling with room for the AAC encode
 const CAPTION_WORDS = 4; // at most this many words on screen at once
 const CAPTION_CHARS = 24;
 // Must match clip-graphics.py.
@@ -281,6 +283,15 @@ for (const [i, w] of words.entries()) Object.assign(w, { start: aligned[i].start
 
 const ffmpeg = (a) => execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...a], { stdio: ['ignore', 'inherit', 'inherit'] });
 
+// Integrated loudness (LUFS) and true peak (dBTP) of an input, after an
+// optional filter, from ffmpeg's loudnorm measurement.
+function loudness(input, filter = '') {
+  const af = `${filter ? `${filter},` : ''}loudnorm=print_format=json`;
+  const { stderr } = spawnSync('ffmpeg', ['-hide_banner', '-nostats', ...input, '-af', af, '-f', 'null', '-'], { encoding: 'utf8' });
+  const m = JSON.parse(stderr.slice(stderr.lastIndexOf('{'), stderr.lastIndexOf('}') + 1));
+  return { i: Number(m.input_i), tp: Number(m.input_tp) };
+}
+
 // Caption states: the clip's words in groups of a few, never across a change
 // of speaker or a sentence end, with one state per spoken word so the word
 // being said is lit. Each state lasts until the next word starts.
@@ -338,10 +349,23 @@ for (const [n, clip] of choice.clips.entries()) {
     throw new Error(`Clip ${n + 1} would run ${total.toFixed(1)}s with its end card (limits ${MIN_TOTAL} to ${MAX_TOTAL}). Edit from/to in ${paths.choice} or rerun with --repick.`);
   }
 
+  // Audio: the cut with short fades, brought to LOUDNESS by a measured gain,
+  // then held under TRUE_PEAK by a limiter run at four times the sample rate
+  // so it catches peaks between samples. Measured again after the limiter and
+  // adjusted once, since limiting takes a little off the loudness.
   const audio = join(work, 'audio.wav');
-  ffmpeg(['-ss', start.toFixed(3), '-to', end.toFixed(3), '-i', episode,
-    '-af', `afade=t=in:d=${FADE_IN},afade=t=out:st=${(speech - FADE_OUT).toFixed(3)}:d=${FADE_OUT},apad=whole_dur=${total.toFixed(3)}`,
-    '-ac', '1', '-ar', '44100', audio]);
+  const cut = ['-ss', start.toFixed(3), '-to', end.toFixed(3), '-i', episode];
+  const fades = `afade=t=in:d=${FADE_IN},afade=t=out:st=${(speech - FADE_OUT).toFixed(3)}:d=${FADE_OUT}`;
+  const limit = (10 ** (TRUE_PEAK / 20)).toFixed(4);
+  let gain = LOUDNESS - loudness(cut, fades).i;
+  for (let pass = 0; pass < 2; pass++) {
+    ffmpeg([...cut,
+      '-af', `${fades},volume=${gain.toFixed(2)}dB,aresample=192000,alimiter=limit=${limit}:attack=1:release=60:level=0,aresample=48000,apad=whole_dur=${total.toFixed(3)}`,
+      '-ac', '2', '-ar', '48000', audio]);
+    const off = LOUDNESS - loudness(['-i', audio]).i;
+    if (Math.abs(off) < 0.3) break;
+    gain += off;
+  }
 
   const states = captionStates(clipWords, start, speech);
   writeFileSync(join(work, 'spec.json'), JSON.stringify({ out: work, title: post.title, states }));
@@ -382,7 +406,7 @@ for (const [n, clip] of choice.clips.entries()) {
     '-filter_complex', filter, '-map', '[v]', '-map', '[a]',
     '-t', total.toFixed(3), '-r', String(FPS),
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p',
-    '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', mp4,
+    '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', mp4,
   ]);
 
   // A frame from the middle of the clip, for review.
