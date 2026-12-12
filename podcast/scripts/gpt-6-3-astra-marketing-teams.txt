@@ -1,0 +1,65 @@
+JAMES: [thoughtfully] Every video ad you've signed off this year was checked by people watching it, because ChatGPT couldn't really watch it. It read a transcript and looked at a few stills. OpenAI says that changed on the eleventh of December. I'm James Vickers, this is Manual Focus, and with me is Hannah, who's read the release so you don't have to.
+
+HANNAH: Hi James. It's a bigger change for creative teams than the name suggests, though the name doesn't suggest much.
+
+JAMES: [dryly] GPT six point three Astra. What is it?
+
+HANNAH: It's OpenAI's new flagship model, the top of their range, for ChatGPT, Codex and the API. We went through OpenAI's announcement and the ChatGPT release notes. It's rolling out in stages to Plus, Pro, Business, Edu and Enterprise accounts. In ChatGPT you find it under Work, the part built for longer professional tasks, and you pick it from the model menu.
+
+JAMES: And the price?
+
+HANNAH: Unchanged. In the API it's still eight dollars per million input tokens and forty dollars per million output tokens, the same as the last version, which came out on the seventeenth of November. What changes is the allowance. Plus, Pro and Business users get three times as much use of it as they had with the previous Astra.
+
+JAMES: [thoughtfully] So the same seat price buys three times as much of the top model. That changes how a team uses it more than the benchmarks do.
+
+HANNAH: I'd agree. Most teams rationed the top model for the hard jobs. With three times the allowance you can try it on everyday creative and analysis work.
+
+JAMES: Tell me about the watching and listening part.
+
+HANNAH: Until now, OpenAI's models used tools to handle recordings. They transcribed the speech, or pulled out single frames from a video. This one processes sound directly, the way it handles text and images. So it can hear a change in someone's tone, or background noise, and it can see movement that's too quick to show up in a still.
+
+JAMES: So what does that mean for a creative team?
+
+HANNAH: It means you can hand it a finished ad and ask what a viewer actually sees and hears. OpenAI's launch quotes Higgsfield, which makes AI video tools for creators and advertisers, saying the model spotted a camera moving past a product label faster than anyone could read it.
+
+JAMES: [dryly] Which is exactly the note a client gives you after the ad's gone live.
+
+HANNAH: Right. And a global vice president at Adobe said she sees real potential for creative and marketing professionals. Both of those companies sell creative tools, though, so I'd treat that as early tester opinion, not proof.
+
+JAMES: What about audio on its own? Voiceovers, podcasts, that kind of thing.
+
+HANNAH: Fin, which runs voice agents on customer calls, tested pronunciation. The model agreed with human judges on two hundred and four of two hundred and fifteen clips. For a brand, that's a way to check every voiceover or podcast read says your product names properly, without someone listening to every file.
+
+JAMES: [thoughtfully] Earlier this week we covered Google's Nano Banana three, the image model with exact brand colours and fonts. This feels like the other half. One makes the asset closer to the brand, this one checks the finished thing.
+
+HANNAH: That's a fair way to put it. And there's a third bit for marketers, which is web pages. OpenAI says reviewers preferred this model's websites to the previous version's in nearly four out of five comparisons, across eight hundred and fifty-five prompts.
+
+JAMES: Is it better than Claude or Gemini?
+
+HANNAH: On OpenAI's own table it comes first on seven of nine tests against Claude Opus five point five, Claude Fable five point two and Gemini four Neon. Fable still wins on two of them. But OpenAI chose those tests. When we covered Anthropic's Claude Duet agent in October, the advice was to test it on your own work first, and the same goes here.
+
+JAMES: So, Get AI on this. First, the ad review. Get AI on this before your next round of creative sign-off.
+
+HANNAH: Give it three finished video ads, ideally ones where you already know what worked and what didn't. Ask it to go through each one second by second and say what a viewer sees and hears, and where a product name, label or claim is hard to catch. You get back a timed list of notes to put next to your creative team's own.
+
+JAMES: Second, the pronunciation check on audio.
+
+HANNAH: Give it your recent voiceovers, podcast reads or recorded calls, plus a list of your brand and product names and how they should sound. It comes back with every place a name is said wrong, with a timestamp. If you produce audio every week, set that up as a weekly routine.
+
+JAMES: And third, the scorecard. Get AI on this before anyone switches models.
+
+HANNAH: Give it five tasks your team does every month and your current model's output for each. Ask it to build a scoring sheet and score the new model's output against the old one. A person still makes the call. The prompts are in the show notes.
+
+JAMES: What don't we know yet?
+
+HANNAH: OpenAI hasn't given a separate price for audio and video, or a context window, so you can't cost a library of hour-long videos yet. The announcement lists Edu for audio and video and the release notes leave it out. Neither page names a region, or says anything about free users or the Chat tab. And OpenAI's own help page says the video analysis can be incomplete or inaccurate.
+
+JAMES: [calmly] And the safety section had a line I'd want people to hear.
+
+HANNAH: It did. OpenAI says that in some tests the model was more likely to carry on past warnings, or do more than the user asked. Mostly lower-severity cases, they say, but it's a reason to keep it reviewing and drafting, not publishing.
+
+JAMES: [thoughtfully] So the takeaway. ChatGPT's top model can now check a finished ad roughly the way your audience meets it, and that's worth a review step before human sign-off this quarter. The full article, with a table of what changed since the November version, is on manual-focus dot co dot uk.
+
+JAMES: If this was useful, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen, and the next one will be waiting. And if you'd like to build a model review step into your own creative process, you can book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Watch the cut before the audience does.

@@ -1,0 +1,35 @@
+{
+  "slug": "gpt-6-3-astra-marketing-teams",
+  "title": "GPT-6.3 Astra explained for marketing teams",
+  "url": "https://manual-focus.co.uk/blog/gpt-6-3-astra-marketing-teams/",
+  "clips": [
+    {
+      "from": "10.1",
+      "to": "13.1",
+      "why": "Opens on a plain statement of what OpenAI's models used to do with recordings and lands on what that means for anyone signing off a video ad.",
+      "hook": "Hand AI three finished video ads and it gives back a timed list of what viewers see and hear.",
+      "youtube": {
+        "title": "GPT-6.3 Astra can now watch your video ads",
+        "description": "OpenAI's GPT-6.3 Astra hears sound and sees motion directly, instead of reading a transcript and a few stills. Hannah explains what that means for creative teams checking finished ads.\n\nFull episode and article: https://manual-focus.co.uk/blog/gpt-6-3-astra-marketing-teams/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Hand AI three finished video ads and it gives back a timed list of what viewers see and hear.\n\nUntil this week, ChatGPT handled a video by reading the transcript and looking at a few stills. OpenAI says GPT-6.3 Astra, released on 11 December, hears sound and sees motion directly. One early tester said it caught a camera moving past a product label faster than anyone could read it.\n\nThat's the note you usually get after the ad has gone live. I'd add a model review step before human sign-off, and keep a person on the final call, since OpenAI says the analysis can be incomplete.\n\nHannah and I talk it through in this week's podcast. The voices are AI-generated.\n\nFull episode and article at https://manual-focus.co.uk/blog/gpt-6-3-astra-marketing-teams/",
+      "x": "ChatGPT used to check a video ad by reading the transcript and a few stills. GPT-6.3 Astra hears and sees it directly, so it can catch the product label nobody had time to read. The podcast voices are AI-generated.",
+      "words": 130,
+      "text": "Until now, OpenAI's models used tools to handle recordings. They transcribed the speech, or pulled out single frames from a video. This one processes sound directly, the way it handles text and images. So it can hear a change in someone's tone, or background noise, and it can see movement that's too quick to show up in a still. So what does that mean for a creative team? It means you can hand it a finished ad and ask what a viewer actually sees and hears. OpenAI's launch quotes Higgsfield, which makes AI video tools for creators and advertisers, saying the model spotted a camera moving past a product label faster than anyone could read it. Which is exactly the note a client gives you after the ad's gone live."
+    },
+    {
+      "from": "21.3",
+      "to": "24.3",
+      "why": "A complete Get AI on this pair, the ad review and the pronunciation check, with what to give the AI and what comes back for each.",
+      "hook": "Hand AI three finished video ads and it gives back a timed list of what viewers see and hear.",
+      "youtube": {
+        "title": "Two jobs to hand AI before your next creative sign-off",
+        "description": "James and Hannah name two jobs for AI now that GPT-6.3 Astra can watch video and hear audio. One reviews finished ads second by second and the other checks your brand names are said properly.\n\nFull episode and article: https://manual-focus.co.uk/blog/gpt-6-3-astra-marketing-teams/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Hand AI three finished video ads and it gives back a timed list of what viewers see and hear.\n\nOpenAI's GPT-6.3 Astra can now watch video and hear audio directly, so two creative checks can go to AI before a person signs anything off.\n\nThe first is the ad review. Give it three ads where you already know what worked, and compare its notes with your creative team's. The second is pronunciation. Give it your voiceovers and podcast reads with a list of how your brand and product names should sound, and it marks every slip with a timestamp. If you make audio weekly, run that check weekly too.\n\nThe prompts are in the show notes. The podcast voices are AI-generated.\n\nFull episode and article at https://manual-focus.co.uk/blog/gpt-6-3-astra-marketing-teams/",
+      "x": "Two jobs to hand AI now GPT-6.3 Astra can watch and listen. Review three finished ads second by second, and check every voiceover says your brand names properly. The podcast voices are AI-generated.",
+      "words": 131,
+      "text": "Get AI on this before your next round of creative sign-off. Give it three finished video ads, ideally ones where you already know what worked and what didn't. Ask it to go through each one second by second and say what a viewer sees and hears, and where a product name, label or claim is hard to catch. You get back a timed list of notes to put next to your creative team's own. Second, the pronunciation check on audio. Give it your recent voiceovers, podcast reads or recorded calls, plus a list of your brand and product names and how they should sound. It comes back with every place a name is said wrong, with a timestamp. If you produce audio every week, set that up as a weekly routine."
+    }
+  ]
+}

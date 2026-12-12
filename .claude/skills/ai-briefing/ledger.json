@@ -2078,5 +2078,13 @@
     "score": 4,
     "decision": "skipped-unverifiable",
     "slug": null
+  },
+  {
+    "run_date": "2026-12-12",
+    "story": "OpenAI launches GPT-6.3 Astra (11 December 2026) with native audio and video understanding, persistent mode and 3x ChatGPT usage, API price unchanged",
+    "primary_source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "score": null,
+    "decision": "published-on-demand",
+    "slug": "gpt-6-3-astra-marketing-teams"
   }
 ]
