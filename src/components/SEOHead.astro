@@ -86,7 +86,8 @@ const jamesId = `${siteUrl}/about/#james-vickers`;
 const jamesImage = `${siteUrl}/images/james-vickers.jpg`;
 // Professional memberships and the Institute of AI accreditation (PIoAI,
 // Professional level, awarded 6 Dec 2026, valid three years). Shared by the
-// founder and profile blocks so both carry the same credentials.
+// founder and profile blocks so both carry the same credentials. The url is
+// James's public verification page on the Institute's site.
 const instituteOfAI = { '@type': 'Organization', name: 'The Institute of AI', url: 'https://theinstituteofai.co.uk/' };
 const jamesCredentials = {
   honorificSuffix: 'MCIM, MCIPR, PIoAI',
@@ -103,6 +104,7 @@ const jamesCredentials = {
     recognizedBy: instituteOfAI,
     dateCreated: '2026-12-06',
     validFor: 'P3Y',
+    url: 'https://theinstituteofai.co.uk/verify/p/8f5fa334-0930-467c-8c8c-c5c49c88a3d6-501d3f9a-3ada-4342-bf4a-536d020856bf',
   },
 };
 const fullImage = image
@@ -149,6 +151,15 @@ const organizationSchema = {
     addressCountry: 'GB',
   },
   sameAs: ['https://www.linkedin.com/company/manualfocusuk/'],
+  // Organisation membership of the Institute of AI since Dec 2026. The page
+  // shows "Registered Member", not an Organisation Accreditation, so this is
+  // membership only.
+  memberOf: {
+    '@type': 'ProgramMembership',
+    programName: 'The Institute of AI organisation membership',
+    hostingOrganization: instituteOfAI,
+    url: 'https://theinstituteofai.co.uk/verify/o/manual-focus',
+  },
   founder: {
     '@type': 'Person',
     '@id': jamesId,
