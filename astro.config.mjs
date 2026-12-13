@@ -31,6 +31,9 @@ const unlistedUrls = new Set(
 );
 // Pages that are live but not launched yet (they also set noindex).
 for (const path of ['/rider-panel/method/']) unlistedUrls.add(`${SITE}${path}`);
+// Old URLs that only forward elsewhere. They set noindex and a canonical to
+// the new page, so listing them in the sitemap sends Google mixed signals.
+for (const path of ['/enquire/']) unlistedUrls.add(`${SITE}${path}`);
 
 // Static research reports, from src/data/reports.ts (the same list as the
 // nav's Reports menu and the /reports/ page). Each report's lastmod is its
