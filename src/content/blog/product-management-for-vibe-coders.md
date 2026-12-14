@@ -3,6 +3,11 @@ title: "Product management for vibe coders, from instinct to evidence"
 date: 2026-12-14
 tags: ["ai", "go-to-market"]
 description: "Vibe coders should build to learn until people rely on the product, then test each idea before building it. How to run both stages and when to switch."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/product-management-for-vibe-coders-20261214125522.mp3"
+  duration: 447
+  bytes: 5360371
+  published: 2026-12-14
 faq:
   - question: "What is vibe coding?"
     answer: "Vibe coding is building software by describing what you want to an AI model in plain language and letting it write the code. Collins Dictionary named it its word of the year for 2025 and defined it as using AI prompted by natural language to help write computer code. Andrej Karpathy, a founding engineer at OpenAI, coined the term."

@@ -1,0 +1,69 @@
+JAMES: [thoughtfully] Product decisions used to start with a requirements document, because building the wrong thing cost a team weeks. Now one person can prompt an AI and have a working feature in days. I'm James Vickers, this is Manual Focus, and Hannah's here to help me work out when building first is smart and when it isn't.
+
+HANNAH: Hi James. It's smart for longer than people expect, and then it stops being smart quite suddenly.
+
+JAMES: Start with the term. Vibe coding.
+
+HANNAH: Collins Dictionary made it their word of the year for twenty twenty-five. It means building software by describing what you want to an AI model in plain language and letting it write the code. And once a feature takes days rather than weeks, building it is the cheapest way to find out whether anyone wants it.
+
+JAMES: That's not new, though. Eric Ries was saying something like it years ago.
+
+HANNAH: In two thousand and nine. His guide to the minimum viable product defined it as the version that lets a team collect the most validated learning about customers with the least effort. Vibe coding cuts the effort side of that.
+
+JAMES: [thoughtfully] It's how we build our own products, WattPlan included. Find one gap, build one feature, see if it's useful, then add what fits around it. From the outside it can look haphazard.
+
+HANNAH: The research is kinder than that. Saras Sarasvathy studied twenty-seven expert entrepreneurs, who'd built companies worth hundreds of millions or more. Sixty-five per cent of them used what she called effectual logic. They started from what they knew and risked only what they could afford to lose, rather than planning first and executing second.
+
+JAMES: So what stops it being a mess? "Build whatever feels right" isn't a method.
+
+HANNAH: A loop and a time budget. The loop is find one gap, build one feature, watch who comes back, keep what feeds the core. The time budget comes from Basecamp's Shape Up method, which calls it an appetite. You decide how many weeks an idea is worth before you start, then cut scope to fit. And you write the test first, something like, this works if ten people use it twice in a fortnight.
+
+JAMES: [thoughtfully] Which brings us to the part people miss. At some point this stops working.
+
+HANNAH: Once people rely on the product. There are four signs. People come back without a prompt. A change could break something they depend on. The next step has several good options instead of one obvious one. Or someone else, a client or an investor, needs to see your reasoning.
+
+JAMES: Our view is that the second one's the trigger. The first time a change could break something people depend on, a wrong guess stops costing you a few days and starts costing you users.
+
+HANNAH: Dave Snowden's Cynefin framework fits this. In what it calls the complex domain, you only see cause and effect in hindsight, so you probe, sense, then respond. A product with no users sits there, and building a feature is the probe. Once you have users, most decisions move into the complicated domain, where someone with the right evidence can work things out in advance.
+
+JAMES: [dryly] The slower stage. What does it look like in practice?
+
+HANNAH: Marty Cagan at the Silicon Valley Product Group lists four risks in any product. Two matter here. Feasibility, can you build it, and value, will people use it. Vibe coding shrinks the first. It does nothing for the second, and Cagan tells teams to tackle that one early.
+
+JAMES: So you test demand before you build. How?
+
+HANNAH: Another loop. Write down the result that would change your mind. Screen the options on a synthetic panel, which is a set of AI agents, each built to behave like someone in your market. Interview real users. Then build what survives.
+
+JAMES: [thoughtfully] That screening job is why we built the Rider Panel. When we launched it in November, a new smart trainer sold to twenty-six agents with independent reviews and three without.
+
+HANNAH: A twenty twenty-four study in Political Analysis found synthetic survey answers from ChatGPT matched the averages of a real survey closely but varied less than real answers did. So use a panel to narrow and rank, then check the size of any difference with real people.
+
+JAMES: Then the interviews.
+
+HANNAH: Rob Fitzpatrick's The Mom Test is written for founders who need the truth about an idea when everyone's lying to them. His fix is to ask about specifics in the past, not opinions about the future. "When did this last happen to you?" beats "Would you use this?"
+
+JAMES: Where do people get the timing wrong?
+
+HANNAH: Both ways. Some keep adding features on instinct long after people rely on the product. Others interview before there's anything to react to. And some treat the AI as the customer. It can tell you how long a feature takes, but it's never had the problem.
+
+JAMES: Right. Get AI on this. Before you build a feature, get your AI to set the time budget and the test with you.
+
+HANNAH: Describe the feature and what your product already does. Ask how hard it is to build, what it adds to the core and what result in two weeks would show it's working. You get an appetite and a test you can't quietly move later.
+
+JAMES: Second job, once you're in the evidence stage. Get your AI to argue against the feature.
+
+HANNAH: Give it the feature and who relies on the product today. Ask for the case against shipping, and who loses if you do. You get the argument you didn't bring.
+
+JAMES: And the third job.
+
+HANNAH: Give it the problem you think you're solving and ask for five questions about the last time someone had it, none about your idea. The prompts are in the show notes.
+
+JAMES: What don't we know?
+
+HANNAH: Where exactly the line sits. The four signs are judgement calls. And the synthetic panel research looked at survey answers, so how well a panel predicts your own users is something you only learn by checking it against them.
+
+JAMES: [thoughtfully] So the takeaway. Build to learn while nobody depends on you, test before you build once they do, and keep your instinct for choosing what to test. The full article, with a diagram of both loops, is on manual-focus dot co dot uk.
+
+JAMES: If you'd like the next episode to find you, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want help testing a product or a launch before you build it, you can book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Ship small, then ask better questions.

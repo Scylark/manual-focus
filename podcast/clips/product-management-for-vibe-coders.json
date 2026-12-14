@@ -1,0 +1,35 @@
+{
+  "slug": "product-management-for-vibe-coders",
+  "title": "Product management for vibe coders, from instinct to evidence",
+  "url": "https://manual-focus.co.uk/blog/product-management-for-vibe-coders/",
+  "clips": [
+    {
+      "from": "25.2",
+      "to": "30.2",
+      "why": "It opens on the job itself and names three things to hand to AI, each with what to give it and what comes back, ending on the show-notes line.",
+      "hook": "Before you build a feature, get your AI to set a time budget and a two-week test.",
+      "youtube": {
+        "title": "Three product jobs to hand to AI before you build",
+        "description": "James and Hannah name the jobs a solo builder can hand to AI before building a feature. The first sets a time budget and a test you can check in two weeks. The other two argue against the feature and write interview questions about what people did last time.\n\nFull episode and article: https://manual-focus.co.uk/blog/product-management-for-vibe-coders/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Before you build a feature, get your AI to set a time budget and a two-week test.\n\nDescribe the feature and what your product already does. Ask how hard it is to build and what it adds to the core. Then ask what result in two weeks would show it's working. You get a budget to build within and a test you can't quietly move later.\n\nOnce people rely on the product the jobs change. Get your AI to argue against the feature and say who loses if you ship it. Then have it write interview questions about the last time someone had the problem, with none about your idea.\n\nIt's for anyone building a product with AI, marketing teams included. The prompts are in the show notes. The podcast voices are AI-generated. Mine is a clone of my own voice.\n\nFull episode and article at https://manual-focus.co.uk/blog/product-management-for-vibe-coders/",
+      "x": "Before you build a feature, get your AI to set a time budget and a test you can check in two weeks. Once people rely on the product, get it to argue against the feature instead. The podcast voices are AI-generated.",
+      "words": 147,
+      "text": "Get AI on this. Before you build a feature, get your AI to set the time budget and the test with you. Describe the feature and what your product already does. Ask how hard it is to build, what it adds to the core and what result in two weeks would show it's working. You get an appetite and a test you can't quietly move later. Second job, once you're in the evidence stage. Get your AI to argue against the feature. Give it the feature and who relies on the product today. Ask for the case against shipping, and who loses if you do. You get the argument you didn't bring. And the third job. Give it the problem you think you're solving and ask for five questions about the last time someone had it, none about your idea. The prompts are in the show notes."
+    },
+    {
+      "from": "17.1",
+      "to": "20.2",
+      "why": "It starts from a plain question about testing demand and ends on a clear rule for using a synthetic panel, with the research caveat in the clip itself.",
+      "hook": "Before you build a feature, get your AI to set a time budget and a two-week test.",
+      "youtube": {
+        "title": "Test demand with a synthetic panel, then real users",
+        "description": "Once people rely on your product, each idea needs testing before anyone builds it. Hannah sets out where a synthetic panel of AI agents helps. A 2024 study explains why real people still check the size of any difference.\n\nFull episode and article: https://manual-focus.co.uk/blog/product-management-for-vibe-coders/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Before you build a feature, get your AI to set a time budget and a two-week test.\n\nThat works while nobody relies on your product. Once people do, a wrong guess costs you users, so each idea needs testing before anyone builds it.\n\nIn this clip Hannah sets out the loop. You write down the result that would change your mind before screening the options on a synthetic panel. Real interviews come next. Only what survives gets built.\n\nA 2024 study in Political Analysis found synthetic answers matched the averages of a real survey but varied less than real answers did. So a panel is for narrowing the options, with real people checking the size of any difference.\n\nThe podcast voices are AI-generated. Mine is a clone of my own voice.\n\nFull episode and article at https://manual-focus.co.uk/blog/product-management-for-vibe-coders/",
+      "x": "Once people rely on your product, test each idea before you build it. A synthetic panel narrows the options. Real users tell you how big the difference is. The podcast voices are AI-generated.",
+      "words": 125,
+      "text": "So you test demand before you build. How? Another loop. Write down the result that would change your mind. Screen the options on a synthetic panel, which is a set of AI agents, each built to behave like someone in your market. Interview real users. Then build what survives. That screening job is why we built the Rider Panel. When we launched it in November, a new smart trainer sold to twenty-six agents with independent reviews and three without. A twenty twenty-four study in Political Analysis found synthetic survey answers from ChatGPT matched the averages of a real survey closely but varied less than real answers did. So use a panel to narrow and rank, then check the size of any difference with real people."
+    }
+  ]
+}
