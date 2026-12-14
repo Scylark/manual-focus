@@ -539,3 +539,197 @@
   .post-content .dg-wheel.tw-on .tw-panel.is-active { animation: none; }
   .post-content .dg-wheel.tw-on .tw-seg { transition: none; }
 }
+
+/* 15. Two stages of building with AI (product management for vibe coders).
+   Two stage cards with a checkpoint between them. Each card's four steps sit
+   in a two-by-two loop with arrows in the gaps, so the cycle reads at a
+   glance. Stage 1 takes the first accent, stage 2 the last, the checkpoint
+   the middle one. The prompt box is a terminal line in both themes. */
+.post-content .dg-modes { display: grid; gap: 1.9rem; }
+.post-content .dg-mode {
+  --dg-m: var(--dg-a);
+  --dg-m-tint: var(--dg-a-tint);
+  --dg-m-ink: #fff;
+  display: grid;
+  gap: 1.1rem;
+  padding: clamp(0.9rem, 2.5vw, 1.3rem);
+  border: 1px solid var(--color-line);
+  border-top: 4px solid var(--dg-m);
+  border-radius: 12px;
+  background: var(--color-surface);
+}
+.post-content .dg-mode-test { --dg-m: var(--dg-c); --dg-m-tint: var(--dg-c-tint); --dg-m-ink: #0A0A0B; }
+.post-content .dg-mode-top { display: grid; gap: 0.45rem; justify-items: start; }
+.post-content .dg-mode-tag {
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: var(--dg-m);
+  color: var(--dg-m-ink);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.post-content .dg-mode-name {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 5vw, 2.3rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+/* The loop. Steps run clockwise: 1 top left, 2 top right, 3 bottom right,
+   4 bottom left, with an arrow in each gap and a repeat mark in the middle. */
+.post-content .dg-cycle-wrap { position: relative; }
+.post-content .dg .dg-cycle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-rows: 1fr;
+  gap: 1.7rem 1.7rem;
+}
+.post-content .dg .dg-cycle > li {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 0.35rem;
+  padding: 0.7rem 0.75rem 0.8rem;
+  border-radius: 10px;
+  background: var(--dg-m-tint);
+  font-size: 0.84rem;
+  line-height: 1.3;
+  color: var(--color-text);
+}
+.post-content .dg .dg-cycle > li:nth-child(3) { grid-column: 2; grid-row: 2; }
+.post-content .dg .dg-cycle > li:nth-child(4) { grid-column: 1; grid-row: 2; }
+.post-content .dg-cyc-n {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: var(--dg-m);
+  color: var(--dg-m-ink);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  line-height: 1;
+}
+.post-content .dg-cyc-step {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1.02;
+  text-transform: uppercase;
+}
+.post-content .dg-cyc-how { display: block; color: var(--color-text); opacity: 0.8; }
+.post-content .dg .dg-cycle > li::after {
+  position: absolute;
+  color: var(--dg-m);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.post-content .dg .dg-cycle > li:nth-child(1)::after { content: '→'; right: -1.35rem; top: 50%; transform: translateY(-50%); }
+.post-content .dg .dg-cycle > li:nth-child(2)::after { content: '↓'; bottom: -1.45rem; left: 50%; transform: translateX(-50%); }
+.post-content .dg .dg-cycle > li:nth-child(3)::after { content: '←'; left: -1.35rem; top: 50%; transform: translateY(-50%); }
+.post-content .dg .dg-cycle > li:nth-child(4)::after { content: '↑'; top: -1.45rem; left: 50%; transform: translateX(-50%); }
+.post-content .dg-cycle-mark {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--color-surface);
+  border: 2px solid var(--dg-m);
+  color: var(--color-text);
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+/* Beside the loop, the prompt and the two facts that change between stages. */
+.post-content .dg-mode-side { display: grid; gap: 0.6rem; align-content: start; }
+.post-content .dg-prompt {
+  padding: 0.75rem 0.85rem 0.85rem;
+  border-radius: 10px;
+  background: #0A0A0B;
+  border: 1px solid rgba(242, 237, 230, 0.12);
+  color: #F2EDE6;
+}
+.post-content .dg-prompt .dg-label { color: #A8A29A; margin-bottom: 0.4rem; }
+.post-content .dg-prompt-line { display: block; font-family: var(--font-mono); font-size: 0.8rem; line-height: 1.5; }
+.post-content .dg-prompt-line::before { content: '› '; color: var(--dg-m); font-weight: 700; }
+.post-content .dg-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+.post-content .dg-fact {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--color-text);
+}
+.post-content .dg-fact .dg-label { font-weight: 500; margin-bottom: 0.2rem; }
+
+/* The checkpoint between the stages, with arrows in and out. */
+.post-content .dg-gate {
+  position: relative;
+  padding: 0.9rem 1rem 1rem;
+  border: 2px dashed var(--dg-b);
+  border-radius: 12px;
+  background: var(--dg-b-tint);
+}
+.post-content .dg-gate::before,
+.post-content .dg-gate::after {
+  content: '↓';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--color-text-muted);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.post-content .dg-gate::before { top: -1.6rem; }
+.post-content .dg-gate::after { bottom: -1.6rem; }
+.post-content .dg-gate > .dg-label { color: var(--color-text); margin-bottom: 0.6rem; }
+.post-content .dg .dg-gate-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0.55rem 1rem; }
+.post-content .dg .dg-gate-list > li {
+  position: relative;
+  padding-left: 1.55rem;
+  font-size: 0.86rem;
+  line-height: 1.3;
+  color: var(--color-text);
+}
+.post-content .dg .dg-gate-list > li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 4px;
+  background: var(--dg-b);
+  color: #0A0A0B;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+@media (min-width: 720px) {
+  .post-content .dg-mode { grid-template-columns: 1.3fr 1fr; column-gap: 1.6rem; align-items: start; }
+  .post-content .dg-mode-top { grid-column: 1 / -1; grid-template-columns: auto 1fr; align-items: center; column-gap: 0.9rem; }
+  .post-content .dg .dg-gate-list { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 400px) {
+  .post-content .dg .dg-cycle { gap: 1.55rem 1.45rem; }
+  .post-content .dg .dg-cycle > li { padding: 0.6rem 0.6rem 0.7rem; font-size: 0.8rem; }
+  .post-content .dg-cyc-step { font-size: 0.98rem; }
+  .post-content .dg .dg-cycle > li:nth-child(1)::after { right: -1.2rem; }
+  .post-content .dg .dg-cycle > li:nth-child(3)::after { left: -1.2rem; }
+}
