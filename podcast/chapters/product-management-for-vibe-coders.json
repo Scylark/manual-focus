@@ -1,0 +1,43 @@
+{
+  "version": "1.2.0",
+  "title": "Product management for vibe coders, from instinct to evidence",
+  "podcastName": "Manual Focus",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 32.2,
+      "title": "What vibe coding is"
+    },
+    {
+      "startTime": 54.6,
+      "title": "Why build before you plan"
+    },
+    {
+      "startTime": 110.1,
+      "title": "The build-to-learn loop"
+    },
+    {
+      "startTime": 145.7,
+      "title": "When to switch stages"
+    },
+    {
+      "startTime": 209.1,
+      "title": "The evidence stage"
+    },
+    {
+      "startTime": 305.2,
+      "title": "Where people go wrong"
+    },
+    {
+      "startTime": 326.1,
+      "title": "Get AI on this"
+    },
+    {
+      "startTime": 378.3,
+      "title": "What we don't know, and the takeaway"
+    }
+  ]
+}

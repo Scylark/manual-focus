@@ -2086,5 +2086,13 @@
     "score": null,
     "decision": "published-on-demand",
     "slug": "gpt-6-3-astra-marketing-teams"
+  },
+  {
+    "run_date": "2026-12-14",
+    "story": "On-demand article on product management for vibe coders, building to learn before users rely on a product and testing before building after (MVP, effectuation, Shape Up, Cynefin, synthetic panels, The Mom Test)",
+    "primary_source": "http://www.startuplessonslearned.com/2009/08/minimum-viable-product-guide.html",
+    "score": null,
+    "decision": "published-on-demand",
+    "slug": "product-management-for-vibe-coders"
   }
 ]
