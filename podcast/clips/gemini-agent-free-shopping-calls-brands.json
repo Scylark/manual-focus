@@ -1,0 +1,35 @@
+{
+  "slug": "gemini-agent-free-shopping-calls-brands",
+  "title": "What Google's free Gemini agent means for ecommerce brands",
+  "url": "https://manual-focus.co.uk/blog/gemini-agent-free-shopping-calls-brands/",
+  "clips": [
+    {
+      "from": "11.3",
+      "to": "14.1",
+      "why": "It opens on a plain statement of the risk, then both voices show how a flash sale, a wrong feed price or a leaked code becomes orders the brand can't trace.",
+      "hook": "An agent that buys the moment your promotion goes live turns every flash sale into a trigger.",
+      "youtube": {
+        "title": "Google's Gemini agent buys when your promotion goes live",
+        "description": "Google's new Gemini agent can watch a product for a deal and, once the shopper approves, buy it the moment a promotion appears. Hannah and I talk through what that means for flash sales, wrong prices in your feed and leaked promo codes. Google hasn't mentioned merchant reporting, so you may not be able to tell those orders apart.\n\nFull episode and article: https://manual-focus.co.uk/blog/gemini-agent-free-shopping-calls-brands/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "An agent that buys the moment your promotion goes live turns every flash sale into a trigger.\n\nGoogle has launched its free Gemini agent. A shopper can ask it to watch a product for a deal and, once approved, it buys as soon as a promotion appears. In this clip Hannah and I talk through what that means for a flash sale, a wrong price in the feed or a leaked promo code.\n\nOur view is that promotions now need the same sign-off as prices. Google Pay checkout is US only for now, and the UK isn't in the launch.\n\nHand AI your Merchant Center promotions export and the product pages they cover, and it flags each mismatch in price, dates or wording by market.\n\nThe podcast voices are AI-generated. Full episode and article at manual-focus.co.uk/blog/gemini-agent-free-shopping-calls-brands/",
+      "x": "Google's new Gemini agent can watch a product for a deal and buy as soon as your promotion goes live. Our view is that promotions now need the same sign-off as prices. The podcast voices are AI-generated.",
+      "words": 119,
+      "text": "An agent sitting on a product, waiting for a price drop. Right. Google says the shopper approves the purchase with a voice command or one tap, and The Next Web reported US users can set a budget. But once it's approved, the agent acts on the first price it sees. So a flash sale, a feed with the wrong price, or a promo code that's leaked onto a coupon site turns into orders while it's live. And the paid search team might never see a click, because the shopper did their searching weeks earlier and handed it over. Yes, and Google hasn't mentioned any merchant reporting on what the agent buys, so you may not tell those orders apart."
+    },
+    {
+      "from": "23.2",
+      "to": "26.2",
+      "why": "A self-contained Get AI on this exchange where James names each job and Hannah says what to give the AI and what comes back, ending on a person signing it off.",
+      "hook": "Give AI your promotions export and product page list, and it returns a table of every mismatch.",
+      "youtube": {
+        "title": "Get AI to audit your promotions and draft a phone script",
+        "description": "Two jobs to hand to AI now Google's Gemini agent can shop and phone businesses for customers. One checks every promotion against your product pages, and the other drafts a one-page phone script for staff who may be talking to an agent. A person still signs it off.\n\nFull episode and article: https://manual-focus.co.uk/blog/gemini-agent-free-shopping-calls-brands/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Give AI your promotions export and product page list, and it returns a table of every mismatch.\n\nGoogle's free Gemini agent can now watch a product for a deal, buy when a promotion appears and phone businesses for quotes and bookings. It's rolling out in the US, Canada, Australia and South Korea, and the UK isn't included yet.\n\nIn this clip Hannah and I go through two jobs to hand to AI if you sell into those markets, or to get ready if you don't.\n\nThe first is that promotions audit. The second is a phone script. Give AI your price list, booking rules and current call guidance, and it drafts one page for staff, including what to say when they can't tell a person from an agent. A person signs it off.\n\nThe podcast voices are AI-generated. Full episode and article at manual-focus.co.uk/blog/gemini-agent-free-shopping-calls-brands/",
+      "x": "Two jobs to hand to AI now Google's Gemini agent shops and phones businesses for customers. Audit every promotion against your product pages, and draft a one-page phone script for staff who might be talking to an agent. The podcast voices are AI-generated.",
+      "words": 127,
+      "text": "The first job is the promotions audit. Every live and scheduled promotion for the US, Canada and Australia, checked against what the site actually shows. Give your AI the promotions export from Merchant Center and a list of the product pages, and it hands back a table of every mismatch in price, dates or wording, flagged by market. Second, Get AI on this for the phone script. A short answer on price, stock and booking for stores and service desks in the four calling markets. Give it your price list, your booking rules and your current call guidance, and it drafts a one-page script, with a line for staff on what to say when they can't tell a person from an agent. A person signs it off."
+    }
+  ]
+}
