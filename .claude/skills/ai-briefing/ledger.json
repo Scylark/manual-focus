@@ -2096,6 +2096,54 @@
     "slug": "product-management-for-vibe-coders"
   },
   {
+    "run_date": "2026-12-16",
+    "story": "Google launches the free Gemini agent (14 December 2026) in the US, Canada, Australia and South Korea, with deal watching and Google Pay checkout (US), business calls (US, CA, AU, NZ) and UCP checkout coming; UK and EEA excluded, agentic Gemini Live excludes UK and EEA",
+    "primary_source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "score": 8,
+    "decision": "published",
+    "slug": "gemini-agent-free-shopping-calls-brands"
+  },
+  {
+    "run_date": "2026-12-16",
+    "story": "OpenAI launches Skydive (14 December 2026), fast voice and text computer control in the ChatGPT macOS app for Pro users outside the EEA, UK and Switzerland and Business Premium users globally",
+    "primary_source": "https://openai.com/index/meet-skydive/",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-16",
+    "story": "Bing Webmaster Tools opens Temporary AI preferences (15 December 2026) for sites using NoArchive or NoCache, grounding preference to record before 1 March 2027 (Krishna Madhavan on LinkedIn, SER 15 December)",
+    "primary_source": "https://www.linkedin.com/posts/kmadhavan7_aipreferences-transparentpreferences-microsoft-share-7538646824765665280-fx-H/",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-16",
+    "story": "Google Developers Blog sets out Agentic Resource Discovery (ard.json) and AI Catalog for publishing agents, skills and MCP servers (14 December 2026)",
+    "primary_source": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-16",
+    "story": "Google Ads rolls out four AI Max updates, campaign filters, final URL suffix banner, expanded URL auditing, faster text guidelines (Ads Liaison, SER 15 December)",
+    "primary_source": "https://x.com/adsliaison/status/2132884043796553863",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-16",
+    "story": "Insights for Google Search profiles live globally (Robby Stein, SER 15 December)",
+    "primary_source": "https://support.google.com/websearch/answer/19005756",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
     "run_date": "2026-12-17",
     "story": "Google records the December 2026 core update as released on 2 December (dashboard entry 16 December, 14 days late) and pre-announces a January 2027 core update focused on freshness for longer, complex questions",
     "primary_source": "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp",

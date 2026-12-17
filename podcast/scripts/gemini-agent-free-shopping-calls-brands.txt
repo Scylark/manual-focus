@@ -1,0 +1,69 @@
+JAMES: [calmly] Picture a shopper who tells their phone to wait for your trainers to drop in price, and then forgets about it. The phone doesn't forget, and the moment your promotion goes live, it buys. That's what Google switched on this week, and I'm James Vickers, this is Manual Focus, with Hannah, who's read the small print.
+
+HANNAH: Hi James. And the small print matters a lot for a British audience this time, because the UK isn't in it yet.
+
+JAMES: Start with the launch itself. What did Google put out?
+
+HANNAH: On the fourteenth of December Google launched what it calls the new Gemini agent, free, in an Agent tab inside the Gemini app. Going by Google's own announcement, you hand over errands in one long conversation and it works on them in the background.
+
+JAMES: Errands meaning what, in practice?
+
+HANNAH: A morning rundown pulled from your email and calendar. Researching products and prices across the web. Watching any product for a deal and checking out with Google Pay when a promotion appears. And phoning businesses for quotes, stock checks or bookings, then writing up the call in the chat.
+
+JAMES: [dryly] So it does the shopping and the ringing round. Where can people actually use it?
+
+HANNAH: Four countries to start. The US, Canada, Australia and South Korea. Google says more countries follow early next year, without naming them. The Google Pay checkout is US only, and the calling works in the US, Canada, Australia and New Zealand.
+
+JAMES: And Gemini Live, the voice mode, got an upgrade too.
+
+HANNAH: It did, built on a new model called Gemini four Live, rolling out in more than seventy languages. But a footnote excludes the UK and the European Economic Area for now.
+
+JAMES: [thoughtfully] Which is why I'd frame this for anyone listening here as a preview, plus a live issue if you sell into America or Australia. Let's take the bit I'd worry about first. An agent sitting on a product, waiting for a price drop.
+
+HANNAH: Right. Google says the shopper approves the purchase with a voice command or one tap, and The Next Web reported US users can set a budget. But once it's approved, the agent acts on the first price it sees. So a flash sale, a feed with the wrong price, or a promo code that's leaked onto a coupon site turns into orders while it's live.
+
+JAMES: And the paid search team might never see a click, because the shopper did their searching weeks earlier and handed it over.
+
+HANNAH: Yes, and Google hasn't mentioned any merchant reporting on what the agent buys, so you may not tell those orders apart.
+
+JAMES: Our view is that promotions need the same sign-off as the price now. If an agent buys the second a discount appears, the promotion data in Merchant Center, Google's product feed tool, is effectively a public trigger.
+
+HANNAH: And this joins up with what we covered a month ago with ChatGPT Wallet, on the thirteenth of November. That was OpenAI's agents paying on a merchant's own checkout, and the job then was letting the agent past your firewalls. Google's version brings its own checkout route.
+
+JAMES: That's the Universal Commerce Protocol.
+
+HANNAH: Yes, UCP for short. It's the open standard Google uses for purchases inside AI Mode and the Gemini app. Google's developer page says merchants can use their existing Merchant Center feeds, they stay the merchant of record, and there's a waitlist. Google says checkout on eligible products will move onto it soon, but there's no date.
+
+JAMES: What about brands that aren't competing on price?
+
+HANNAH: An agent comparing prices across the web needs a reason to pick you other than the number. At the start of October we covered Lightspeed's study, which found assistants picked national chains over smaller rivals up to ninety-four per cent of the time. An agent that shops on its own will tend to favour whoever publishes the clearest price and stock data.
+
+JAMES: [thoughtfully] And then the phone calls. If you run stores or a service business in Australia, the person ringing for a quote might be Google.
+
+HANNAH: And Google hasn't said whether the call announces itself as AI. So staff may not know who they're talking to, and their answer gets summarised next to a competitor's.
+
+JAMES: So, Get AI on this. The first job is the promotions audit. Every live and scheduled promotion for the US, Canada and Australia, checked against what the site actually shows.
+
+HANNAH: Give your AI the promotions export from Merchant Center and a list of the product pages, and it hands back a table of every mismatch in price, dates or wording, flagged by market.
+
+JAMES: Second, Get AI on this for the phone script. A short answer on price, stock and booking for stores and service desks in the four calling markets.
+
+HANNAH: Give it your price list, your booking rules and your current call guidance, and it drafts a one-page script, with a line for staff on what to say when they can't tell a person from an agent. A person signs it off.
+
+JAMES: And third, a monthly check on whether the agent has reached the UK.
+
+HANNAH: Set it as a monthly routine with an AI that can browse. It reads Google's announcements and help pages and reports which countries are listed, so nobody has to remember. The prompts are in the show notes.
+
+JAMES: So what don't we know?
+
+HANNAH: Quite a lot. No date for UCP checkout, and no list of eligible merchants. No word on which countries come next, or why the UK and Europe miss the Gemini Live upgrade. Calling lists New Zealand, where the agent itself hasn't launched. And Google hasn't published how its agent's browser identifies itself, so you can't yet separate agent visits from human ones.
+
+JAMES: And ads?
+
+HANNAH: The Next Web reported it's ad-free for now, with a paid tier planned for heavy users. Google hasn't said what happens to ads after that.
+
+JAMES: [calmly] So the takeaway. If you sell into the US, Canada or Australia, check your promotions and your phone answers this month, and if you sell only in the UK, use the next few months to get ready before it lands. The full article, with a market-by-market table, is on manual-focus dot co dot uk.
+
+JAMES: If you'd like the next one to arrive without hunting for it, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want help getting product data and checkout ready for shopping agents, book a free working session with us at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Check the promo before the agent does.
