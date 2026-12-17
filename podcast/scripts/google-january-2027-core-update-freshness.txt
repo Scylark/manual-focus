@@ -1,0 +1,71 @@
+JAMES: Two Google core updates, back to back, and one of them started a fortnight before Google mentioned it. If you run SEO or content, your Christmas just got a little busier. I'm James Vickers, this is Manual Focus, and Hannah's with me to sort out what Google said and when.
+
+HANNAH: Hi James. Two entries on one dashboard, six hours apart.
+
+JAMES: Start with the first one.
+
+HANNAH: On the sixteenth of December, Google's Search Status Dashboard, the page where it logs ranking updates, said it had released the December core update on the second of December. So the start went on record fourteen days late. It also says the rollout can take up to three weeks, which takes it to about the twenty-third.
+
+JAMES: [dryly] When we covered the December pre-announcement in late November, a Google spokesperson told Search Engine Roundtable that Google would announce the day it started rolling out.
+
+HANNAH: And Google's own Stay informed page still says it publishes rollout start dates on the dashboard. This time the pre-announcement came on time and the start date came two weeks late. Barry Schwartz at Search Engine Roundtable pointed out nobody had been told.
+
+JAMES: And the second entry?
+
+HANNAH: The January twenty twenty-seven core update, pre-announced the same afternoon. Google says it focuses on how its systems evaluate content, "including freshness", especially when people ask longer, more complex questions. Every location and language. Scheduled for January, with no date.
+
+JAMES: [thoughtfully] So does the late notice matter, or is it just irritating?
+
+HANNAH: It matters for measurement. Google's guidance says wait at least a full week after an update finishes, then compare that week with the week before the rollout started. If you took the second of December as a normal week, your baseline is wrong. The right one is the seven days before it, and that runs into the end of Black Friday week.
+
+JAMES: Which is the worst possible week to call normal.
+
+HANNAH: Quite. And the calendar's tight. If December runs its full three weeks, the earliest clean read Google's method allows is around the thirtieth, and January could start days later.
+
+JAMES: So any site that moved this month gets a short window, over Christmas, to work out why. Let's talk about freshness. What does Google mean by it?
+
+HANNAH: It hasn't defined it for this update, so we went to what it's already published. Its page on AI features says the index holds signals about topicality and freshness, and that AI Overviews and AI Mode sit on the same core ranking systems as the blue links. The same page asks site owners to avoid changing a page's date unless the content has substantially changed.
+
+JAMES: Which is aimed squarely at the team that bulk-updates the date on every blog post each January.
+
+HANNAH: In writing, yes. And because Google describes one ranking system feeding both, an update about longer questions will probably move the links and the pages AI features pull in through query fan-out, that's when the AI runs extra searches behind the scenes to answer each part of a question.
+
+JAMES: So which pages are exposed?
+
+HANNAH: The long guides, comparisons and how-to pages that answer multi-part questions and haven't had a proper update in a year or more.
+
+JAMES: Our view is that January rewards the teams who change the substance of their most important answer pages this month. New facts, current prices, dated sources. And nobody gets punished for leaving an accurate page alone.
+
+HANNAH: There's a measurement wrinkle on top. AccuRanker reports that from the sixteenth, Google asks signed-out searchers to sign in before it'll show page four or beyond. Positions one to thirty still load.
+
+JAMES: And rank trackers are signed out.
+
+HANNAH: Right. AccuRanker is carrying positions thirty-one to a hundred over from its last full fetch, so that data gets older every day. Search Engine Roundtable reported Semrush paused its Organic Research updates. Google hasn't commented.
+
+JAMES: [dryly] And positions thirty-one to sixty are exactly the pages a freshness update might lift onto page one.
+
+HANNAH: The band you can no longer see. Search Console is Google's own impression data, so its average position becomes the record to trust. We covered how to read the AI side in Search Console earlier this month.
+
+JAMES: So, get AI on this. What do you hand over?
+
+HANNAH: First, the baseline. Give it your Search Console export for the twenty-fifth of November to the first of December, grouped by page type, and ask it to flag the Black Friday pages so they don't skew the comparison. It hands back a clean before picture.
+
+JAMES: Second, finding the pages that need work.
+
+HANNAH: Give it the queries of eight words or more from Search Console, with the pages that rank for them and when each page last changed in substance. It hands you a list, sorted by how stale the answer is. A person still decides which twenty to rewrite, and a person checks every new fact.
+
+JAMES: And a third, for the date problem.
+
+HANNAH: Get it to compare each page's visible date with what actually changed, using your CMS history, and list the pages where the date moved and the content didn't. Set that as a monthly routine.
+
+JAMES: The prompts are in the show notes. Hannah, what don't we know?
+
+HANNAH: Why the December start went on record two weeks late, and whether January's start will be posted on the day. Google hasn't defined freshness here, or said how much weight it carries, or which questions count as longer and more complex.
+
+JAMES: And the sign-in wall?
+
+HANNAH: Nobody outside Google knows whether the page four sign-in wall is a test or permanent. Schwartz's guess is scrapers, and it's only a guess. And Google warns it can take several months for its systems to confirm an improvement, so a page you fix in December might not move in January.
+
+JAMES: So the takeaway. Reset your December baseline to the week before the second, make your important answer pages genuinely current before January, and leave the dates alone unless the words change. The full article is on manual-focus dot co dot uk. If you'd like the next episode to arrive on its own, follow us in Apple Podcasts, Spotify or wherever you listen. And if you'd rather plan the January work with us, there's a free working session you can book on the site. Thanks, Hannah.
+
+HANNAH: Thanks, James. Enjoy the quiet bit of Christmas, if there is one.
