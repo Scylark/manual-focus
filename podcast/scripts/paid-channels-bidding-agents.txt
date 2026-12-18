@@ -1,0 +1,75 @@
+JAMES: In most paid auctions now, a person doesn't set the bid. A platform's agent does, facing other agents, and that changes what a paid team is for. We made that argument in April, in the third piece of our series on how AI changes each channel, and updated it in November. I'm James Vickers, this is Manual Focus, and Hannah's with me.
+
+HANNAH: Hi James. The piece's claim is that machines make most paid media decisions on both sides of the auction now. The people in the loop set the constraints more than they make the calls.
+
+JAMES: Start with the machines. What are we talking about?
+
+HANNAH: Three systems, from the platforms' own help pages. Google's Smart Bidding uses Google AI to optimise for conversions or conversion value in every auction, which Google calls auction-time bidding. Performance Max is a goal-based campaign type that reaches all Google Ads inventory, from Search to YouTube, from one campaign. And Meta's Advantage plus applies AI to targeting and budget across Facebook and Instagram.
+
+JAMES: [dryly] So you hand over creative and a goal, and it decides where the money goes.
+
+HANNAH: Which is why the piece calls them agents. They test constantly.
+
+JAMES: So what do they reward?
+
+HANNAH: Creative volume first. The agent needs more variants, more often, and static rotations stall because it can only iterate on what it's given. Then signal density, meaning conversion events and first-party data. Brands with clean data pipes outbid brands with the same budget and worse signal.
+
+JAMES: And the landing page, which is where the owned channels piece comes back in.
+
+HANNAH: Right. Smart Bidding bids on the probability that a click converts, so a great ad with a poor landing page is worse than a good ad with a strong one. Google also rates landing page experience, how relevant and useful your page is to people who click, as one of three parts of Quality Score.
+
+JAMES: [thoughtfully] So what happens to the old way of running paid?
+
+HANNAH: The manual playbook, fixed audiences and fixed creative reviewed weekly, is losing ground. The agents can't optimise against creative that doesn't change, and the platforms can test more variants than a human team can make alone.
+
+JAMES: Our view is that brands making creative with AI at platform tempo are pulling ahead of brands still paying agencies for a static quarter's worth of assets. And newer surfaces keep arriving.
+
+HANNAH: Like ChatGPT ads. When we covered the first returns study in early November, a paid ChatGPT visit in US traffic made sixty-four per cent less revenue than a paid Google Search visit.
+
+JAMES: So where should a paid team spend its time?
+
+HANNAH: The piece names four places. Creative volume at brand quality, feed and signal hygiene, outcome design, and what it calls the negative space.
+
+JAMES: Creative first, because it's the hard part. AI can make a hundred variants, and most break the brand or break taste.
+
+HANNAH: So the win is a pipeline that makes a hundred variants above the floor of brand quality you'll accept. That takes a workflow, not a tool. Our April piece on improving content production with AI starts with the brand-voice prompt, which carries the most weight.
+
+JAMES: And hygiene?
+
+HANNAH: Check your product feed and your event taxonomy, the list of conversion events you track. The agents are only as good as the inputs, and most brands haven't invested in those for years.
+
+JAMES: Outcome design is the one I'd put in front of a marketing director, because it isn't a media-buying call at all.
+
+HANNAH: It's deciding what the agent is allowed to optimise for, from a click down to lifetime value. Google's value-based bidding guidance lets you choose the value it maximises, such as sales revenue or profit margin. Bid on revenue and the agent can chase high-revenue products that earn little.
+
+JAMES: And the piece has a ladder for it. No reliable conversions, fix tracking before Smart Bidding. Conversions without values, maximise conversions or a target cost per acquisition. Revenue per conversion, maximise conversion value or a target return on ad spend. Margin or lifetime value, value-based bidding on that.
+
+HANNAH: The rule underneath is to give it the deepest outcome you can measure reliably.
+
+JAMES: [dryly] And the negative space is where the senior judgement sits.
+
+HANNAH: It's what the agent can't see, like competitor moves and one channel cannibalising another. The senior call is "don't let the bidding agent buy you out of your own brand search", or don't let it drift the brand for a two per cent lift in last-click return on ad spend.
+
+JAMES: So, get AI on this. First, the inputs.
+
+HANNAH: Give it your product feed export and your list of conversion actions, and it hands back the gaps: products with missing or inconsistent fields, events that are duplicated, and conversions with no value attached. Someone who knows the tracking confirms each fix.
+
+JAMES: Second, the goal.
+
+HANNAH: Give it each campaign's bid strategy and what your tracking actually records, and it places every campaign on that ladder and flags the ones bidding on a deeper outcome than the data supports, or a shallower one than it could. Changing the goal stays a human decision.
+
+JAMES: And third, the brand search question.
+
+HANNAH: Give it your paid brand-term spend and clicks alongside your organic brand clicks from Search Console, and it flags the weeks where paid brand spend rose while organic brand clicks fell, for a person to look at. Set it as a weekly routine, so the check doesn't rely on anyone remembering.
+
+JAMES: The prompts are in the show notes. Hannah, what doesn't the piece settle?
+
+HANNAH: It doesn't put numbers on how much creative volume or cleaner signal is worth. Google has also been relabelling some Smart Bidding strategies since June, without changing how they bid, so the names in your account may have changed.
+
+JAMES: And our view that the agency model, a percentage of spend for a buyer making manual bid changes, is dying is just that, a view. If you're buying creative tools to replace it, run a four-week pilot first, as we said in May.
+
+HANNAH: Because most don't survive contact with a real team.
+
+JAMES: So the takeaway. The brands that win paid won't necessarily spend more. They'll have better inputs and senior judgement about what to optimise for. The full article is on manual-focus dot co dot uk. If you'd like the next one to arrive by itself, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want help setting the goals your bidding agents work towards, there's a free working session you can book at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Feed the agent well.

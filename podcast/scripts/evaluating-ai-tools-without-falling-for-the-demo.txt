@@ -1,0 +1,75 @@
+JAMES: Every AI tool demo goes well. The output's sharp, the interface is clean, and someone in the room is already asking about seats. This episode is about the six weeks after that, from a piece we first published in May and updated in November on how to judge a tool before you buy it. I'm James Vickers, this is Manual Focus, and Hannah's with me.
+
+HANNAH: Hi James. And the article's starting point is blunt: the product is whatever your team is still using six weeks after onboarding. That's rarely what the demo showed.
+
+JAMES: So what goes on the scorecard?
+
+HANNAH: Five tests, each with a question and a red flag. Integration, model dependence, documentation, a power user, and a four-week pilot.
+
+JAMES: Start with integration, because I suspect that's where most of them die.
+
+HANNAH: It's the first filter. The output's always impressive, because the model underneath is smart. What decides whether a tool lasts is where its inputs come from and where its outputs go. Does it pull from where your content already lives, or do you paste it in? Does the output land where the team works, or in a separate dashboard? Does it remember context between sessions?
+
+JAMES: [dryly] And if the answer's copy and paste, both ways?
+
+HANNAH: The article calls those dead on arrival. Your team uses them for a week and stops.
+
+JAMES: Model dependence. Explain what a wrapper is for anyone who hasn't met the term.
+
+HANNAH: A wrapper is a tool built on another company's model, one from OpenAI or Anthropic, say. The vendor supplies the interface and the workflow on top. When a new model comes out, a good wrapper keeps up and a bad one falls behind.
+
+JAMES: And the old model doesn't hang around while they decide.
+
+HANNAH: No. Anthropic's model deprecations page promises at least sixty days' notice before it retires a publicly released model. It told developers on the fourteenth of April this year that Claude Sonnet four and Claude Opus four would retire, and they did, on the fifteenth of June. OpenAI keeps a deprecations page with shutdown dates for its own models too.
+
+JAMES: So if the tool you've bought sits on one of those, the vendor's got about two months to move.
+
+HANNAH: That's the window. So the article's question for the vendor is, when the next major model ships, what's your timeline to adopt it? Vendors with a real engineering team have a clear answer. The rest dodge. And ask which model it runs on today, and when that one's due to retire.
+
+JAMES: To be fair to wrappers, they're not all bad.
+
+HANNAH: The article says so. The right wrapper can be better than using the model directly. You just need to know what you're buying.
+
+JAMES: Documentation next.
+
+HANNAH: A lot of AI workflows get set up by one early adopter with the patience to wire it all together. The test is what's left when that person leaves. A documented workflow the next person can pick up, or a tangle of prompts nobody else understands.
+
+JAMES: [thoughtfully] Which links back to what we wrote in March about the hidden cost of AI adoption. That piece argued adoption sticks when one person owns it with real time to do it. This is the other half: own it, and write it down.
+
+HANNAH: And before you adopt, ask who owns the documentation and when it was last updated.
+
+JAMES: Then the power user. What's the difference between that and a case study?
+
+HANNAH: A power user is a customer who uses the tool every day. The article says a vendor should be able to introduce you to one, and if they can only offer a case study, the tool isn't sticky yet. Then you ask four things. What was your workflow before? What broke when you deployed it? Three months in, what do you actually use it for? And what would you go back to if it disappeared tomorrow?
+
+JAMES: The last one's the real test.
+
+HANNAH: Because if they could go back without much pain, it isn't embedded in their work.
+
+JAMES: And the pilot. Who runs it?
+
+HANNAH: One person, ideally your most sceptical operator, not your most enthusiastic. They use it solo on real work for four weeks, then write a one-page memo on whether it stays and how widely it goes. The article says week three is where many tools stall, because the shine wears off and the integration friction adds up.
+
+JAMES: [dryly] It's slower than everyone signing up on day one.
+
+HANNAH: It is. But that's how teams end up paying for overlapping subscriptions nobody uses. The article's line is three tools used deeply beat fifteen used shallowly.
+
+JAMES: And when we laid out the ninety-day integration plan, a couple of weeks after this piece, the stack was three tools paid for centrally. Same principle.
+
+HANNAH: The default position is scepticism, a small test, and a high bar for keeping anything.
+
+JAMES: So, get AI on this. First job, preparing for the vendor conversation.
+
+HANNAH: Give it the vendor's sales materials, help docs and anything they've told you in writing. It hands back the five-test scorecard filled in, the gaps marked, and the questions for the next call. For the retirement dates, it needs a tool that can browse the providers' deprecation pages.
+
+JAMES: And the second, keeping the pilot honest.
+
+HANNAH: Have the sceptic jot a few lines each day on what they used it for and what got in the way. Each Friday, give those notes to your AI and it hands back a one-page summary: what got used, where the friction was, and whether use is dropping. Set it as a weekly routine for the four weeks. The memo and the verdict stay with the person.
+
+JAMES: The prompts are in the show notes. Hannah, what can't the article tell us?
+
+HANNAH: It can't tell you which tools will pass. It's a method, not a shortlist. It doesn't promise every vendor will give you a straight answer on models, either. And sixty days is Anthropic's commitment for its own models. OpenAI publishes its own dates, so check the page for whichever model your tool sits on.
+
+JAMES: So the takeaway. Judge the tool on the six weeks after the demo, not the demo, and let your sceptic have the final say. The full article is on manual-focus dot co dot uk. Follow Manual Focus in Apple Podcasts, Spotify or wherever you listen and the next episode will be waiting. And if you're weighing up a tool and want a second pair of eyes, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Be kind to your sceptic.

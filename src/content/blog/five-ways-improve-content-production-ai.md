@@ -4,6 +4,11 @@ date: 2026-04-23
 updated: 2026-11-11
 tags: ["ai", "productivity", "marketing-strategy"]
 description: "Five workflow changes for AI content production, from moving research to the model to a weekly feedback loop, with the brand-voice prompt built first."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/five-ways-improve-content-production-ai.mp3"
+  duration: 451
+  bytes: 5413661
+  published: 2026-12-18
 howToName: "Improve content production with AI"
 howToSteps:
   - name: "Move research to the model"

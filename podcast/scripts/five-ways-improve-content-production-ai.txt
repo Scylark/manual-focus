@@ -1,0 +1,75 @@
+JAMES: Most teams using AI for content are doing the same thing: ask for a blog post, then spend the afternoon fixing it. This episode is about the alternative, five changes to the workflow around the model, from a piece we first published in April and updated in November. I'm James Vickers, this is Manual Focus, and Hannah's with me to separate the practical part from the hype.
+
+HANNAH: Hi James. The article's framing is that most AI-for-content advice is either magic blog-writer stuff or hype about agents. These five sit in between.
+
+JAMES: First, moving research to the model. Why there?
+
+HANNAH: It's the slowest part of most content production, reading the white papers and summarising the competitive set. AI is good at that layer. Google says its Deep Research can browse hundreds of websites and turn them into a multi-page report in minutes, and Anthropic describes its Research mode running searches that build on each other and citing what it finds.
+
+JAMES: And what's it bad at?
+
+HANNAH: Deciding what the piece is about. The article calls that the synthesis layer, the editorial judgement that turns a pile of research into a point of view. So the model does the research and a person does the angle.
+
+JAMES: [thoughtfully] And the angle gets better, because you're starting from more.
+
+HANNAH: The practical move is a reusable research template, covering the sources and the views that contradict your angle. The model fills it before anyone sits down to write.
+
+JAMES: Second change, the brand-voice prompt. Most brands have a tone of voice document. Why isn't that enough?
+
+HANNAH: Because almost nobody on the team uses it. A line like "our voice is confident and clear" gives a model nothing to work with. The article says the prompt that works has four things. Three paragraphs of on-brand writing the team's proud of. Three close-but-not-quite drafts, annotated with what's wrong. Specific bans, say em dashes or a stock word like "seamless". And the structural patterns you do use, like opening with the counter-take.
+
+JAMES: So the near misses do as much work as the good examples.
+
+HANNAH: They show the model where the edge is. Get it right once and every piece starts from a stronger floor. You still need a human edit, and that fits Google's guidance on AI-generated content from February twenty twenty-three, which says it focuses on the quality of content rather than how it's produced.
+
+JAMES: [dryly] And if your voice is "professional and helpful"?
+
+HANNAH: The article says you've got a positioning problem to solve before a content one.
+
+JAMES: Third, briefs before drafts. That sounds like a small change.
+
+HANNAH: It's the order that changes. Most teams use AI to draft and then edit. The better order is AI writes the brief, which fixes the angle and the structure, and then a person, or a second model with its own prompt, drafts against it. Drafting against something specific instead of a one-line request cuts editing time, and several people can draft from one brief without pulling in different directions.
+
+JAMES: And it moves where senior time goes.
+
+HANNAH: Senior people should be writing briefs more than editing drafts, because their time's worth more there.
+
+JAMES: Fourth, repurposing.
+
+HANNAH: Every long-form piece ships with five to ten short-form versions in the same week. A LinkedIn breakdown, a ninety-second video script and so on. The model drafts each one from the finished piece in minutes, and an editor gets them ship-ready in hours. Each format gets its own template, voice prompt and QA checklist.
+
+JAMES: So the team writes the same amount and the work goes further.
+
+HANNAH: And repurposing belongs in production by default, not in whatever spare time the team has.
+
+JAMES: And fifth, the weekly review. Most teams look quarterly.
+
+HANNAH: Most do, and the article's point is that by then the lessons are stale. AI lets you produce more, so the bottleneck moves to knowing what's working. The loop is three steps: pull traffic and conversion data on every piece into one view each week, tag each piece by format and topic, and have the model summarise. Then a senior person reads it and makes the call.
+
+JAMES: When we wrote up content engines that compound, a month after this, the feedback loop was one of the five parts there too, monthly at the topic level. This is the weekly version, piece by piece.
+
+HANNAH: And the article's warning is about doing one of these and calling it AI adoption. The compounding comes from the combination. Better research makes sharper briefs, sharper briefs make cleaner drafts, and the weekly loop steers the lot.
+
+JAMES: Our view is that the voice prompt comes first. Without it, AI content reads like AI content, and nothing stops your brand sounding like everyone else's. Spend a week on it before you build the rest. The ninety-day integration plan we published in May puts it in the first month for the same reason.
+
+HANNAH: Everything else inherits it.
+
+JAMES: So, get AI on this. First, the research template.
+
+HANNAH: Give it your topic, your working angle and a template with headings for sources, gaps and the views that contradict you. It hands back the template filled in, with every source cited.
+
+JAMES: Second, a first draft of the voice prompt.
+
+HANNAH: Give it the three on-brand paragraphs and the three near misses a person has chosen, with notes on what's wrong. It hands back a draft prompt with the bans and patterns pulled out. A senior writer decides what stays.
+
+JAMES: And the third, the weekly review.
+
+HANNAH: Give it the week's export with each piece tagged by format and topic, and it hands back a one-page summary of what's working and what to change. Set it as a weekly routine. The decision stays with a senior person.
+
+JAMES: The prompts are in the show notes. Hannah, where do teams go wrong?
+
+HANNAH: Doing one change and calling it adoption. Skipping the voice prompt. And expecting a set gain. The article says a team that ships all five can produce much more content at the same or better quality, but how much more depends on where you start. It doesn't put a number on it.
+
+JAMES: So the takeaway. Rebuild the workflow around the model instead of asking it for finished posts, and start with the voice. The full article is on manual-focus dot co dot uk. If you'd like the next episode without looking for it, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want to set this workflow up in your own team, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Start with the near misses.

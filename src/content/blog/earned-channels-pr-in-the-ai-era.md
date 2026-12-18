@@ -4,6 +4,11 @@ date: 2026-04-09
 updated: 2026-11-11
 tags: ["ai", "marketing-strategy", "brand"]
 description: "Earned media still works now that 82% of journalists use AI. It compounds through sharp senior opinions and original data, while generic pitches get deleted."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/earned-channels-pr-in-the-ai-era.mp3"
+  duration: 435
+  bytes: 5225579
+  published: 2026-12-18
 faq:
   - question: "Is PR still worth it in the AI era?"
     answer: "Yes. In Muck Rack's State of Journalism 2026 survey, 86% of journalists said at least some of their stories start with a PR pitch. What has changed is what earns coverage. Journalists delete pitches that miss their beat, while senior opinions and original data get reused by reporters and AI answers alike. Manual Focus's view is that PR now compounds through substance more than volume."

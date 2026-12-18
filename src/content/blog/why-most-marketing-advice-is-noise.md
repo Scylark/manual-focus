@@ -4,6 +4,11 @@ date: 2026-03-12
 updated: 2026-11-11
 tags: ["marketing-strategy", "ai"]
 description: "Most marketing advice was written for a search engine that ranked pages. Buyers now ask AI assistants that quote a few sources, so the advice lags."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/why-most-marketing-advice-is-noise.mp3"
+  duration: 421
+  bytes: 5057560
+  published: 2026-12-18
 faq:
   - question: "Why is most marketing advice out of date?"
     answer: "Most marketing advice was written for a search engine that ranked pages and sent clicks. Buyers now ask AI assistants, which quote a few sources and often send no click at all. Pew Research found that Google users clicked a traditional result in 8% of visits when an AI summary appeared, against 15% of visits without one. Advice that ignores the shift lags how buyers now find brands."

@@ -4,6 +4,11 @@ date: 2026-09-24
 updated: 2026-11-11
 tags: ["ai", "productivity", "marketing-strategy"]
 description: "Grok Bot is a managed team of agents from SpaceXSI, while Hermes Agent is free and self-hosted. This guide sets out which suits a UK marketing team."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/grok-bot-vs-hermes-agent-for-marketing-teams.mp3"
+  duration: 439
+  bytes: 5271659
+  published: 2026-12-18
 howToName: "How to trial an AI agent in a marketing team"
 howToSteps:
   - name: "Pick one weekly job"

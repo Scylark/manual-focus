@@ -4,6 +4,11 @@ date: 2026-09-25
 updated: 2026-11-11
 tags: ["ai-briefing", "ai", "marketing-strategy"]
 description: "Google added a multimodal filter to Search Console on 24 September 2026, so brands can see which pages Lens and Circle to Search visitors land on."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/search-console-multimodal-lens-reporting.mp3"
+  duration: 419
+  bytes: 5026840
+  published: 2026-12-18
 faq:
   - question: "What is the multimodal search type in Google Search Console?"
     answer: "It is a filter Google added to the Search Console performance reports on 24 September 2026. It shows impressions and pages for web searches where someone used an image, such as a photo taken with Google Lens or a Circle to Search on Android. Image uploads to Google Search count too. Google now splits the Web search type into text-based and multimodal."

@@ -1,0 +1,67 @@
+JAMES: Most brands still assume that if they rank on Google, the AI answers will pick them up. We put that to the test across fourteen thousand AI answers, and only about a third of what the AI engines cited was on Google's first page. I'm James Vickers, this is Manual Focus, and Hannah's with me to go through the study we published on the first of December.
+
+HANNAH: Hi James. And the more useful finding isn't that third, it's what happened when the pages that rank mentioned a brand.
+
+JAMES: We'll get there. Disclosure first. I've worked at Wahoo and Wattbike, I was on the founding team at RGT Cycling, and I work with Ribble Cycles now. No brand paid for this research or saw it before it went out.
+
+HANNAH: So, the method. Our Light Meter studies save Google's UK results page alongside every Google AI Overviews call. We pooled three studies, indoor cycling and cycling helmets in October, and Black Friday kit at the end of November. Eight hundred and eight UK shopping questions that name no brand, each run three times, with Google's first page and six AI engines from the same run.
+
+JAMES: And the headline?
+
+HANNAH: Of sixty-three thousand three hundred and twenty-nine citations, a citation being a site an AI answer links to, thirty-two per cent pointed to a site on Google's first page for the same question. Only sixteen per cent pointed to Google's top three.
+
+JAMES: [thoughtfully] Back in June we covered the Five W research that put the overlap between top Google links and AI-cited sources below twenty per cent. So this is higher.
+
+HANNAH: It is, at thirty-two. But the question sets and methods differ, so the two figures don't line up exactly. Both say most of what AI cites isn't what ranks.
+
+JAMES: Does it vary by engine?
+
+HANNAH: A lot. Google AI Overviews follows Google most closely, fifty-one per cent of its citations on the first page. It sits on the results page itself, so that was always likely. Gemini was thirty-four and Google AI Mode thirty-three, so AI Mode behaves more like the other engines. Perplexity was twenty-seven, ChatGPT twenty-six, and Claude lowest at twenty-five.
+
+JAMES: Does ranking higher help, then?
+
+HANNAH: A little. The site in Google's top spot was cited in sixteen per cent of AI answers to that question. Positions seven to ten were cited in nine. So the top spot is cited nearly twice as often, and every study showed the same slope.
+
+JAMES: [dryly] Which is a slope, not a guarantee. Who does AI skip?
+
+HANNAH: Social and forum sites. Google gave them twenty-two per cent of its first-page slots for these questions, and they got four per cent of AI citations. Facebook alone held ten per cent of the slots and got under one per cent of citations. Facebook group threads were on between thirty-nine and sixty-five per cent of these Google pages, depending on the study.
+
+JAMES: And who gains?
+
+HANNAH: Editorial and review sites. Thirty per cent of Google's slots, forty-eight per cent of AI citations. Cyclingnews, BikeRadar and Cycling Weekly each got at least double their share of the first page.
+
+JAMES: Which fits the indoor cycling citations work from November, where a few buyer's guides carried most of the answers. Now the mention finding.
+
+HANNAH: We checked whether each first-page result named a brand in its title or snippet, then compared each brand with itself. When page one mentioned the brand, AI named it in twenty-seven per cent of answers. On questions where page one didn't mention the same brand, eighteen per cent. A hundred and fifty-three of a hundred and eighty-seven brands followed that pattern.
+
+JAMES: Why compare each brand with itself?
+
+HANNAH: Because counting mentions across all brands makes the link look stronger still. Brands named by three or more first-page results got named in seventy-nine per cent of AI answers, against thirteen for brands with no mention. But that mixes big brands with small ones, so the same-brand comparison is the fairer test.
+
+JAMES: And a brand's own website?
+
+HANNAH: It goes with being named too, but the evidence is thinner. With its own site in Google's top ten, a brand was named in forty-seven per cent of answers, against thirty-seven when it wasn't. Few brand sites rank for these unbranded questions, so that's only twenty brands.
+
+JAMES: Our view at Manual Focus is that search work now has two jobs. Ranking your own pages, and getting named on the pages that rank.
+
+HANNAH: And watch AI Overviews first, because it leans on Google's first page more than any other engine, so search work shows up there soonest.
+
+JAMES: So, get AI on this. First, the two lists side by side.
+
+HANNAH: Give it Google's top ten for your buyers' questions and the citations from your AI answers, collected the same day. It hands back the sites AI cites that don't rank, the ranking sites AI ignores, and where your brand sits in each. Set it as a monthly routine, run on the same day each time.
+
+JAMES: Second, the mention gap.
+
+HANNAH: Give it the first-page results for those questions, with titles and snippets. It lists every page that names a competitor but not you, ranked by how many questions it ranks for, and leaves out the forum threads. That's your outreach list. A person decides who to pitch and writes to them.
+
+JAMES: The prompts are in the show notes. Hannah, what can't the study tell us?
+
+HANNAH: Cause. It shows which results go together, not what causes what. A strong brand can do well on Google and in AI answers for the same reasons. Snippets are short, so a page can discuss a brand without naming it where we looked. Logged-in users with chat history may see different answers.
+
+JAMES: And it's one sector.
+
+HANNAH: UK cycling and running kit, between October and November. Other categories may differ.
+
+JAMES: So the takeaway. Ranking helps a little, but being named on the pages that rank went with being named by AI for most brands we measured, so treat them as two jobs. The full article is on manual-focus dot co dot uk. If you'd like the next episode to find you, follow the show in Apple Podcasts, Spotify or wherever you listen. And if you want to see where your own brand sits, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. See you on page one, or somewhere better.

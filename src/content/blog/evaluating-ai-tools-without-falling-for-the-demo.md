@@ -4,6 +4,11 @@ date: 2026-05-14
 updated: 2026-11-11
 tags: ["ai", "productivity", "marketing-strategy"]
 description: "Judge an AI tool on how it fits your workflow and what happens when its model changes, then run a four-week solo pilot before you roll it out."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/evaluating-ai-tools-without-falling-for-the-demo.mp3"
+  duration: 437
+  bytes: 5239999
+  published: 2026-12-18
 howToName: "Evaluate an AI tool before you roll it out"
 howToSteps:
   - name: "Check the integration"

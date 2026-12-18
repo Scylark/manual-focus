@@ -1,0 +1,43 @@
+{
+  "version": "1.2.0",
+  "title": "Does AI recommend what athletes actually use?",
+  "podcastName": "Manual Focus",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 34.4,
+      "title": "How we tested Strava's claims"
+    },
+    {
+      "startTime": 88.1,
+      "title": "The running shoes AI names"
+    },
+    {
+      "startTime": 157.1,
+      "title": "Le Col and the club question"
+    },
+    {
+      "startTime": 191,
+      "title": "Where AI gets its gear advice"
+    },
+    {
+      "startTime": 237.4,
+      "title": "What UK searches say"
+    },
+    {
+      "startTime": 301.9,
+      "title": "Get AI on this"
+    },
+    {
+      "startTime": 369.5,
+      "title": "What the study can't tell you"
+    },
+    {
+      "startTime": 393.7,
+      "title": "The takeaway"
+    }
+  ]
+}

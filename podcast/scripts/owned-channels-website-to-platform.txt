@@ -1,0 +1,71 @@
+JAMES: Back in April we argued that a brand website should stop being something you rebuild every few years and start behaving like a product that ships every week. It was the first of three pieces on how AI changes owned, earned and paid channels, and we updated it in November. I'm James Vickers, this is Manual Focus, and Hannah's here to go back through the argument with me.
+
+HANNAH: Hi James. Owned media is the part a brand controls, which we went through in the Basics episode in October. This piece says the old picture, a website and an email list, is too small for what's coming.
+
+JAMES: [thoughtfully] So what's actually changed?
+
+HANNAH: First, rapid prototyping replaces the rebuild. The old pattern was six months of work, a big reveal, then a site that sits still for years. Now you can ship a new landing page in days and test it against the live one, and whichever wins stays.
+
+JAMES: The cost of a test has fallen sharply, so the cost of not testing has gone up.
+
+HANNAH: Right. Second, pages become surfaces. Each page is read by AI agents and answer engines as well as by people, so as well as converting traffic it has to be the cleanest, most citable source on one specific question.
+
+JAMES: And the third?
+
+HANNAH: Headless. That means separating the content layer, where editors write and store pages, from the presentation layer that displays them, so new pages and tests ship at the speed of the editorial calendar rather than the engineering backlog.
+
+JAMES: The team that owns the content shouldn't queue behind the team that owns the build. Now, the first worry I'd hear from an SEO lead is that testing every week wrecks rankings.
+
+HANNAH: Google's Search Central has guidance on that. Each variant carries a canonical tag, a line that tells Google which version is the original, pointing back at the live page. You use temporary three-oh-two redirects, not permanent three-oh-ones. You show Googlebot what people see, or it counts as cloaking. And you take the test down as soon as it ends.
+
+JAMES: What about the AI side? Does a page need anything special to turn up in AI Overviews?
+
+HANNAH: Google's documentation on AI features says there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimisations. Usual SEO best practice applies, so a page written clearly for people is most of the way there.
+
+JAMES: Our view is that the practical step is making each important page the clearest answer to one question, with the answer in its first paragraph. And the stakes went up in October.
+
+HANNAH: When Google started testing an official websites section in AI Mode, which we covered in mid-October. It's a slot at the top of some answers for the one or two official sites that can complete a task, like a return or a booking. If it sticks, a brand's own task pages would sit above the answer.
+
+JAMES: Let's make the difference concrete. Brochure site or platform site?
+
+HANNAH: It's in how the site is run more than how it looks. A brochure site gets a rebuild every few years, the unit of work is the whole site, and the engineering backlog sets the pace. A platform site ships new pages every week, one page or component at a time, and the editorial calendar sets the pace.
+
+JAMES: [dryly] And success changes. For the brochure site it's launching on time. For the platform site it's a better baseline each month.
+
+HANNAH: And in business-to-business, static "we are a company" sites are losing ground to product-shaped pages, like comparisons and calculators, which people cite and embed.
+
+JAMES: Here's my worry, though. Hand a team AI, tell them to ship every week, and you get a hundred mediocre pages.
+
+HANNAH: Generating more pages is the easy part. If quality slips, the whole exercise dilutes the brand, and without a loop you get more pages and less signal.
+
+JAMES: So walk me through the loop.
+
+HANNAH: Five steps. Pick one page, the conversion page that matters most to revenue. Strategy chooses one change for the week, say a new headline or a shorter form. Production builds the variant fast, with AI drafting. Analytics reads the test and calls a winner. Then the winner becomes the new baseline and it starts again.
+
+JAMES: [thoughtfully] So the structural change is who owns each step. It's the same idea as the content engines piece from May, where we said campaign content gives you spikes and an engine compounds.
+
+HANNAH: And clear out the stale pages with a site audit before the first test, or the loop ends up testing against them.
+
+JAMES: So, get AI on this. Start with picking the page and the week's test.
+
+HANNAH: Give it your analytics export of conversion pages with revenue against each, and it ranks them and suggests a handful of single-change tests for the top page, each with the one number that would call it. A person picks the test that runs.
+
+JAMES: Second, shipping the variant without upsetting search.
+
+HANNAH: Give it the live page and the test brief, and it drafts the variant plus a set-up checklist from Google's testing guidance: canonical tag, temporary redirect, same page for Googlebot, and a date to take it down. Someone still signs off the copy.
+
+JAMES: And a third, for the answer-engine job.
+
+HANNAH: Give it your twenty most important pages, and for each it names the one question the page should answer, says whether the first paragraph answers it, and redrafts the opening where it doesn't. Set that as a monthly routine.
+
+JAMES: The prompts are in the show notes. Hannah, where does the piece stop?
+
+HANNAH: It doesn't put a number on what a weekly loop is worth, and we won't either. And Google's official websites section is still a test, so how far it rolls out is open.
+
+JAMES: So the takeaway. Most brands need a tighter loop before they need a bigger website team, because they already have the parts and haven't connected them. Pick your most important conversion page, run the loop there, and once it's produced a few winners, move to the next page.
+
+HANNAH: And the earned and paid pieces in the series pick up from there.
+
+JAMES: The full article is on manual-focus dot co dot uk. If you'd like the next episode to turn up without you looking for it, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want a test loop running on your own site, book a free working session with us at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. One page, one test, this week.

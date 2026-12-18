@@ -1,0 +1,39 @@
+{
+  "version": "1.2.0",
+  "title": "How to evaluate AI tools without falling for the demo",
+  "podcastName": "Manual Focus",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 39.8,
+      "title": "The scorecard, starting with workflow fit"
+    },
+    {
+      "startTime": 93.5,
+      "title": "Wrappers and model retirements"
+    },
+    {
+      "startTime": 180.3,
+      "title": "When the key person leaves"
+    },
+    {
+      "startTime": 220.2,
+      "title": "Power users and the four-week pilot"
+    },
+    {
+      "startTime": 318.8,
+      "title": "Get AI on this"
+    },
+    {
+      "startTime": 370.4,
+      "title": "What the article can't tell you"
+    },
+    {
+      "startTime": 393.2,
+      "title": "The takeaway"
+    }
+  ]
+}

@@ -4,6 +4,11 @@ date: 2026-10-06
 updated: 2026-11-11
 tags: ["ai-briefing", "ai", "go-to-market"]
 description: "OpenAI added ten attribution partners and a visual ad format test to ChatGPT Ads on 5 October 2026. Its geo-lift work is early, so test incrementality yourself."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/chatgpt-ads-measurement-visual-ads.mp3"
+  duration: 440
+  bytes: 5281377
+  published: 2026-12-18
 faq:
   - question: "Which measurement partners work with ChatGPT Ads?"
     answer: "OpenAI said on 5 October 2026 that ChatGPT Ads supports ten attribution partners, including AppsFlyer and Northbeam. Fospha and INCRMNTAL cover full-funnel measurement, while three integrations, including LiveRamp, send conversion data in from existing systems. OpenAI is also exploring geo-based incrementality experiments with partners such as Haus and WorkMagic, though it calls that work early stage."

@@ -1,0 +1,75 @@
+JAMES: Most of what you read about AI in marketing is selling you more of it. This piece, which we first published in May and updated in November, argues for using it less, in five places where reaching for the model hurts the brand. I'm James Vickers, this is Manual Focus, and Hannah, our AI expert, is with me.
+
+HANNAH: Hi James. The principle under all five is to keep AI off the jobs where a specific person's judgement is the product.
+
+JAMES: Start with the first, the line that defines your brand.
+
+HANNAH: The headline that defines the company, or its position statement. The model can produce something passable. But AI averages, and the line that defines a brand is the opposite of an average.
+
+JAMES: [dryly] And passable is the problem. You'll know it's passable, and so will the next senior marketer who reads it.
+
+HANNAH: There's research behind that. A Science Advances study in twenty twenty-four found that stories written with ideas from a language model came out more similar to each other than stories by people alone. We used the same study earlier this year, on the hidden cost of AI adoption, to explain quality drift.
+
+JAMES: So you write it yourself.
+
+HANNAH: Painfully, until it's right, as the article puts it. Then AI can carry it across every surface.
+
+JAMES: The second is close to home for a lot of teams. The chief executive's LinkedIn.
+
+HANNAH: If your CEO or founder has a real perspective worth spreading, the article says don't have AI write their posts. The gain is small and the downside large.
+
+JAMES: The usual pushback is that nobody can tell.
+
+HANNAH: On sight, mostly they can't. Maurice Jakesch and colleagues ran six experiments with four thousand six hundred people, published in PNAS in twenty twenty-three, and people couldn't reliably detect AI-written self-presentations. But trust falls once readers know.
+
+JAMES: Falls how?
+
+HANNAH: Oliver Schilke and Martin Reimann reported thirteen experiments in twenty twenty-five. People who disclosed using AI were trusted less, and people exposed by someone else lost more trust still.
+
+JAMES: [thoughtfully] So being hard to spot doesn't protect you. You're exposed the day someone else points it out, and a senior voice that loses its authenticity needs a long, public reset. When we covered earned channels, senior people's own opinions were one of the places earned media still compounds, so it's the worst voice to automate. AI can research or repurpose. The take stays in their own words.
+
+HANNAH: Third is customer support. Automated support is fine for routine cases. But the moment a customer is unhappy, they need a fast way out of the bot. If they realise a bot handled them in real distress, the loyalty cost dwarfs the labour saving.
+
+JAMES: And there's an accuracy risk.
+
+HANNAH: Moffatt against Air Canada, decided on the fourteenth of February twenty twenty-four. A customer used the airline's website chatbot while researching flights after their grandmother died. It told them they could apply for a bereavement fare retroactively, which Air Canada's policy didn't allow.
+
+JAMES: And Air Canada argued the chatbot was responsible for its own actions.
+
+HANNAH: The British Columbia Civil Resolution Tribunal rejected that, and ordered the airline to pay eight hundred and twelve Canadian dollars and two cents. Its finding was that Air Canada is responsible for all the information on its website.
+
+JAMES: [dryly] A small sum and a large principle. So what's the working rule?
+
+HANNAH: Three categories. AI handles routine and informational cases freely. The unhappy or complex case gets a human in under two minutes, or the brand pays for it later in churn and word of mouth.
+
+JAMES: That ruling covers static pages as much as chatbots, which takes us to the fourth. Pricing pages and high-trust copy.
+
+HANNAH: AI is great at high-volume, mid-trust content and distinctly worse at low-volume, high-trust copy. Every word on a pricing page gets examined, and the model's habit of adding a softening clause or a slightly imprecise claim kills the credibility you're trying to build.
+
+JAMES: So those get written by hand. The volume is small, and the gain isn't worth what the piece calls the precision tax.
+
+HANNAH: And the fifth is repositioning. When the brand or the strategy is changing, the model produces on-brand copy for the current brand, because that's what its context contains. The article calls it a regression machine, biased toward what's already there.
+
+JAMES: So it writes you beautifully into the brand you're trying to leave.
+
+HANNAH: More or less. AI is useful before the decision, auditing what you say today, and after it, shipping the work everywhere. The pivot itself is a thinking task for people.
+
+JAMES: [calmly] Which is the shape of the whole piece. Our view is that AI belongs on the production layer and people belong on the brand-defining layer. The teams getting it right have a map of where the model goes. So, get AI on this. First, draw that map for your own team.
+
+HANNAH: Give it a list of your team's recurring jobs and where AI is used in each today. It sorts them against the five, and flags every place the model is already writing something that should stay human. Where the line falls is still your call.
+
+JAMES: Second, check your support bot against that two-minute rule.
+
+HANNAH: Give it a month of support conversations with their timestamps. It sorts them into routine, informational, and unhappy or complex, then tells you how long the third group waited for a person and how many the bot handled alone. Set it as a monthly routine.
+
+JAMES: And third, if a repositioning is coming, the audit before it.
+
+HANNAH: Give it your homepage, about page, sales deck and recent campaigns. It hands back what you actually claim today, the phrases you repeat, and where the pages contradict each other. Choosing the new position stays with people. The prompts are in the show notes.
+
+JAMES: Hannah, where does the evidence run out?
+
+HANNAH: The detection research looked at self-presentations, not executives' LinkedIn posts, so it points the way rather than measuring your feed. Air Canada is one tribunal decision in British Columbia. And the two-minute rule is the article's working rule, not a research finding.
+
+JAMES: So the takeaway. Name the places in your own function that AI shouldn't touch before you add another tool, and start with the line that defines you. The full piece is on manual-focus dot co dot uk. Follow the show in Apple Podcasts, Spotify or wherever you listen, so the next one turns up on its own. And if you want help drawing that line in your own team, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Some things are worth writing slowly.

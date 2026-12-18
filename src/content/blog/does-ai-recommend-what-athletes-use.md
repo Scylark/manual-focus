@@ -4,6 +4,11 @@ date: 2026-12-02
 updated: 2026-12-06
 tags: ["ai", "endurance-sports", "marketing-strategy"]
 description: "Strava says the ASICS Novablast was 2026's most logged running shoe. 76% of AI answers on everyday shoes named it. We tested Strava's other claims too."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/does-ai-recommend-what-athletes-use.mp3"
+  duration: 441
+  bytes: 5292348
+  published: 2026-12-18
 faq:
   - question: "Which running shoe does AI recommend most for everyday training?"
     answer: "The ASICS Novablast. In a Manual Focus study of 180 AI answers collected on 2 December 2026, 76% of answers to everyday running shoe questions named it. The adidas Adizero Evo SL came second at 58%. Strava's 2026 Year in Sport report for brands ranks the same two shoes first and second by how often runners logged them."

@@ -1,0 +1,71 @@
+JAMES: Back in August, two AI agent products gave teams a roster of bots, six days apart, and both keep working while you're out of the office. One's a managed service, one's free if you'll run your own server, and the choice comes down to who holds your data. I'm James Vickers, this is Manual Focus, and Hannah's with me to go back over the comparison we published in September and last updated on the eleventh of November.
+
+HANNAH: Hi James. That date matters, because both products move almost weekly.
+
+JAMES: Start with Grok Bot.
+
+HANNAH: It comes from the company that makes Grok, which was called SpaceXAI and renamed itself SpaceXSI in October. It launched in beta on the eleventh of August and left beta with version one point oh on the second of November. The company bills it as "your team of always-on agents". Each agent gets its own computer in the cloud and signs in to the tools your team already uses.
+
+JAMES: So it works the way a person would, through the apps.
+
+HANNAH: Yes. It keeps going when your laptop's shut, and several bots can share a thread and hand work to each other. Plans start at thirty dollars a month, and shared Team Bots, which work in Slack and Microsoft Teams, need the Teams or Enterprise plan. VentureBeat reported at launch that you can't choose the underlying model.
+
+JAMES: And Hermes Agent?
+
+HANNAH: Free and open source, from Nous Research, under the MIT licence. You run it on your own server, and Nous says that starts at a five-dollar virtual server. It remembers past sessions, writes its own skills, and a built-in scheduler runs jobs unattended. You talk to it through Slack, Telegram or email, and you bring the model, from a provider such as OpenAI or OpenRouter, or an open-weight model you run locally.
+
+JAMES: [thoughtfully] And it got its own version of the bot team.
+
+HANNAH: Bot Mode, on the seventeenth of August, six days after Grok Bot. A roster of named bots that talk to you and to each other in group chats.
+
+JAMES: So for a UK marketing team, what's the deciding question?
+
+HANNAH: Where the work happens and who holds the data. Grok Bot works inside your logged-in tools on SpaceXSI's computers, so your CRM and ad accounts are open to a third party's agent. Hermes keeps the agent on infrastructure you control, and with a local model, customer data never leaves your servers.
+
+JAMES: Which makes the UK GDPR conversation with your data protection lead a lot shorter.
+
+HANNAH: But Grok Bot wins on setup. Anyone who can install an app can have an agent working in a CMS or ad platform the same day. Hermes needs someone who can run a server and keep credentials safe.
+
+JAMES: [dryly] Which in most marketing teams means borrowing someone from engineering. And there's a third factor.
+
+HANNAH: Brand risk. Ofcom opened an Online Safety Act investigation into X on the twelfth of January, after Grok was used to create illegal intimate images. In its October update Ofcom narrowed the inquiry to X's illegal content and complaints duties. It's still open, with no finding.
+
+JAMES: Our view is that doesn't make Grok Bot unsafe for internal work. But it belongs in any risk note that goes to a board.
+
+HANNAH: And the post's recommendation follows from that. Start with Hermes for recurring reporting and research jobs that touch customer data. Put Grok Bot on work inside tools where a mistake is cheap and easy to undo.
+
+JAMES: How should a team actually trial one?
+
+HANNAH: One weekly job, a competitor digest or a paid-media report, and write down how long it takes a person now. Map every system it touches and mark which hold personal data. Run it on Hermes with a model you already pay for, and have the same person check the output for four weeks.
+
+JAMES: That four weeks comes from our piece on evaluating AI tools back in May, the solo pilot with your most sceptical operator, because week three is where a lot of tools stall.
+
+HANNAH: Then if you trial Grok Bot, give it a separate login with read-only access wherever the tool allows. And write both into your AI use policy with a named owner, noting the Ofcom investigation in the Grok entry.
+
+JAMES: Which links to what we said about Anthropic's Claude Duet in October. Decide which company systems an agent may connect to before somebody connects one, so the answer comes from a policy and not from an audit log.
+
+HANNAH: Same argument, different agent.
+
+JAMES: So, get AI on this. The first job is the systems map.
+
+HANNAH: Give it the steps of the weekly job as a person does it now, and the list of tools your team uses. It hands back a table of every system the job touches, what the agent would need to read or change in each, and which ones hold personal data. Your data protection lead checks the personal data column.
+
+JAMES: Second, the four-week scoring.
+
+HANNAH: Each week, give it the agent's output, the human version of the same report, and your scoring rubric. It scores both against the rubric, lists every factual difference, and keeps a running log across the four weeks. Set it as a weekly routine. The person running the pilot still makes the call at the end.
+
+JAMES: And the policy entry.
+
+HANNAH: Give it your current AI use policy and the facts from the article on each product, where it runs, who holds the data, the open Ofcom investigation. It drafts an entry for each, with blanks for the named owner and the access level. A person signs it off.
+
+JAMES: The prompts are in the show notes. Hannah, what's still unclear?
+
+HANNAH: SpaceXSI hasn't said where Grok Bot's computers run, or whether its terms differ for UK customers, and Enterprise pricing is only through sales. On the Hermes side, a self-hosted agent is only as secure as the server it runs on, and Nous offers no service-level agreement for the open-source version.
+
+JAMES: And it's all a snapshot.
+
+HANNAH: As of the eleventh of November, like any comparison of these two.
+
+JAMES: So the takeaway. Choose on where your data goes, not on the demo, and start with one checkable weekly job before you hand an agent anything that matters. The full article is on manual-focus dot co dot uk. If you'd like the next episode to turn up by itself, follow the show in Apple Podcasts, Spotify or wherever you listen. And if you want help picking and setting up an agent, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Keep the read-only login handy.

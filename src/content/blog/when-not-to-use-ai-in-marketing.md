@@ -4,6 +4,11 @@ date: 2026-05-07
 updated: 2026-11-11
 tags: ["ai", "leadership", "marketing-strategy"]
 description: "AI belongs on the production layer of marketing. Five jobs should stay human, from the line that defines your brand to the reply an upset customer gets."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/when-not-to-use-ai-in-marketing.mp3"
+  duration: 463
+  bytes: 5555976
+  published: 2026-12-18
 faq:
   - question: "When should you not use AI in marketing?"
     answer: "Manual Focus recommends keeping AI off the jobs where a person's judgement is the product. The clearest cases are the line that defines your brand and a senior leader's own social posts. Replies to an unhappy customer belong with a person too. So does the copy on pricing pages, along with the thinking behind any repositioning. AI can produce and spread the work once people have set the direction."

@@ -1,0 +1,43 @@
+{
+  "version": "1.2.0",
+  "title": "Building content engines that compound",
+  "podcastName": "Manual Focus",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 33.7,
+      "title": "Campaigns versus engines"
+    },
+    {
+      "startTime": 85.4,
+      "title": "The five parts of an engine"
+    },
+    {
+      "startTime": 167.5,
+      "title": "The flat six months"
+    },
+    {
+      "startTime": 226.4,
+      "title": "Where AI helps and where it doesn't"
+    },
+    {
+      "startTime": 278.9,
+      "title": "Would anyone notice?"
+    },
+    {
+      "startTime": 326,
+      "title": "Get AI on this"
+    },
+    {
+      "startTime": 371.9,
+      "title": "Where people go wrong"
+    },
+    {
+      "startTime": 393,
+      "title": "The takeaway"
+    }
+  ]
+}

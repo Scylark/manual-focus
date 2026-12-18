@@ -1,0 +1,71 @@
+JAMES: Six months into a content programme, the traffic's flat, the team's tired, and someone senior is asking what all those posts were for. This one's an essay we first published in May and updated in November, on why some content programmes compound and most don't. I'm James Vickers, this is Manual Focus, and Hannah's here to keep me honest on the evidence.
+
+HANNAH: Hi James. It's about the shape of the whole programme, not any single piece.
+
+JAMES: Start with that shape, then. What's the difference between what most teams run and what the article calls an engine?
+
+HANNAH: Most teams run campaigns labelled as content. A campaign has a start, an end and a hero piece, and afterwards the question is how the launch did. An engine has a steady cadence and an architecture, so each new piece gets wired into a structure that gets denser over time. The question becomes how the architecture is holding up.
+
+JAMES: And the traffic looks different.
+
+HANNAH: Campaigns give you spikes. An engine gives you a step change six to nine months in that keeps compounding.
+
+JAMES: [dryly] Which is exactly why most teams don't do it. The calendar and the budget are organised in campaigns, and an eighteen-month horizon is a hard thing to put in a board report. So if I'm going to build one, what am I building?
+
+HANNAH: Five parts, all running at once. First, a topic architecture, the set of topics you intend to own. Five to ten, each one something you have a credible take on. Most brands try to own too much and end up owning nothing.
+
+JAMES: Then cadence.
+
+HANNAH: A production rate the team can hold without breaking, weekly or fortnightly. Going quiet kills compounding, because the algorithm and the audience both notice. Third is internal linking: every new piece links to relevant older ones, and the older ones get updated to link back.
+
+JAMES: That's the one most teams skip.
+
+HANNAH: And it's where the value leaks. Google's own SEO starter guide says it primarily finds pages through links from pages it's already crawled. So a page that nothing links to is harder for Google to find.
+
+JAMES: Four and five?
+
+HANNAH: A repurposing pipeline, where the long-form piece is the source and the social posts and emails are the distribution. And a feedback loop: review topic-level data every month, give more support to what works, and re-examine or retire what doesn't. Drop any one and the engine stops compounding.
+
+JAMES: [thoughtfully] Let's talk about the flat bit, because that's where these programmes die. How long is it, really?
+
+HANNAH: The article says expect about six flat months, and that an engine looks worse than a campaign in that first half-year. The evidence it leans on is an Ahrefs study. They took a million random URLs their crawler saw in September twenty twenty-three, and only one point seven four per cent reached Google's top ten within a year.
+
+JAMES: Under two in a hundred.
+
+HANNAH: And in the same study, seventy-two point nine per cent of the pages in the top ten were more than three years old. What it can't tell you is when your own programme will turn. The step change is real, but you can't predict when it lands.
+
+JAMES: So the pitch to the board is patience with no date on it.
+
+HANNAH: And no shortcut. Anything that promises the compounding without the accumulation isn't telling you the truth.
+
+JAMES: Where does AI fit?
+
+HANNAH: It changes the cost of each piece, by a long way. So a cadence that needed a big team a year ago is now possible for a much smaller one. Back in April we went through the five workflow changes that make that real, from handing research to the model to a weekly feedback loop.
+
+JAMES: And where doesn't it help?
+
+HANNAH: Three places. Choosing the topic architecture, because knowing what's worth owning is judgement. The internal linking discipline, because it's maintenance that only feels valuable afterwards. And holding the cadence through the flat months, which is a leadership problem, not a tooling one.
+
+JAMES: That's our view too. The engine's the same shape it was five years ago. AI makes the production affordable for a smaller team, and the strategic work hasn't moved.
+
+HANNAH: And there's a neat test at the end of the article. If your programme stopped publishing tomorrow, would anyone notice within six months? If the answer's yes, because it would show up in organic discovery and in citations from AI answers, you've got an engine. If it's no, you've got a content function producing output.
+
+JAMES: [dryly] And most teams, if they're honest, land on no.
+
+HANNAH: Usually the content's good enough, there's just no architecture making it compound. And on citations, when we covered how the citation moved off the page in June, the research had the overlap between top Google rankings and AI-cited sources falling from seventy per cent to under twenty. So rankings alone won't tell you whether you'd be missed.
+
+JAMES: So, get AI on this. Two jobs from the engine that AI can genuinely carry.
+
+HANNAH: The first is the repurposing pipeline. Give it the finished long-form piece and your brand-voice notes, and it hands back channel-native posts and an email version for an editor to check before anything ships.
+
+JAMES: And the second, the monthly feedback loop.
+
+HANNAH: Give it the month's performance export by page, with each page tagged to one of your five to ten topics, and any AI citation data you have. It hands back a table by topic and a shortlist of pieces to support, re-examine or retire. Set it as a monthly routine. A person still makes the call on each one.
+
+JAMES: The prompts are in the show notes. Hannah, where do people go wrong with this?
+
+HANNAH: Mostly by picking too many topics, or by doing one part and calling it an engine. A weekly cadence with no linking and no review is just more output. And the article can't tell you how long your own flat period will run. Six months is a guide, not a promise.
+
+JAMES: So the takeaway. Pick a narrow set of topics, hold a cadence you can keep, link the new to the old, and judge the thing by whether anyone would miss it. The full article is on manual-focus dot co dot uk. If you'd like these episodes to turn up without you looking, follow us in Apple Podcasts, Spotify or wherever you listen. And if you want to shape your own content engine with us, you can book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Here's to the boring middle months.

@@ -4,6 +4,11 @@ date: 2026-09-30
 updated: 2026-11-11
 tags: ["ai-briefing", "ai", "go-to-market"]
 description: "OpenAI opened ChatGPT to native brand plugins and launched always-on dots agents at DevDay on 29 September 2026. Brands need a plugin plan and agent rules."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/openai-dots-chatgpt-plugins-marketing-teams.mp3"
+  duration: 409
+  bytes: 4910543
+  published: 2026-12-18
 faq:
   - question: "What are OpenAI dots?"
     answer: "Dots are always-on agents OpenAI launched at DevDay on 29 September 2026. Each dot is powered by GPT-6 Astra and has its own cloud computer and browser. It reaches more than 4,000 apps through plugins and takes messages in ChatGPT or Slack. Pro and Business Premium plans in eligible markets include the first dot at no extra cost."

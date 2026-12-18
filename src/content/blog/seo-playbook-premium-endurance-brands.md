@@ -4,6 +4,11 @@ date: 2026-04-30
 updated: 2026-11-11
 tags: ["marketing-strategy", "endurance-sports", "go-to-market"]
 description: "Premium endurance brands grow organic search in three layers, from owning brand search to earning editorial authority, on a clean technical base."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/seo-playbook-premium-endurance-brands.mp3"
+  duration: 464
+  bytes: 5570082
+  published: 2026-12-18
 faq:
   - question: "How should a premium endurance brand approach SEO?"
     answer: "A premium endurance brand should treat SEO as three layered jobs. The first is owning brand search, so anyone searching the brand name lands on a page the brand controls. The second is category discovery through deep buying guides. The third is editorial authority from athlete profiles and race coverage, all sitting on a clean technical base that is audited every quarter."

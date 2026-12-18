@@ -1,0 +1,67 @@
+JAMES: There's a new ultimate guide to SEO every week, and a new framework promising ten times the growth, and most of it was out of date the day it went up. We first made that argument in March and refreshed the numbers in November, and it's about why so much marketing advice lags the way buyers now find brands. I'm James Vickers, this is Manual Focus, and Hannah's here with the evidence.
+
+HANNAH: Hi James. The short version is that most advice was written for a search engine that ranked pages and sent clicks. Buyers now ask AI assistants, which quote a few sources and often send no click at all.
+
+JAMES: Bold claim. What's behind it?
+
+HANNAH: Three pieces of research. The first is Pew Research, using browsing data from nine hundred US adults in March twenty twenty-five. When Google showed an AI summary, people clicked a traditional result in eight per cent of visits. With no summary, it was fifteen per cent.
+
+JAMES: So roughly half the clicks, wherever the summary turns up.
+
+HANNAH: On those searches, yes. The second is G-two, which surveyed one thousand and seventy-six business-to-business software buyers in March this year. Fifty-one per cent start their research with an AI chatbot more often than with Google. A year earlier it was twenty-nine per cent.
+
+JAMES: [thoughtfully] That's a big move in a year, and those are the people drawing up shortlists.
+
+HANNAH: And G-two found AI chatbots had become the top source influencing buyer shortlists, ahead of review sites and analyst firms. The article's point is that those assistants skip past your brand guidelines and landing page copy and look for clear answers they can check.
+
+JAMES: And the third is the one that bothers SEO teams.
+
+HANNAH: Ahrefs, August twenty twenty-five, fifteen thousand prompts. Only twelve per cent of the links AI assistants like ChatGPT cited ranked in Google's top ten for the same prompt.
+
+JAMES: Which is the argument we came back to in June, when we said the citation had moved off the page. Ranking well and being quoted by AI have come apart.
+
+HANNAH: With one exception worth knowing. Google's own AI Overviews were different in the Ahrefs data. Seventy-six per cent of the pages they cited came from the top ten.
+
+JAMES: So rankings still matter for Google's own answers, and far less for everyone else's. What does the article say actually matters now?
+
+HANNAH: Three things. First, answer engine optimisation. That's shaping content so AI assistants can parse it and cite it. In practice, answer the question in the first paragraph, with facts a model can check.
+
+JAMES: Not keywords, then.
+
+HANNAH: Keywords alone won't do it, because an AI answer quotes a handful of sources. And mentions on other credible sites help, because models weigh what the wider web says about a source before they quote it.
+
+JAMES: Second is what the piece calls AI-native distribution. Understanding how these models choose which sources to trust, and what credibility looks like when there's no click. Light Meter is how we measure that side, which brands AI engines recommend to UK buyers.
+
+HANNAH: And third, speed over perfection. AI can compress parts of the marketing cycle from months to days, so companies that adapt quickly get an edge over those locked into six-month planning cycles.
+
+JAMES: The piece has a neat way of putting it. Each old habit has a replacement. Ranking in Google's top three becomes being the source an AI answer quotes. Winning the click becomes winning the mention when there isn't one.
+
+HANNAH: Filling the content calendar becomes answering the buyer's question in the first paragraph. Polishing landing page copy becomes giving AI assistants clear facts they can check.
+
+JAMES: And six-month planning cycles become testing and adjusting in weeks. Our view is that a marketing plan written before AI search needs rebuilding, because the way buyers find brands has changed underneath it.
+
+HANNAH: So where's the good news? The article calls the noise an opportunity.
+
+JAMES: While competitors are still debating whether to use AI at all, other organisations are building their whole go-to-market around it from day one, sales as well as marketing. That's a different discipline from following the latest guide, and our go-to-market automation guide is one way in.
+
+HANNAH: So the advice isn't another listicle. It's rebuilding how the operation runs.
+
+JAMES: So, get AI on this. Start with the answer-first check on your most important pages.
+
+HANNAH: Give it the URLs of your top twenty pages and the question a buyer brings to each one. It tells you whether the first paragraph answers that question with facts a model could check, and drafts a new opening where it doesn't. A person checks every fact before anything goes live.
+
+JAMES: Second, put the plan itself through the old-and-new test.
+
+HANNAH: Give it your current marketing plan and that list of old habits and replacements. It goes through each tactic and marks which ones still assume a ranking, a click or a six-month cycle. What to cut and what to rebuild is your call.
+
+JAMES: And third, find out who AI recommends in your category.
+
+HANNAH: Give it the ten questions your buyers ask before they shortlist. It puts them to the main AI assistants and records who gets cited or named, and whether you're there. It needs a tool that can browse, and set it to run monthly so you can see the trend. The prompts are in the show notes.
+
+JAMES: Hannah, where does the evidence stop?
+
+HANNAH: Pew's data is US adults, from March twenty twenty-five. G-two surveyed business-to-business software buyers, so it tells you less about a consumer brand. And the article doesn't say how short your planning cycle should be, only that it's measured in weeks.
+
+JAMES: So the takeaway. If your plan was written before buyers started asking AI, it was written for a search engine that ranked pages, and it needs rebuilding. The full piece is on manual-focus dot co dot uk. Follow the show in Apple Podcasts, Spotify or wherever you listen, and new episodes will arrive without you having to look. And if you'd like help rebuilding your own plan, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Fewer guides, more answers.

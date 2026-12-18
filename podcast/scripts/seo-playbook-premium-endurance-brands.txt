@@ -1,0 +1,71 @@
+JAMES: If you run marketing for a premium cycling or running brand, this one's for you. It's our SEO playbook, first published at the end of April and given away in full, with no email gate. I'm James Vickers, this is Manual Focus, and Hannah's here to go through what's in it and what we've changed since.
+
+HANNAH: Hi James. Let's do the changes first, because there were two. Google stopped showing FAQ rich results, the expandable questions under a search listing, from the seventh of May. And its guide to generative AI features says structured data isn't required to appear in them. So in September we adjusted the schema advice to match.
+
+JAMES: So schema's not dead, it just isn't a ticket into AI answers.
+
+HANNAH: Right. Google still recommends it for rich results, so complete product and review markup is still worth keeping.
+
+JAMES: Start with why endurance needs its own playbook at all.
+
+HANNAH: The piece names a specific shape. High intent and low volume per term, so someone searching "carbon plate marathon shoe" doesn't search often, but they're often close to buying. A brand-loyal category, where athletes pick a brand and stick with it for years. And it's authority-driven, because the category trusts editorial like Cyclingnews and Runner's World heavily.
+
+JAMES: [thoughtfully] And that editorial point turned out to matter for AI as well.
+
+HANNAH: It did. When we published our study of which indoor cycling brands AI recommends in October, editorial sites supplied between fifty-one and fifty-six per cent of the citations. Add a crowded long tail and markets on several continents, and that's the shape the playbook is built against.
+
+JAMES: So the core of it is three layers.
+
+HANNAH: Three jobs, each with its own measure. Brand search, measured by the brand queries where you rank first. Category discovery, measured by non-brand organic clicks. And editorial authority, measured by referring domains and mentions.
+
+JAMES: Layer one is the one I'd start with, because it's the easiest and the most overlooked. Anyone searching your name, alone or with a category, should land on a page you control.
+
+HANNAH: So every brand-plus-category combination gets its own page, the knowledge panel is claimed and kept up, sitelinks surface the most-considered products, and product pages carry review markup and structured pricing.
+
+JAMES: Then layer two, the athlete who hasn't picked a brand yet.
+
+HANNAH: That's searches like "best merino base layer", and it's where the long-form editorial lives. Deep category pieces like "Choosing a winter bib short", occasion guides, and comparisons that don't name competitors negatively, because the brand voice has to hold. Each one is built on first-party testing and original photography, and structured so an AI answer can lift a usable quote.
+
+JAMES: And layer three?
+
+HANNAH: Athlete profiles, race coverage, and training pieces written by coaches with real credentials. They don't always rank directly, but they earn the links and citations that lift everything else.
+
+JAMES: [dryly] Now the unglamorous bit. The piece says premium brands under-invest in technical SEO.
+
+HANNAH: And it's a quarterly audit list. Lock down faceted navigation, the filter pages that create endless URL combinations, using robots rules as Google recommends. Set up hreflang, the tags that match shoppers to the right country page, and localise sizing and climate advice per market. Get Largest Contentful Paint, how fast the main content appears, under two and a half seconds on mobile. Google says Core Web Vitals are used by its ranking systems.
+
+JAMES: And the rest of the list?
+
+HANNAH: Keep products no more than three clicks deep from the category, review internal links every quarter, and triage Search Console indexing issues within seventy-two hours.
+
+JAMES: How much do you have to publish?
+
+HANNAH: One long-form piece a week, one major category piece a month, one campaign piece a quarter tied to a launch or season, and product copy and internal links kept up all the time.
+
+JAMES: Which only holds with a small team if AI does the front-end research and structuring, and senior editors and athletes own the angle and the testing. That's the workflow from our April piece on improving content production with AI.
+
+HANNAH: And the piece picks out the moves that pay back most. Occasion-based kit guides, like kit for nought to five degrees or kit for the Alps in July, because people search by weather and occasion. And treating sizing as editorial rather than a chart, which can cut sizing returns and gives fit searches a page you control.
+
+JAMES: That's the same task-page idea from our October episode on Google's AI Mode links. So, get AI on this. First, the audit itself.
+
+HANNAH: The article has a downloadable audit skill, a structured prompt you can paste into any assistant. Give it your domain, the audit type and your target keywords, and it hands back keyword opportunities, on-page issues, a technical checklist and an action plan split into quick wins this week and strategic work this quarter. It's more precise with live search data connected.
+
+JAMES: Second, the occasion guides.
+
+HANNAH: Give it your product catalogue and your Search Console queries, and it groups the weather and occasion searches into a list of guides, each with the products that belong in it and a draft structure. An editor still picks the angle, and athletes supply the testing.
+
+JAMES: And third, the technical checks.
+
+HANNAH: Give it a crawl export and your Search Console indexing report, and it checks the quarterly list: crawlable filter pages, hreflang errors, slow pages, missing product markup, and pages more than three clicks deep. Set it as a quarterly routine, with a weekly look at new indexing issues.
+
+JAMES: The prompts are in the show notes. Hannah, what's still uncertain?
+
+HANNAH: The piece's view that answer-engine optimisation will matter more in twenty twenty-seven is a forecast, not a measurement. And as we covered in June, when the citation moved off the page, ranking well no longer predicts which pages AI answers quote, so the lead is pages that answer the question in their opening lines.
+
+JAMES: So the takeaway. Be the best answer for the queries that matter, and make every signal, from content to page speed, back that up. Don't try to game it.
+
+HANNAH: And go multilingual earlier. The piece says each non-English market deserves the same effort as the home market.
+
+JAMES: The full playbook and the audit skill are on manual-focus dot co dot uk. If you'd like the next episode to find you on its own, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you'd like help running the playbook in your own team, book a free working session with us at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Mind the crawl budget.
