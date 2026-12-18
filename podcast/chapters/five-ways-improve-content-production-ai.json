@@ -1,0 +1,47 @@
+{
+  "version": "1.2.0",
+  "title": "Five practical ways to improve content production with AI",
+  "podcastName": "Manual Focus",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 40.5,
+      "title": "Move research to the model"
+    },
+    {
+      "startTime": 101.4,
+      "title": "The brand-voice prompt"
+    },
+    {
+      "startTime": 173,
+      "title": "Briefs before drafts"
+    },
+    {
+      "startTime": 215.7,
+      "title": "Repurposing in production"
+    },
+    {
+      "startTime": 250.5,
+      "title": "The weekly review"
+    },
+    {
+      "startTime": 309.8,
+      "title": "Why the voice prompt comes first"
+    },
+    {
+      "startTime": 330.8,
+      "title": "Get AI on this"
+    },
+    {
+      "startTime": 385.1,
+      "title": "Where teams go wrong"
+    },
+    {
+      "startTime": 406.7,
+      "title": "The takeaway"
+    }
+  ]
+}

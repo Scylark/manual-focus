@@ -3,6 +3,11 @@ title: "What Microsoft Clarity's AI agent reports mean for marketers"
 date: 2026-11-05
 tags: ["ai-briefing", "ai", "marketing-strategy"]
 description: "Microsoft added AI agent reports and agent task tests to its free Clarity analytics on 4 November 2026. Test your checkout and forms before Black Friday."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/microsoft-clarity-agent-analytics-marketers.mp3"
+  duration: 405
+  bytes: 4862268
+  published: 2026-12-18
 faq:
   - question: "Can Microsoft Clarity show AI agent traffic on my website?"
     answer: "Yes. Microsoft added an Agent Activity dashboard to Clarity on 4 November 2026. It shows how agent traffic changes over time, which agents visit and what they do, from searches and form submissions to bookings and checkout. Microsoft lists Google, OpenAI and Anthropic as the supported agent operators, so agents from other companies may not appear yet."

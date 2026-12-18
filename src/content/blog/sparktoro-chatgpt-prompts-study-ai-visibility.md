@@ -3,6 +3,11 @@ title: "What SparkToro's ChatGPT prompt study means for AI visibility"
 date: 2026-11-18
 tags: ["ai-briefing", "ai", "marketing-strategy"]
 description: "SparkToro's 17 November 2026 study of 118,163 ChatGPT prompts found 6.9% researched a brand to buy from. Weight AI visibility work towards Google."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/sparktoro-chatgpt-prompts-study-ai-visibility.mp3"
+  duration: 441
+  bytes: 5292662
+  published: 2026-12-18
 faq:
   - question: "How many ChatGPT prompts are about buying something?"
     answer: "SparkToro's study of 118,163 prompts from 12,321 US ChatGPT users, published on 17 November 2026, found that 6.9% of prompts showed research into a brand to buy from. Rand Fishkin compares that with more than 15% of 332 million Google queries SparkToro studied two years earlier, and estimates Google sees purchase-journey queries at 16 times or more the rate of ChatGPT."

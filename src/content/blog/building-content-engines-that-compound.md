@@ -4,6 +4,11 @@ date: 2026-05-21
 updated: 2026-11-11
 tags: ["marketing-strategy", "productivity"]
 description: "Content compounds when five parts run together as an engine, from topic architecture to a monthly feedback loop, through the flat early months."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/building-content-engines-that-compound.mp3"
+  duration: 441
+  bytes: 5290154
+  published: 2026-12-18
 faq:
   - question: "What is a content engine in marketing?"
     answer: "A content engine is a content programme built for accumulation rather than one-off launches. It runs five parts together. A defined topic architecture and a steady cadence come first, with internal links that tie new and old pieces together. Repurposing spreads each long-form piece across channels, while a monthly review moves support towards the topics that work."

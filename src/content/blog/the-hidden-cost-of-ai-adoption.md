@@ -4,6 +4,11 @@ date: 2026-03-26
 updated: 2026-11-11
 tags: ["ai", "leadership", "marketing-strategy"]
 description: "AI adoption in marketing stalls on people and process rather than tools. Four hidden costs explain most stalls, each with a warning sign and a fix."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/the-hidden-cost-of-ai-adoption.mp3"
+  duration: 446
+  bytes: 5357550
+  published: 2026-12-18
 faq:
   - question: "What is the hidden cost of AI adoption in marketing?"
     answer: "Manual Focus sees the hidden cost of AI adoption in marketing as mostly human. Junior staff lose the drafting work they used to learn from. Standards slip as average AI output starts to pass review. Old approval chains slow fast drafts back down to six-week cycles, while keeping up with new tools becomes a permanent overhead that few teams budget for."

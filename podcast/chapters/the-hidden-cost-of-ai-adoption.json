@@ -1,0 +1,39 @@
+{
+  "version": "1.2.0",
+  "title": "The hidden cost of AI adoption nobody talks about",
+  "podcastName": "Manual Focus",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 40.5,
+      "title": "The mid-level squeeze"
+    },
+    {
+      "startTime": 114.2,
+      "title": "Quality drift"
+    },
+    {
+      "startTime": 175.3,
+      "title": "Workflow theatre and the bandwidth tax"
+    },
+    {
+      "startTime": 241.4,
+      "title": "What makes adoption stick"
+    },
+    {
+      "startTime": 304.6,
+      "title": "Get AI on this"
+    },
+    {
+      "startTime": 375.7,
+      "title": "Where the evidence stops"
+    },
+    {
+      "startTime": 399.2,
+      "title": "The takeaway"
+    }
+  ]
+}

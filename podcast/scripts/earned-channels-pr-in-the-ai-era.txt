@@ -1,0 +1,71 @@
+JAMES: Most journalists now use AI in their work, and so do most of the people pitching them. So does PR still earn anything, or is it two sets of machines emailing each other? That's the question behind a piece we first published in April and updated in November, and I'm James Vickers, this is Manual Focus, with Hannah, who's been through the survey data.
+
+HANNAH: Hi James. And the short answer from the article is that earned media still works. The generic pitch is what's stopped working.
+
+JAMES: Let's start with the journalists, then. What does the evidence say?
+
+HANNAH: The main source is Muck Rack's State of Journalism twenty twenty-six survey. They surveyed journalists, mostly in the US, between the thirtieth of January and the second of March, and kept eight hundred and ninety-seven responses after cleaning. Eighty-two per cent had used at least one AI tool in their work in the past year, up from seventy-seven per cent the year before.
+
+JAMES: And on the other side of the inbox?
+
+HANNAH: Muck Rack's State of AI in PR report, a survey of five hundred and sixty-four PR professionals in December twenty twenty-five, found seventy-six per cent use generative AI, mostly for editing and writing.
+
+JAMES: [dryly] So the inbox fills up with very polished pitches.
+
+HANNAH: That miss the point, yes. Eighty-eight per cent of journalists said they immediately disregard pitches that don't match their beat. Seventy-one per cent reject anything that feels overly promotional, and half are put off by anything that looks like a mass email.
+
+JAMES: Which sounds like the end of PR, until you look at the other number.
+
+HANNAH: Eighty-six per cent said at least some of their stories start with a PR pitch. So the channel's there. It's the volume approach that's dead.
+
+JAMES: This is the middle piece of a three-part series on how AI changes each channel. Owned came first, the week before, and paid the week after. And when we did PR one-oh-one for the Basics series in October, the same Muck Rack numbers came up.
+
+HANNAH: They were. And the article picks out four things that have changed. Pitch volume is one. The second is that journalists can find usable quotes online without waiting for a reply.
+
+JAMES: So if my senior people publish sharp opinions, those get picked up.
+
+HANNAH: And if they don't, you're invisible. Only fourteen per cent of journalists in the survey wanted pre-written quotes with a pitch. So the quote you wrote for the press release does little on its own.
+
+JAMES: [thoughtfully] That's quite a shift for a comms team that's used to writing the quote itself.
+
+HANNAH: The third change is that being named in an AI answer is becoming the new version of being in the trade press. When someone asks a model about your category, does your brand come up? You get the same kind of value, third-party validation and a lift in brand search, through a different mechanism.
+
+JAMES: And we've said before that ranking doesn't get you there.
+
+HANNAH: Right, that was our piece in June on how the citation moved off the page. Google rankings no longer predict who gets cited. The fourth change is social: algorithmic feeds use AI to predict what to surface, so branded content that doesn't earn engagement gets buried faster.
+
+JAMES: So where does earned media compound now? Where should the effort go?
+
+HANNAH: Three places. First, founder and operator voice, senior people publishing real opinions in their own name, on LinkedIn or in podcasts. It works when the view is specific and hard-won. Generic posts don't pull.
+
+JAMES: And LinkedIn specifically?
+
+HANNAH: It's the platform journalists trust most in the survey, with fifty-eight per cent rating it trustworthy. Second is original data, your own survey results or benchmarks. Forty per cent of journalists want original data or research with a pitch, against that fourteen per cent for pre-written quotes.
+
+JAMES: Journalists need the data and AI answers need a source, so both come back to you.
+
+HANNAH: That's the argument. And the article says that if you can publish something new every quarter, you'll out-earn every press release. The third is partnerships with an edge, where two brands make something new together. That's a real story. A routine co-marketing swap rarely is.
+
+JAMES: Where does AI belong in all this? Because I can hear a PR team thinking, we'll just use it to write more.
+
+HANNAH: The article's view is that's backwards. The brands losing earned media have let AI write the substance and kept the workflow human. It should be the other way round: AI on research and monitoring, people on the opinions and the data.
+
+JAMES: [dryly] And senior social posts were one of the five places we said in May that AI shouldn't touch at all.
+
+HANNAH: Same line. The thing a journalist or a model reuses is the thing a model can't invent.
+
+JAMES: So, get AI on this. The first job is matching a story to the right journalists, because that eighty-eight per cent is the wall.
+
+HANNAH: Give it the story in a paragraph and a list of journalists with links to their recent articles. It hands back a ranked list by how closely each beat fits, with the reason, and flags the ones to leave off. A person still writes and sends the pitch.
+
+JAMES: And the second, the monitoring.
+
+HANNAH: Give it your brand, your competitors and the questions buyers ask about your category. It checks recent coverage and asks AI answers those questions, then hands back a table of where you were mentioned or cited and where a competitor was instead. That needs a tool that can browse, and set it as a monthly routine.
+
+JAMES: The prompts are in the show notes. Hannah, what don't we know?
+
+HANNAH: The survey's mostly US journalists, so UK newsrooms may not match it exactly. It tells you what journalists say they want, not what they actually cover. And nothing in it measures how often coverage turns into a citation in an AI answer. That link's still an argument, not a number.
+
+JAMES: So the takeaway. PR isn't dead, mass pitching is. Put senior opinions and original data at the centre and let AI handle the legwork around them. The full article is on manual-focus dot co dot uk. If you'd like the next episode to find you, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want to work out what your own brand has worth pitching, book a free working session with us at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Mind the beat.

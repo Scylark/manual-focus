@@ -1,0 +1,63 @@
+JAMES: [calmly] A new ad channel usually lives in its own dashboard for a while, and that's where it stays at budget review time, in a separate innovation line. On the fifth of October OpenAI tried to get ChatGPT Ads out of that box, with ten attribution partners and a test of a new visual ad format. I'm James Vickers, this is Manual Focus, and Hannah's here to go through the measurement, with what we've learned since.
+
+HANNAH: Hi James. The visual format got the headlines, but the measurement is the bit a paid team can use.
+
+JAMES: Start with what OpenAI announced.
+
+HANNAH: Between its announcement and its Ads blog, OpenAI named partners for six measurement jobs. Ten attribution partners, including AppsFlyer and Northbeam. Fospha and INCRMNTAL for full-funnel measurement. Three integrations, including LiveRamp, for sending your conversion data in from existing systems. That's on top of a pixel and a Conversions API, the server-side link, for things like purchases and sign-ups.
+
+JAMES: And incrementality?
+
+HANNAH: OpenAI calls that work "still in its early stages". It's exploring geo-based experiments with partners such as Haus and WorkMagic. Brand lift with Kantar and Cint is early testing, and brand suitability pilots with DoubleVerify and Integral Ad Science are still in development.
+
+JAMES: And the visual format?
+
+HANNAH: Images of a product in use or the experience a service offers. It's tested first while ChatGPT is generating an image for someone on the Free or Go plan, labelled as an ad and kept apart from the image being made. The test was due to start later in October in the US with an initial group of advertisers. When we updated the post in November, OpenAI's ads blog had published nothing more on it.
+
+JAMES: [thoughtfully] So why does a list of vendor logos matter to a head of performance?
+
+HANNAH: Because until now the results sat only in OpenAI's own dashboard. If your team already runs Northbeam or Fospha, ChatGPT can appear in the same report as search and social. Then you can compare it with Google on cost per acquisition and with Meta on new customer share.
+
+JAMES: Which puts it into the quarterly reallocation conversation, with everything else. That's the change. Now, view-through. What's OpenAI saying?
+
+HANNAH: Advertisers pick a click-through window and can add a one-day view-through window, which counts a conversion after someone saw the ad without clicking. OpenAI says the windows change reporting and leave campaign optimisation alone. Its early analysis found fifty-two point seven per cent of eligible one-day view-through conversions came within an hour of the impression.
+
+JAMES: And it reads that as people acting on ads they don't click.
+
+HANNAH: It does. The post reads it more carefully. Someone who saw an ad and bought within the hour may well have bought anyway. View-through numbers flatter any channel whose users are already close to a decision.
+
+JAMES: [dryly] So the hour is a warning as much as a win. What about the case studies?
+
+HANNAH: Three, and OpenAI chose which to publish. DV Rockerbox put WeightWatchers' attributed cost per acquisition fifteen point three per cent below its blended paid-search benchmark. WorkMagic's geo-lift study estimated two point three times more incremental orders for Dose than last-click captured. Triple Whale found ninety-three per cent of Portland Leather's ChatGPT ad visitors were new. No spend, no time period.
+
+JAMES: And only one of those is an incrementality method.
+
+HANNAH: The Dose figure. And since then we've had the first outside measure. When we covered the Kaiser and Schulze working paper in early November, a paid ChatGPT visit earned eighty-nine cents in US traffic, against two dollars forty-five for a paid Google Search visit. It's still under review, and its data ends in August, before these partners arrived.
+
+JAMES: Our view is to keep ChatGPT Ads at test budget until a geo-lift or holdout test on your own account shows incremental sales, whatever the attributed cost per acquisition says. And there's a catch in running that test now.
+
+HANNAH: Creative enhancements. We covered it in late October. From the end of October, OpenAI switched them on by default for self-serve campaigns, so its system can rewrite ads. A fair test needs that setting fixed before it starts.
+
+JAMES: And for UK creative teams?
+
+HANNAH: The image placement reaches people already picturing something, a room or an outfit, which suits product-in-use photography better than a pack shot. But UK brands have to wait for the test to leave the US.
+
+JAMES: So, get AI on this. First job, the windows.
+
+HANNAH: Give it the conversion export from Ads Manager, with click-through and one-day view-through split out, and the dates of the impressions. It hands back a monthly table with view-through as its own line, and how much of the result rests on impressions alone. Set that as a monthly routine.
+
+JAMES: Second, the test design.
+
+HANNAH: Give it your sales by region for the last year and your planned budget. It drafts a holdout plan, which regions get ads and which don't, and a success threshold. Finance and a person on the team sign off the threshold, not the AI.
+
+JAMES: And a third for creative.
+
+HANNAH: Give it your image library with descriptions, and it sorts the shots into product in use, experience and pack shot, with a shortlist ready if the visual test opens to more markets.
+
+JAMES: The prompts are in the show notes. Hannah, what didn't OpenAI say?
+
+HANNAH: No date or price for the visual format outside the US test. It didn't say which markets get each measurement partner, so UK advertisers should check what Ads Manager offers them. Incrementality is early stage, the brand suitability pilots have no results, and the case studies have no spend or time period. It also didn't define who qualifies for Negative Phrases, the setting that keeps ads away from conversations a brand's policies rule out.
+
+JAMES: So the takeaway. ChatGPT can now sit in the same report as your other channels, which is useful, but the number that decides the budget is the lift on your own account. The full article is on manual-focus dot co dot uk. Follow Manual Focus in Apple Podcasts, Spotify or wherever you listen and the next one will find you. And if you want a channel test your finance director will accept, book a free working session with us on the site. Thanks, Hannah.
+
+HANNAH: Thanks, James. Fix the settings before you start the clock.

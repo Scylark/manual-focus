@@ -3,6 +3,11 @@ title: "What Bing's Topics Portfolio means for AI search content plans"
 date: 2026-10-14
 tags: ["ai-briefing", "ai", "marketing-strategy"]
 description: "Bing added Topics Portfolio to Webmaster Tools on 13 October 2026. It lists the AI answer queries where other sites get cited and yours does not."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/bing-topics-portfolio-ai-citation-gaps.mp3"
+  duration: 432
+  bytes: 5182007
+  published: 2026-12-18
 howToName: "How to use Bing's Topics Portfolio to plan content"
 howToSteps:
   - name: "Check you can see it"

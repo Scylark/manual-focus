@@ -1,0 +1,71 @@
+JAMES: Strava says the ASICS Novablast was the running shoe people logged most this year. So we asked whether AI recommends the same kit athletes actually use, and for running shoes it does, but for cycling kit it doesn't. I'm James Vickers, this is Manual Focus, and Hannah's with me to go through the study we published on the second of December.
+
+HANNAH: Hi James. It's Strava's Year in Sport report for brands, checked against AI answers and UK search data.
+
+JAMES: Disclosure first. I used to work at Wahoo and Wattbike, and I was on the founding team at RGT Cycling, which Wahoo acquired. This study isn't affiliated with Strava, and no brand paid for it or saw it before it went out.
+
+HANNAH: And we collected nothing from Strava. Every Strava figure is quoted from its published report, which draws on activity logged from September twenty twenty-five to the end of August this year, plus a survey of twelve thousand and nineteen users in eight countries, the UK included.
+
+JAMES: How did we test it?
+
+HANNAH: Two ways. We asked six AI engines forty questions in four categories, three times each, from the UK. That's seven hundred and twenty answers. Then UK Google searches, through Google's two free tools, via a search data service called DataForSEO.
+
+JAMES: Start with the shoes.
+
+HANNAH: For everyday training, questions like "best daily trainer running shoes UK", seventy-six per cent of answers named the Novablast, more than any other shoe. The adidas Adizero Evo SL came second at fifty-eight. That's the same top two Strava has.
+
+JAMES: [thoughtfully] So the logbook and the AI agree.
+
+HANNAH: On the top spot, clearly. With ten questions the ranges are wide, so after the Novablast the next four overlap. That's the Evo SL, the Brooks Ghost, the HOKA Clifton and the New Balance ten-eighty.
+
+JAMES: Then there's the wording problem, which we ran into a few days earlier.
+
+HANNAH: In our Black Friday study at the end of November we asked about value and deals, and there the Nike Pegasus led at thirty-four per cent. The Novablast came third at twenty-six. A runner asking for the best daily trainer gets a different shortlist from one asking for the best value shoe.
+
+JAMES: Which matters for anyone checking their brand with one generic question and calling it done. Now cycling kit, where it parts ways.
+
+HANNAH: Strava says Le Col runs its biggest brand club, seven hundred and fifty thousand members. AI named Le Col in fifty-four per cent of our cycling kit answers. Rapha was named in eighty-nine, and Endura in seventy-nine.
+
+JAMES: So a big club doesn't get you into the answer.
+
+HANNAH: Not on its own. A club builds loyalty among people who already ride in the kit. AI answers lean on reviews in cycling media, which is a different channel.
+
+JAMES: [dryly] Which is what our indoor cycling study said in November, when one BikeRadar guide turned up in more than half the smart trainer answers.
+
+HANNAH: Same pattern here. For running shoes AI linked to RunRepeat most, with RTINGS second. Wareable for wearables, Cyclingnews for cycling kit. And Strava itself? Nine links in seven hundred and twenty answers.
+
+JAMES: Even though half of Strava's users say something they saw there inspired them to buy gear.
+
+HANNAH: That's Strava's survey, yes. AI doesn't see that. So a brand has two word-of-mouth channels. The feed, where people see what their friends use, and the AI answer, which repeats what review sites say.
+
+JAMES: What about the search side?
+
+HANNAH: The two Google tools disagree a lot. Google Trends shows whether a search is growing. Keyword Planner, Google's tool for advertisers, estimates monthly searches. Across our period Keyword Planner showed most of our terms falling and Trends showed most of them rising. So we read growth from Trends and size from Keyword Planner.
+
+JAMES: And did Strava's claims hold up there?
+
+HANNAH: Adidas growing fastest holds in both, with UK searches for "evo sl" up a hundred and ninety-five per cent on Trends. Strength training holds in both too. Walks are messier. Strava says they rose forty-two per cent, Trends shows walking searches up thirteen, and Keyword Planner shows them down twenty-nine.
+
+JAMES: Our view is that brands need to work both channels people trust, the feed and the AI answer, and measure them separately.
+
+HANNAH: And not assume a big following in one shows up in the other. Measure it.
+
+JAMES: So, get AI on this. First, the questions your buyers actually ask.
+
+HANNAH: Give it your customer reviews, your support emails and your top search terms. It hands back a set of buyer questions in their own words, grouped by intent, so "best value" and "best daily trainer" get tested separately. A person picks the final list.
+
+JAMES: Second, the review sites.
+
+HANNAH: Give it the sources your AI checks cited in your category, with how often each appeared. It ranks the review pages by how often they're cited and, if it can browse, says whether each one mentions your product. That's your earned media list. Our guide to earned channels from April covers how to get onto it.
+
+JAMES: And a third for the search data.
+
+HANNAH: Give it the Google Trends and Keyword Planner exports for your brand and product terms. It builds one table with growth from Trends and size from Keyword Planner, and flags every term where the two disagree, so nobody quotes the wrong one to the board.
+
+JAMES: The prompts are in the show notes. Hannah, what can't this study tell us?
+
+HANNAH: AI answers change day to day, and logged-in users may see different ones. Strava's figures are global, while our answers and searches are UK only. Ten questions per category gives wide ranges. Google's search counts are rounded estimates, and Trends gives a share of all searches, not a count.
+
+JAMES: So the takeaway. AI agreed with Strava's runners on the shoe, but a big club didn't carry into AI answers for cycling kit, so get into the review sites AI reads. The full article is on manual-focus dot co dot uk. Follow us in Apple Podcasts, Spotify or wherever you listen, and the next one arrives on its own. And if you want to run this kind of check on your own category, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Mind which question you ask.

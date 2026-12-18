@@ -1,0 +1,63 @@
+JAMES: When an AI agent gives up halfway through your checkout, nobody complains and no abandoned basket email goes out. The sale just never happened. In early November Microsoft gave its free Clarity analytics a report for exactly that, and I'm James Vickers, this is Manual Focus. Hannah's with me to go through what it shows, now that peak trading has come and gone.
+
+HANNAH: Hi James. We wrote it up on the fifth of November with a Black Friday deadline on it. The deadline's passed, but the checks haven't stopped mattering.
+
+JAMES: So what did Microsoft add?
+
+HANNAH: Three things, announced by Nabil Naghdy on the Clarity blog on the fourth of November. The main one is Agentic Analytics. An Agent Activity dashboard shows how agent traffic moves over time, which agents arrive and what they do, from searches and logins to form submissions, bookings and checkout.
+
+JAMES: And the tests?
+
+HANNAH: Simulation assessments. Clarity sends an agent through a task on your site and reports whether it finished, how long it took, how many interactions it needed and where it struggled. Microsoft's starting with commerce and travel scenarios.
+
+JAMES: And the other two?
+
+HANNAH: Brand Agents, Clarity's on-site shopping assistant, now puts products from eligible Shopify and WooCommerce merchants into Copilot, Bing and MSN. And Ask Clarity answers plain-language questions about site behaviour, in closed beta for retailers.
+
+JAMES: [thoughtfully] What do agents do when they land, then?
+
+HANNAH: Microsoft published a study of five point two three million agentic sessions across about two hundred and thirty thousand sites, from the thirteenth of August to the ninth of September. Checkout appeared in twenty-five per cent of sessions involving an agent, against under fifteen per cent of human sessions on the same sites. Forms were about level, just under twenty per cent each.
+
+JAMES: And people click away more.
+
+HANNAH: Nearly twenty-seven per cent of human sessions had an outbound click, against about fourteen for agents. Agents arrive with a task and head for the basket or the form. Microsoft also says weekly agent sessions nearly doubled in three weeks to almost two million in its own data.
+
+JAMES: There's a catch in that checkout figure, though.
+
+HANNAH: Microsoft's own caveat. A session can include a person taking over from the agent, and Clarity can't yet split the two. So it's sessions involving agents, not purchases an agent completed alone.
+
+JAMES: So who owns this? Agent readiness has usually landed on the SEO team.
+
+HANNAH: As a crawling question, yes. But a failed agent checkout belongs to the ecommerce manager and the developer who owns the form. The pages agents head for are the ones with the pop-ups, address finders, CAPTCHAs and multi-step validation that trip software up.
+
+JAMES: Our view is that anyone selling or taking bookings online should run an agent simulation on checkout and the main enquiry form, and put it in the conversion rate optimisation backlog alongside the human fixes. We said before Black Friday. I'd say before the next big trading moment, whichever that is for you.
+
+HANNAH: And the demand's there. When we covered Adobe's holiday forecast at the end of September, it expected a hundred and thirty per cent rise in AI referrals to US retail sites this season.
+
+JAMES: Now, Brand Agents. Should a merchant publish its catalogue to Copilot?
+
+HANNAH: It's commercial as much as technical. Accepting the terms publishes your catalogue to Microsoft Merchant Center, and conversation data is shared with Microsoft, so a strict privacy policy means reading the terms first. You also have to add Microsoft's disclosure wording to your privacy statement. If you're on another platform, use Agent Activity for measurement now, because the Copilot product route only covers Shopify and WooCommerce.
+
+JAMES: And who gains most?
+
+HANNAH: Smaller brands. Our piece on the Lightspeed study at the start of October found AI assistants picked national chains over smaller rivals up to ninety-four per cent of the time. A direct route into shopping answers matters more when you start behind.
+
+JAMES: So, get AI on this. First job, the agent segment.
+
+HANNAH: Give it your Clarity agent activity export and your analytics conversions for the same period. It hands back a monthly table with agent sessions split out, so a rise in agents doesn't distort the human conversion rate you report upward. Set it as a monthly routine.
+
+JAMES: Second, the simulation results.
+
+HANNAH: Give it the results from each simulation, checkout with a discount code, delivery choice, your main enquiry form, and it writes up the step where the agent stalled as a ticket for the developer. Someone on the team still decides what gets fixed first.
+
+JAMES: And a third for the Brand Agents decision.
+
+HANNAH: Give it the Brand Agents terms and your own privacy policy. It lists where they differ and what wording you'd need to add, as a brief for legal. Legal makes the call.
+
+JAMES: The prompts are in the show notes. Hannah, what doesn't Clarity tell you?
+
+HANNAH: Microsoft hasn't said how it identifies agents, and only Google, OpenAI and Anthropic operators are supported, so others may go uncounted. Simulations cover commerce and travel only. The study describes sites that already get agent traffic, so a typical site may see much less. And Microsoft hasn't defined which merchants qualify for Copilot product discovery, or when Ask Clarity leaves beta.
+
+JAMES: So the takeaway. Agents now have their own report, so treat them as a customer segment with its own path, and test that path the way you'd test it for a person. The full article is on manual-focus dot co dot uk. Follow Manual Focus in Apple Podcasts, Spotify or wherever you listen to get the next one. And for a hand testing your own checkout and forms, book a free working session on the site. Thanks, Hannah.
+
+HANNAH: Thanks, James. Go and watch an agent try to buy something.

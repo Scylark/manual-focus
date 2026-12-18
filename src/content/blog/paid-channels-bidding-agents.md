@@ -4,6 +4,11 @@ date: 2026-04-16
 updated: 2026-11-11
 tags: ["ai", "marketing-strategy", "go-to-market"]
 description: "Bidding agents now make most paid media calls. The human job is to feed them better inputs and decide what they optimise for."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/paid-channels-bidding-agents.mp3"
+  duration: 452
+  bytes: 5423378
+  published: 2026-12-18
 faq:
   - question: "What is Smart Bidding in Google Ads?"
     answer: "Smart Bidding is the set of Google Ads bid strategies that use Google AI to optimise for conversions or conversion value in every auction, which Google calls auction-time bidding. Google groups them in two pairs. Maximise conversions and Target CPA bid for conversions, while Maximise conversion value and Target ROAS bid for value. Google began relabelling some of them in June 2026 without changing how they bid."

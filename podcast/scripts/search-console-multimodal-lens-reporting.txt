@@ -1,0 +1,71 @@
+JAMES: Somebody points their phone at a pair of trainers on a stranger's feet, and Google decides which page answers. Since late September, Search Console has shown brands which of their pages that was. I'm James Vickers, this is Manual Focus, and Hannah's here to go back over a change we first wrote up in September and updated in November.
+
+HANNAH: Hi James. It's a small filter with a fairly big question behind it.
+
+JAMES: What did Google add?
+
+HANNAH: Google announced it on its Search Central blog on the twenty-fourth of September, rolling out globally the same day. In the performance report, the Web search type now splits in two, text-based and multimodal. Multimodal means a search that starts with an image rather than typed words.
+
+JAMES: Which searches count?
+
+HANNAH: Four entry points. Google Lens, Circle to Search on Android, image uploads to Google Search, and the right-click "Search this image" option in Chrome. And the same filter appears in the generative AI features report, the one Google launched in June that counts appearances in AI Overviews and AI Mode.
+
+JAMES: So I can see what people photographed.
+
+HANNAH: No, and that's the main limit. There's no query data, because Google says these searches mostly use images rather than text. You can export the pages, with their countries and devices. John Mueller at Google confirmed you can't see the photo itself.
+
+JAMES: [thoughtfully] Was this traffic hiding inside the Web numbers all along?
+
+HANNAH: Someone asked exactly that. Search Engine Roundtable reported that Mueller checked with the Search Console team and replied that "the data wasn't previously in the counts, the report has new data." So it's new to the report, not moved out of Web.
+
+JAMES: Which matters for anyone who's put a chart in front of a board since September.
+
+HANNAH: It does. If you compare September and October with earlier months, apply the text-based filter first. Otherwise the new multimodal impressions can read as a ranking gain that never happened.
+
+JAMES: Who should actually care? Plenty of teams will look at this and shrug.
+
+HANNAH: Physical products with a recognisable look gain the most. Footwear, outdoor kit, premium brands whose products get photographed out in the world. Business-to-business services and software will see little here. And Google says the metrics only appear if your site gets this traffic at all.
+
+JAMES: Our view at Manual Focus is that the filter matters more for where Google sends camera traffic than for how much of it there is. If a brand finds its product photos sending shoppers to a reseller's page, that's a merchandising problem it can now put a number on.
+
+HANNAH: Before the twenty-fourth of September there was no direct way to see whether that page was your own product page or a retailer's listing. Now you can, page by page.
+
+JAMES: And if Lens is sending people somewhere odd on your own site?
+
+HANNAH: The post says fix the image and page pairing on your own site first. If people land on a blog image or an old product rather than the current product page, sort that out, then ask retail partners how their listings show up.
+
+JAMES: Let's do country and device.
+
+HANNAH: Circle to Search runs on Android, so a mobile-heavy market with high multimodal impressions tells you where camera search is already a habit for your customers.
+
+JAMES: [dryly] And then there's the AI report, which tells you a lot less than you'd like.
+
+HANNAH: It counts impressions without clicks. So you can see that an image search showed your page in an AI answer, but not whether anyone came through. Record it anyway, so you've got a baseline.
+
+JAMES: This fits a pattern we keep coming back to. Back in June we wrote about the citation moving off the page, the Brandlight analysis published by Five W showing the overlap between top Google rankings and AI-cited sources falling from seventy per cent to under twenty.
+
+HANNAH: And the post reads this as another sign that visibility in Google is splitting into streams that need their own reporting. Typed search, camera search, AI answers. Each one wants its own line in the report.
+
+JAMES: So, get AI on this. First job, the rebased comparison.
+
+HANNAH: Give it two Search Console exports, one with the text-based filter and one without, for the months either side of September. It hands back a table showing how much of any change is the new multimodal data, so nobody reports a rankings win that's really a counting change.
+
+JAMES: Second, finding the wrong landing pages.
+
+HANNAH: Export the multimodal pages for the last twenty-eight days, sorted by impressions, with your current product list. It marks each page as a product page or an article, and flags the ones where camera traffic lands on an old product or a blog image. A person decides which pairings to fix.
+
+JAMES: And a third that runs on its own.
+
+HANNAH: A monthly baseline. Each month, give it the multimodal export by country and device, plus the same filter in the generative AI report. It logs the numbers against last month and says where camera search is growing. Set it as a monthly routine.
+
+JAMES: The prompts are in the show notes. Hannah, what can't this data tell us?
+
+HANNAH: What the person photographed. You infer intent from the page that appeared. Google hasn't said how a multimodal search that turns into a typed follow-up question gets counted, or whether it'll add any query-style descriptions later.
+
+JAMES: And Bing's ahead on that front.
+
+HANNAH: When we covered Topics Portfolio in mid-October, Bing was already showing the grounding queries behind its AI citations. Google's AI reports still show you that you appeared, not what was being asked.
+
+JAMES: So the takeaway. If people photograph your products, open the multimodal filter, check camera traffic lands on the page you'd choose, and use the text-based filter whenever you compare against earlier months. The full article is on manual-focus dot co dot uk. Follow the show in Apple Podcasts, Spotify or wherever you listen, and the next one will find you. And if you'd like a second pair of eyes on your own data, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Go and see where your trainers end up.

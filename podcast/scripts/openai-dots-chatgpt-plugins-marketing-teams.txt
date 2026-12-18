@@ -1,0 +1,63 @@
+JAMES: At the end of September, OpenAI's DevDay gave brands two things to think about at once: a way to build their own feature inside ChatGPT, and an always-on agent that might end up working in their own marketing team. It's been a busy autumn since, so this one's worth a second look. I'm James Vickers, this is Manual Focus, and Hannah's with me.
+
+HANNAH: Hi James. DevDay was on the twenty-ninth of September, more than twenty announcements, most of them for developers. Two of them change marketing work: plugin extensions and dots.
+
+JAMES: Plugins first. Brands could already answer inside ChatGPT. What's new?
+
+HANNAH: A plugin can now live in the sidebar, with an interactive panel beside the chat, or open its own file types. OpenAI's developer docs describe four kinds of extension. Canva has a sidebar tab, Figma uses mentions in the desktop app, and Adobe opens its files inside ChatGPT.
+
+JAMES: And people find them how?
+
+HANNAH: OpenAI says improved ranking and recommendations now surface plugins in the directory and inside conversations. Users still choose what to install and approve the access each one gets. And OpenAI's Radisson case study says ChatGPT now shows an installed plugin whenever it's relevant, without the user typing its name.
+
+JAMES: [thoughtfully] We covered Radisson in our GPT-six episode in early October. Their plugin converted visits to bookings at about one and a half times their organic search rate, by OpenAI's own case study.
+
+HANNAH: That's the commercial case. When someone asks ChatGPT to plan a training block or compare insurance quotes, the plugin it recommends does the work, and the brand behind it stays in the thread.
+
+JAMES: So how does ChatGPT choose which plugin?
+
+HANNAH: OpenAI hasn't published the ranking signals. But its guide on plugin metadata says ChatGPT decides when to call a plugin's tools from the names and descriptions the developer writes. It tells teams to treat that metadata like product copy and test it against three kinds of prompt.
+
+JAMES: Which are?
+
+HANNAH: Direct prompts, where the user names your product. Indirect ones, which describe the outcome without naming you. And negative ones, where another tool should answer.
+
+JAMES: [dryly] That's keyword research with a new name.
+
+HANNAH: The post says exactly that, and that marketing should own it alongside engineering.
+
+JAMES: Our view is that if your product can do a job in a conversation, a booking or a quote, you should be scoping a plugin, and the metadata belongs with the people who write your product pages and paid search copy. If you sell through a catalogue rather than a tool, product feeds and ChatGPT Ads on Shopify will do more for you. Now, dots.
+
+HANNAH: Dots are always-on agents. Each one runs on GPT-six Astra with its own cloud computer and browser, reaches more than four thousand apps through plugins, and takes messages in ChatGPT or Slack. Two of OpenAI's own examples are marketing jobs: revising launch materials when a product's scope changes, and turning an interview transcript into show notes and social drafts for approval.
+
+JAMES: And for UK teams?
+
+HANNAH: OpenAI's help centre says dots on Pro plans are rolling out outside the UK and the European Economic Area. Business Premium users in supported regions can use them. And OpenAI said eligible Enterprise workspaces would get dots by default from the eighteenth of November unless an admin opted out, with billing from the same day.
+
+JAMES: [calmly] Which is the bit for a CMO to watch. An agent that drafts social posts overnight can save hours, and it can publish off-brand work at the same speed.
+
+HANNAH: Dots have Custom Rules, which decide which actions each dot may take alone and which need approval. The post's point is that the brand team writes those rules before anyone switches a dot on.
+
+JAMES: And the same goes for the rivals. When we covered Anthropic's Claude Duet in late October, it asked before sending, paying, signing or deleting, but publishing a post wasn't on that list.
+
+HANNAH: So write one set of rules, starting with anything that publishes or spends money, and apply it to whichever agent turns up.
+
+JAMES: So, get AI on this. First, the prompt set.
+
+HANNAH: Give it the five jobs your product does in a conversation, and your search query export. For each job it drafts ten direct, ten indirect and ten negative prompts, in your customers' own wording. That doubles as research on how people phrase the need.
+
+JAMES: Second, the rival check.
+
+HANNAH: Give it the plugin directory entries in your category, copied out, and it returns a table of who's there and how each one describes itself, next to your own draft metadata. A person on the team does the looking up and copies the entries out first.
+
+JAMES: And third, the agent rules.
+
+HANNAH: Give it your brand book and a list of the actions your team takes in each tool. It drafts a rule for each, alone or with sign-off and by whom. The brand lead approves the final list.
+
+JAMES: The prompts are in the show notes. Hannah, what hasn't OpenAI said?
+
+HANNAH: How it ranks or recommends plugins, or whether paid placement will ever sit next to them. How often a plugin surfaces without the user asking. It says users will later be able to add more dots, without saying what that will cost. And specialist dots, which it's tested internally on email marketing and customer support, are limited to enterprise pilots.
+
+JAMES: So the takeaway. If your product does a job in a chat, treat plugin metadata as marketing copy, and write the rules for agents before one starts working for you. The full article is on manual-focus dot co dot uk. Follow Manual Focus in Apple Podcasts, Spotify or wherever you listen so the next one turns up by itself. And if you're weighing up whether a plugin belongs in next year's plan, book a free working session with us on the site. Thanks, Hannah.
+
+HANNAH: Thanks, James. Rules first, agents second.

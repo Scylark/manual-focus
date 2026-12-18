@@ -3,6 +3,11 @@ title: "Does ranking on Google get you named by AI?"
 date: 2026-12-01
 tags: ["ai", "marketing-strategy", "endurance-sports"]
 description: "Across 14,113 AI answers, 32% of citations were on Google's first page for the same question. A first-page mention went with brands being named more often."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/does-ranking-on-google-get-you-named-by-ai.mp3"
+  duration: 437
+  bytes: 5248776
+  published: 2026-12-18
 faq:
   - question: "Does ranking on Google help you get cited by AI?"
     answer: "Only partly. In a Manual Focus study of 808 UK shopping questions about cycling and running kit, 32% of the sites six AI engines cited were on Google's first page for the same question. The site in Google's top spot was cited in 16% of AI answers to that question. Sites in positions 7 to 10 were cited in 9%."

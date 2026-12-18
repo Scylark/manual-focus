@@ -1,0 +1,69 @@
+JAMES: Every pitch for AI in marketing promises a smaller team and more output per person, and hardly any mention what it costs in people and process. We first published this piece in March and brought it up to date in November, and it's about why rollouts stall after a good first month. I'm James Vickers, this is Manual Focus, and Hannah's here to take the research side.
+
+HANNAH: Hi James. And the starting point is that the tools work. The first wins are real.
+
+JAMES: [dryly] Then something stalls. The piece names four costs. Where do you want to start?
+
+HANNAH: With the one that worries me most, the mid-level squeeze. Juniors used to learn by drafting and redrafting. Now the model writes the first draft and a senior person edits it. The senior gets faster and the junior gets stuck.
+
+JAMES: Is that a hunch, or is there evidence behind it?
+
+HANNAH: There's evidence on the hiring side. Stanford's Digital Economy Lab revised its Canaries in the Coal Mine paper on the twelfth of August this year. It found employment of US workers aged twenty-two to twenty-five in AI-exposed jobs stands nineteen per cent below where it would be had it kept pace with less-exposed peers. Experienced workers show no comparable gap.
+
+JAMES: So fewer juniors coming in at all.
+
+HANNAH: That's where the authors put most of it, in reduced hiring of young workers. And they're careful to call the findings early indicators rather than causal estimates.
+
+JAMES: [thoughtfully] From the marketing side, the warning sign is simple. If your juniors only ever edit AI drafts, they're not building judgement. The fix in the piece is to give them strategy and editorial calls, not just production.
+
+HANNAH: Which leads into the second cost, quality drift. The first month feels brilliant because the team is still applying critical taste to what the model produces. Six months in, the baseline has moved. Mediocre output passes as good enough, and the brand starts to sound like everyone else's.
+
+JAMES: And there's a study on that one too.
+
+HANNAH: Anil Doshi and Oliver Hauser, in Science Advances in twenty twenty-four. Writers given story ideas by a large language model wrote stories that were rated more creative and better written. But those stories were also more similar to each other than stories written by people alone.
+
+JAMES: So each piece looks better and the whole lot looks the same. That's a brand problem more than a writing problem.
+
+HANNAH: Right. The warning sign is drafts passing review with fewer edits each month. The fix is to score the output against a fixed rubric, so the bar can't quietly slide.
+
+JAMES: Third one has the best name. Workflow theatre.
+
+HANNAH: Teams adopt the tools but keep the old approval chains and briefing templates. The tools work at machine speed while the workflow still runs in six-week cycles, so the gain never compounds.
+
+JAMES: [dryly] The model bolted onto the old process. When we went through the ninety-day integration plan, that was the point of weeks five and six. You rebuild one workflow end to end, rather than using a chatbot inside the old one.
+
+HANNAH: And the fourth is the bandwidth tax. Staying current with AI tools is a job in itself. They change every month, and most teams underestimate the time it takes to evaluate one and then keep it working.
+
+JAMES: The piece says to budget that as a permanent overhead, not a one-off project. It's also why our post on evaluating tools without falling for the demo argues for a four-week solo pilot with your most sceptical person before anything goes team-wide.
+
+HANNAH: The warning sign there is tool decisions happening in someone's spare time.
+
+JAMES: So what makes adoption stick? The piece says three things. First, one person owns the AI side end to end, with the mandate and the time. That can be someone internal or an outside partner. A senior person fitting it around their day job doesn't count.
+
+HANNAH: Second, the workflow gets rebuilt rather than retrofitted. If the brief still takes three days to approve, AI doesn't help.
+
+JAMES: And third, protect the taste layer. The model does draft one, people handle judgement, and juniors get hands-on time with strategy and editorial calls. Our piece on when not to use AI in marketing goes further and names the jobs the model shouldn't touch at all.
+
+HANNAH: Does all this mean you need fewer senior people?
+
+JAMES: [calmly] Our view is the opposite. AI makes the senior marketing problem bigger, not smaller. With the right senior input, a small team using AI moves like a much larger one. Without it, you get more output, faster, with less of a point.
+
+JAMES: So, get AI on this. Start with quality drift, because nobody notices it happening.
+
+HANNAH: Give it your brand rubric and a month of AI drafts beside the published versions. It scores each one against the rubric and tells you whether the editing is getting lighter month on month. Set it as a monthly routine. Whether the bar has slipped is still an editor's call.
+
+JAMES: Second, workflow theatre. Find out where the time actually goes.
+
+HANNAH: Export your project tracker with the date each piece moved between stages, from brief to sign-off to publish. It hands back how long drafting took against how long approval took, and which step holds work up longest. Redesigning the chain stays with people.
+
+JAMES: And third, the squeeze. Check what your juniors actually spend their week on.
+
+HANNAH: Give it the task log by person and role, and it sorts the work into editing AI drafts, other production, and strategy or editorial calls. If the juniors sit almost entirely in the first group, that's the warning sign. The prompts are in the show notes.
+
+JAMES: Hannah, where does the evidence stop?
+
+HANNAH: The Stanford numbers are US data across occupations, and the authors call them early indicators. The Science Advances study looked at stories, not brand copy, so it points at the risk rather than measuring it. And the piece puts no figure on the bandwidth tax. You'll only know your own if you track the hours.
+
+JAMES: So the takeaway. The tool is rarely why adoption stalls. Name one owner with real time, rebuild the workflow around the model, and keep your juniors on the judgement calls. The full piece is on manual-focus dot co dot uk. Follow Manual Focus in Apple Podcasts, Spotify or wherever you listen, and the next episode will find you. And if you'd like a second view on your own rollout, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Worth a look at who's doing the first drafts this week.

@@ -4,6 +4,11 @@ date: 2026-04-02
 updated: 2026-11-11
 tags: ["ai", "marketing-strategy", "go-to-market"]
 description: "Your website should run like a product in the AI era, with a weekly test loop and pages built to be cited by answer engines."
+podcast:
+  audio: "https://manual-focus-podcast.manual-focus.workers.dev/episodes/owned-channels-website-to-platform.mp3"
+  duration: 438
+  bytes: 5259434
+  published: 2026-12-18
 howToName: "How to run a weekly test loop on your website"
 howToSteps:
   - name: "Pick one page"

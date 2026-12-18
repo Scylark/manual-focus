@@ -1,0 +1,39 @@
+{
+  "version": "1.2.0",
+  "title": "Owned channels in the AI era, from website to platform",
+  "podcastName": "Manual Focus",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Cold open"
+    },
+    {
+      "startTime": 43.3,
+      "title": "What has changed for websites"
+    },
+    {
+      "startTime": 109.3,
+      "title": "Testing without hurting search"
+    },
+    {
+      "startTime": 139.2,
+      "title": "Pages built for AI answers"
+    },
+    {
+      "startTime": 194.1,
+      "title": "Brochure site or platform site"
+    },
+    {
+      "startTime": 240.3,
+      "title": "The weekly test loop"
+    },
+    {
+      "startTime": 303.5,
+      "title": "Get AI on this"
+    },
+    {
+      "startTime": 365.2,
+      "title": "Where it stops, and the takeaway"
+    }
+  ]
+}
