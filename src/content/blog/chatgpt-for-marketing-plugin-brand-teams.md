@@ -12,7 +12,7 @@ faq:
   - question: "What is ChatGPT for Marketing?"
     answer: "ChatGPT for Marketing is a Marketing plugin OpenAI launched on 18 December 2026. It connects ChatGPT to the tools a team already uses, such as Canva, Figma, HubSpot and Supermetrics, and draws on the team's customer research, brand guidelines and past campaigns to help plan, create and measure campaigns. Setup includes building a brand identity in a marketing Space."
   - question: "How much does ChatGPT for Marketing cost?"
-    answer: "OpenAI has not published a price for ChatGPT for Marketing. Its announcement says only that availability varies by plan, region and workspace settings, and points administrators to the Help Center for plugin controls. Partner tools such as Adobe, Canva or HubSpot still need their own accounts, and what a team can do in each depends on those subscriptions."
+    answer: "OpenAI has not published a price for ChatGPT for Marketing. Its announcement says only that availability varies by plan, region and workspace settings, and points administrators to the Help Center for plugin controls. CMSWire reports that teams sign in to Adobe's plugins with an Adobe account, and that what they can do depends on their Adobe products and admin permissions."
   - question: "Does OpenAI train on data from the Marketing plugin?"
     answer: "Not by default on business plans. OpenAI's Help Center says it does not use ChatGPT Business, Enterprise or Edu workspace content, including information accessed through apps, to train its models. Information sent to a connected third-party service such as a design or email tool falls under that provider's own storage, privacy and data-residency terms."
   - question: "Can an admin stop staff installing the Marketing plugin?"
