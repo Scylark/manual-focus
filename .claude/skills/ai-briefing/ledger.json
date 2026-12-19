@@ -2190,5 +2190,53 @@
     "score": 5,
     "decision": "skipped-low-impact",
     "slug": null
+  },
+  {
+    "run_date": "2026-12-19",
+    "story": "OpenAI launches ChatGPT for Marketing (18 December 2026), a Marketing plugin linking ChatGPT to 30+ partner tools and a brand Space built from guidelines and past campaigns",
+    "primary_source": "https://openai.com/index/market-beyond-your-means/",
+    "score": 8,
+    "decision": "published",
+    "slug": "chatgpt-for-marketing-plugin-brand-teams"
+  },
+  {
+    "run_date": "2026-12-19",
+    "story": "Google releases Gemini Helium (18 December 2026), cheaper than Hydrogen, in the Gemini app and in AI Mode for AI Pro and Ultra subscribers",
+    "primary_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-19",
+    "story": "OpenAI launches GPT-Live-1.2 with full-duplex video as the default ChatGPT voice model and in the API (18 December 2026)",
+    "primary_source": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-19",
+    "story": "Google Marketing Platform December drop, Commerce Media Suite in DV360, Ask Advisor, Vertical Video Unification, LinkedIn, Pinterest and Spotify inventory (16 December 2026)",
+    "primary_source": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-19",
+    "story": "Google drops its lawsuit against SerpApi after court setbacks (SER 18 December)",
+    "primary_source": "https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-19",
+    "story": "Anthropic Claude Quick Write beta, voice dictation and AI-assisted writing across desktop apps (17 December 2026)",
+    "primary_source": "https://claude.com/resources/articles/talk-instead-of-type",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
   }
 ]

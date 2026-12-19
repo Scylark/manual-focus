@@ -1,0 +1,67 @@
+JAMES: [thoughtfully] Somebody in your team is about to tell ChatGPT what your brand sounds like, and every brief, email and ad concept it makes afterwards will follow their answer. OpenAI launched ChatGPT for Marketing this week, and that's the decision hiding inside it. I'm James Vickers, this is Manual Focus, and Hannah's here to take the announcement apart.
+
+HANNAH: Hi James. And that decision comes before any brief.
+
+JAMES: So what did they ship?
+
+HANNAH: A Marketing plugin, announced on the eighteenth of December. OpenAI's own post says it connects ChatGPT to the tools a team already uses, and draws on your customer research, brand guidelines and past campaigns to help you plan, create and measure the next campaign.
+
+JAMES: Which tools?
+
+HANNAH: The announcement names more than thirty partner tools across six stages of a campaign. Brand assets in Dropbox or Notion, research in Ahrefs or SurveyMonkey, design in Canva or Figma, and then channels and measurement, with HubSpot, Salesforce Marketing Cloud and Supermetrics.
+
+JAMES: [dryly] So most of a marketing department's software bill, in one chat window.
+
+HANNAH: That's roughly the pitch. And the set-up is the interesting part. You install the plugin, connect the tools, then build what OpenAI calls a brand identity in a marketing Space. You point ChatGPT at your guidelines, templates and past campaigns, review what it finds, and choose what to save. After that, every piece of work pulls from the Space.
+
+JAMES: Is there any evidence it saves time, or is this a launch page?
+
+HANNAH: There are testimonials from seven organisations. The biggest claim is from Taboola's demand generation director, who says building a campaign with Adspirer in ChatGPT went from one or two hours to under ten minutes. But that's a customer quote on OpenAI's page, with no method behind it. CMSWire's write-up confirms the launch and the set-up steps, and there's no price anywhere.
+
+JAMES: [thoughtfully] Let's talk about the Space, then, because that's what worries me. Who decides what goes in it?
+
+HANNAH: Whoever sets it up. And that's the shift. Until now, brand context lived in people's heads, or their own prompts, or a custom GPT somebody built and forgot about. The Space puts it in one place that every user of the plugin draws from.
+
+JAMES: Which makes the person who fills it in the most influential brand editor in the building, whether or not anyone meant them to be.
+
+HANNAH: Exactly. If they upload the old guidelines because they were easiest to find, every brief inherits them. And OpenAI hasn't said how ChatGPT chooses when two files in the Space disagree.
+
+JAMES: Our view is that the Space is a brand asset. It needs one named owner, a review date and a record of what changed, the same as the guidelines document. If it fills up by accident, you get fast, confident work built on whatever was lying around in Dropbox.
+
+HANNAH: At DevDay in September we covered OpenAI opening ChatGPT to brand plugins. This is that platform, packaged for a marketing department.
+
+JAMES: So who in the team feels this first?
+
+HANNAH: Content and social teams get speed, because a brief can go from research to a Canva or Figma concept in one thread. Lifecycle teams can draft for HubSpot or Marketing Cloud with the same context. And for a CMO it's a team shape question.
+
+JAMES: [calmly] Because a junior marketer with a well-built Space can turn out work that used to need a designer, a researcher and an analyst in the room. That changes who you hire, and nobody senior is in that room any more.
+
+JAMES: What about control? Can a head of marketing stop people connecting everything on day one?
+
+HANNAH: It depends on the plan. OpenAI's Help Center says on Enterprise and Edu, new plugins and apps are switched off by default, and admins can control them by role. On ChatGPT Business, apps are on by default. Admins can change availability for up to twenty-five plugins at a time, and installing a plugin and using the apps inside it are separate controls.
+
+JAMES: And the data?
+
+HANNAH: OpenAI says it doesn't train on Business, Enterprise or Edu workspace content by default, including what comes through apps. But anything you send to a connected partner falls under that partner's own terms. So your Space is only as private as the weakest tool you plug in.
+
+JAMES: Right. So what do you hand to AI here, rather than do yourself? Get AI on this. First, have it audit the brand material you're about to put in the Space.
+
+HANNAH: Give it every version of your guidelines, tone of voice notes and a handful of recent campaigns, and it hands back a list of where they contradict each other, which file looks current, and a single draft guide for a person to approve. The approval stays with a human.
+
+JAMES: Second, get AI to turn your brand rules into something a model can follow.
+
+HANNAH: Give it the approved guide and your legal notes on claims and imagery, and it writes a short rules document in plain do and don't lines. We've got a playbook on brand guardrails that it can use as the template.
+
+JAMES: And third, get AI to score the pilot. Run one real January brief through the plugin and through your normal process, and hand both sets of output to an AI.
+
+HANNAH: With your guidelines attached, it marks every off-brand line, every claim it can't trace to a source, and counts the corrections each version needed. Then you've got a comparison rather than a feeling. The prompts are in the show notes.
+
+JAMES: What don't we know yet?
+
+HANNAH: The price, for a start. OpenAI says availability varies by plan, region and workspace settings, and doesn't say whether the plugin is live in the UK, so check your own workspace. We don't know whether the Space keeps a version history. The time savings are testimonials. And OpenAI hasn't said whether ChatGPT Ads will connect to the plugin, which matters after it switched on automatic ad rewrites by default back in October.
+
+JAMES: [calmly] So the takeaway. Before anyone connects your tools, decide who owns the brand Space and what goes in it, check your admin defaults, and test it on one real brief. The full article, with the stage-by-stage tool list, is on manual-focus dot co dot uk.
+
+JAMES: If you'd like the next episode to land without you looking for it, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want a hand setting up brand context and guardrails before your team plugs everything in, book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Pick the editor before you pick the tools.
