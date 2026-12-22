@@ -2238,5 +2238,53 @@
     "score": 4,
     "decision": "skipped-low-impact",
     "slug": null
+  },
+  {
+    "run_date": "2026-12-22",
+    "story": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 (21 December 2026) at unchanged $4/$20 and $2/$10 prices, Sonnet 5.6 the new Free plan default, Sonnet 5.6 found 94% of planted errors in 540 pages of documents",
+    "primary_source": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6",
+    "score": 8,
+    "decision": "published",
+    "slug": "claude-opus-5-6-sonnet-5-6-marketing-teams"
+  },
+  {
+    "run_date": "2026-12-22",
+    "story": "OpenAI unveils GPT-Ada with the Voyager early-access programme for selected organisations (21 December 2026, Yahoo Finance), no general availability",
+    "primary_source": "https://finance.yahoo.com/technology/article/openai-launches-voyager-partner-program-giving-some-organizations-early-access-to-its-top-models-165720987.html",
+    "score": 5,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-22",
+    "story": "Google Cloud blog says far fewer people click through to see the source in AI search, then Google withdraws the post as framed too broadly (SER 20 December)",
+    "primary_source": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-22",
+    "story": "Gemini Helium now in Google AI Mode for AI Pro and Ultra subscribers (SER 21 December), already scored on 19 December",
+    "primary_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "score": 5,
+    "decision": "skipped-duplicate",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-22",
+    "story": "Google to introduce a standalone Commerce Audiences advertising policy on 18 January 2027 (SEL 21 December)",
+    "primary_source": "https://www.seroundtable.com/commerce-audiences-policy-update-42800.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-22",
+    "story": "US Senate passes AI chip export control package, now goes to the House (21 December digests)",
+    "primary_source": "https://www.insightcentric.com/ai-news/2026-12-21",
+    "score": 2,
+    "decision": "skipped-low-impact",
+    "slug": null
   }
 ]
