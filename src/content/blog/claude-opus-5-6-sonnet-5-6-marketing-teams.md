@@ -16,7 +16,7 @@ faq:
   - question: "Is Claude Sonnet 5.6 free to use?"
     answer: "Yes. Anthropic made Claude Sonnet 5.6 the default model on the Free plan at claude.ai from launch on 21 December 2026. Opus 5.6 needs a paid plan. From 21 December 2026 to 3 January 2027 Anthropic is raising usage limits by up to two times on eligible Pro, Max, Ultra, Team and seat-based Enterprise plans."
   - question: "Is Claude Opus 5.6 better than GPT-6.3 Astra?"
-    answer: "On Anthropic's published figures Claude Opus 5.6 scores 65 on the Artificial Analysis Intelligence Index v5.1 against 61 for OpenAI's GPT-6.3 Astra, and Anthropic says Opus 5.6 at High effort matches Astra's best score for about a third of the cost. GPT-6.3 Astra still leads on some science tests, and Google's Gemini 4 Neon leads Opus 5.6 on the AutomationBench business test."
+    answer: "On Anthropic's published figures Claude Opus 5.6 scores 65 on the Artificial Analysis Intelligence Index v5.1 against 61 for OpenAI's GPT-6.3 Astra, and Anthropic says Opus 5.6 at High effort matches Astra's best score for about a third of the cost. Google's Gemini 4 Neon still leads Opus 5.6 on the AutomationBench business test, 71% to 63%, and most of these figures are Anthropic's own."
 sources:
   - title: "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
     url: "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6"
