@@ -1,0 +1,73 @@
+JAMES: [thoughtfully] The most tedious job in any marketing team is checking. The board deck, the agency report, the price on the landing page. Anthropic released two new Claude models on the twenty-first of December, and the cheaper one is now very good at exactly that job. I'm James Vickers, this is Manual Focus, and Hannah's here to separate the results from the launch copy.
+
+HANNAH: Hi James. There's a lot of launch copy.
+
+JAMES: Then start with the facts. What came out?
+
+HANNAH: Claude Opus five point six and Claude Sonnet five point six. We went through Anthropic's own announcement. Opus is the top model, Sonnet is the cheaper, faster one for high-volume work. Prices haven't moved. In the API, Opus is four dollars per million input tokens and twenty dollars per million output tokens, and Sonnet is two and ten.
+
+JAMES: [dryly] When we covered GPT six point three Astra earlier this month, OpenAI's top model was eight dollars in and forty out. So Anthropic's top model is half that per token.
+
+HANNAH: Per token, yes. Per task is a different question, and I'll come back to it. The other change is that Sonnet five point six is now the default model on Claude's Free plan.
+
+JAMES: [dryly] Every launch says better. How much better?
+
+HANNAH: On the Artificial Analysis Intelligence Index, a combined score across lots of tests, Anthropic's table puts Opus five point six on sixty-five, Astra on sixty-one and Google's Gemini four Neon on fifty-nine. But on AutomationBench, a test of multi-step business tasks, Gemini four Neon still leads, seventy-one per cent to sixty-three.
+
+JAMES: [thoughtfully] So let's get to the checking, the bit I'd care about.
+
+HANNAH: Anthropic published results from outside testers. One gave Sonnet five point six five hundred and forty pages of company documents with errors planted in them. It found ninety-four per cent. The previous Sonnet found sixty-five.
+
+JAMES: That's a big jump.
+
+HANNAH: And a tester gave it red-pen markups on slide decks, one thousand and forty-eight edits in all, and Sonnet five point six got every one right. The old Sonnet missed forty-four. And Klarna says Opus five point six beat the previous Opus on all nine investigations it replayed, with about a third of the false or unsupported claims.
+
+JAMES: Our view is that Sonnet five point six should become the default checker in a marketing team. Checking is where most teams still do everything by hand, because earlier models missed too much. Opus should earn its higher price on long research across lots of sources, and on visual work.
+
+HANNAH: Which is the other half of the story. Anthropic is clear that Opus five point six isn't an image or video model. It makes visuals by writing software. One example was a twenty-second commercial of syrup pouring over pancakes, rendered by a fluid simulator it built for the job.
+
+JAMES: [dryly] So the agency shoot is safe.
+
+HANNAH: For final assets. For a brand team it means landing page variants and animatics in an afternoon. Anthropic showed it building a bakery website with five design directions and a switch to flip between them.
+
+JAMES: Let's talk about the free plan, because I think it matters more than it looks. If my brand tracks how Claude describes us, what's changed?
+
+HANNAH: The model behind every free answer on claude dot ai changed on the twenty-first. So a Claude baseline you recorded before then measures a model most free users don't see any more.
+
+JAMES: [calmly] And we know how unstable those answers are anyway. When we launched Light Meter in October, we found an engine asked the same question three times named the same brands only twenty per cent of the time. A model change on top of that and your old numbers don't mean much.
+
+HANNAH: One more thing for whoever runs your automations. Thinking, the step where the model reasons before it answers, is now always on for both models, and Anthropic says requests that switch it off will return an error.
+
+JAMES: So someone swaps the model name in a live workflow and it breaks over Christmas.
+
+HANNAH: Test before you swap.
+
+JAMES: Right. Get AI on this. First, get AI to run the checking trial for you, on work where you already know the answers.
+
+HANNAH: Give it a recent deck or monthly report where you've already found the mistakes, plus your list of those mistakes kept to one side. It reviews the document, and then a second pass compares what it flagged against your list, so you get what it caught, what it missed and anything it invented.
+
+JAMES: Second, get AI to re-baseline your brand.
+
+HANNAH: Give it the questions your buyers ask and the answers you logged before the twenty-first. It runs each one several times, records which brands come back and puts the dated results next to the old ones, so you can separate the model change from your own work. Set it as a fortnightly routine.
+
+JAMES: And third, get AI to draft one January landing page in a few directions.
+
+HANNAH: Give it the brief, the brand guidelines and the current page. It comes back with three or four working versions you can click through. A person still approves the one that ships. The prompts are in the show notes.
+
+JAMES: What don't we know yet?
+
+HANNAH: Most of these numbers are Anthropic's own, or from testers it chose, and the five hundred and forty page test has no published method. The Decoder reports that both new models scored lower than their predecessors on an Artificial Analysis test called AA-Briefcase, and that Sonnet slipped on a document test.
+
+JAMES: Which is close to marketing work.
+
+HANNAH: It is. And Anthropic says Sonnet costs about ten per cent more in its coding tool, because it pulls in more tools. So cost per task on your work is unknown until you measure it.
+
+JAMES: [thoughtfully] And OpenAI showed a model of its own the same day.
+
+HANNAH: Alongside an early-access programme for selected organisations, according to Yahoo Finance. So the table may look different in January.
+
+JAMES: So the takeaway. Make the cheaper model your checker, test it on work where you know the errors, and re-baseline how Claude talks about your brand. There's a decision table on which model does which job in the full article at manual-focus dot co dot uk.
+
+JAMES: If you want the next episode to find you rather than the other way round, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you'd like help deciding which model does which job in your own team, book a free working session with us at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Go and find your deck with the known mistakes.

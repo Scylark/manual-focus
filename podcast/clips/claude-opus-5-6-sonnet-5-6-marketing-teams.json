@@ -1,0 +1,35 @@
+{
+  "slug": "claude-opus-5-6-sonnet-5-6-marketing-teams",
+  "title": "What Claude Opus 5.6 and Sonnet 5.6 mean for marketing teams",
+  "url": "https://manual-focus.co.uk/blog/claude-opus-5-6-sonnet-5-6-marketing-teams/",
+  "clips": [
+    {
+      "from": "10.1",
+      "to": "13.2",
+      "why": "It opens on a plain statement, names the model and the test inside the passage, and ends on a clear recommendation about which model should do a marketing team's checking.",
+      "hook": "Claude Sonnet 5.6 found 94% of the errors planted in 540 pages of company documents.",
+      "youtube": {
+        "title": "Claude Sonnet 5.6 as your marketing team's default checker",
+        "description": "Anthropic published outside testers' results for its new Claude models. Sonnet 5.6 found 94% of the errors planted in 540 pages of company documents, up from 65% for the previous Sonnet. James and Hannah talk through the results and why Sonnet should become the default checker in a marketing team.\n\nFull episode and article: https://manual-focus.co.uk/blog/claude-opus-5-6-sonnet-5-6-marketing-teams/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Claude Sonnet 5.6 found 94% of the errors planted in 540 pages of company documents. The previous Sonnet found 65%. Anthropic published the figures and the test has no published method, so I'd want to see it work on your own documents first.\n\nMost marketing teams still check everything by hand, which is why this matters.\n\nTo try it, upload a recent deck or monthly report and ask for every error in a table. Then paste in your own list of mistakes. You get back what it caught, what it missed and what only it flagged.\n\nThe podcast voices are AI-generated.\n\nThe full episode and article are at https://manual-focus.co.uk/blog/claude-opus-5-6-sonnet-5-6-marketing-teams/",
+      "x": "In results Anthropic published, Claude Sonnet 5.6 found 94% of the errors planted in 540 pages of documents. I'd make it a marketing team's default checker, after a trial on your own work. The podcast voices are AI-generated.",
+      "words": 130,
+      "text": "Anthropic published results from outside testers. One gave Sonnet five point six five hundred and forty pages of company documents with errors planted in them. It found ninety-four per cent. The previous Sonnet found sixty-five. That's a big jump. And a tester gave it red-pen markups on slide decks, one thousand and forty-eight edits in all, and Sonnet five point six got every one right. The old Sonnet missed forty-four. And Klarna says Opus five point six beat the previous Opus on all nine investigations it replayed, with about a third of the false or unsupported claims. Our view is that Sonnet five point six should become the default checker in a marketing team. Checking is where most teams still do everything by hand, because earlier models missed too much."
+    },
+    {
+      "from": "23.2",
+      "to": "24.2",
+      "why": "It is a self-contained job in which James names the task and Hannah says exactly what to give the AI and what comes back.",
+      "hook": "Hand AI a deck you've already proofed and get back what it caught, missed and invented.",
+      "youtube": {
+        "title": "How to test AI proofreading on your own marketing decks",
+        "description": "A simple way to find out whether AI can check your marketing decks and reports. Give it a document where you already know the mistakes, then compare its list with yours.\n\nFull episode and article: https://manual-focus.co.uk/blog/claude-opus-5-6-sonnet-5-6-marketing-teams/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Hand AI a deck you've already proofed and get back what it caught, missed and invented.\n\nThis clip explains how to run that trial. If you lead a marketing team, it gives you evidence from your own work before you trust a model with the board deck.\n\nPick a recent deck or monthly report where your team has already found the mistakes. Keep your list to one side and ask the AI to review the document. Then give it your list and ask it to compare the two.\n\nYou end up with the share of known mistakes it caught, plus anything it flagged that you need to look at again. The prompt is in the show notes.\n\nThe podcast voices are AI-generated.\n\nThe full episode and article are at https://manual-focus.co.uk/blog/claude-opus-5-6-sonnet-5-6-marketing-teams/",
+      "x": "Before you let AI proof your board deck, try it on an old one where you already know the mistakes. You'll see what it caught, what it missed and what it made up. The podcast voices are AI-generated.",
+      "words": 75,
+      "text": "Get AI on this. First, get AI to run the checking trial for you, on work where you already know the answers. Give it a recent deck or monthly report where you've already found the mistakes, plus your list of those mistakes kept to one side. It reviews the document, and then a second pass compares what it flagged against your list, so you get what it caught, what it missed and anything it invented."
+    }
+  ]
+}
