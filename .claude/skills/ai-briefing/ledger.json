@@ -2238,5 +2238,53 @@
     "score": 4,
     "decision": "skipped-low-impact",
     "slug": null
+  },
+  {
+    "run_date": "2026-12-24",
+    "story": "Similarweb ChatGPT ad stats (published 20 December 2026, surfaced by SEL 23 December), 181,040 advertiser brands, 50% of eligible UK users saw an ad in November, US CTR down to 0.51% from 1.32% in July",
+    "primary_source": "https://www.similarweb.com/blog/marketing/advertising/chatgpt-ad-stats/",
+    "score": 7,
+    "decision": "published",
+    "slug": "similarweb-chatgpt-ads-data-uk-paid-teams"
+  },
+  {
+    "run_date": "2026-12-24",
+    "story": "Publishers sell AI visibility (People Inc. Imprint, The Atlantic with ProRata) and SER predicts Google site reputation abuse action (23 December), no Google announcement",
+    "primary_source": "https://www.seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html",
+    "score": 6,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-24",
+    "story": "Undocumented Google Search Console MCP server found at searchconsole.googleapis.com/mcp (SER 22 December), not announced by Google",
+    "primary_source": "https://www.seroundtable.com/google-search-console-mcp-42834.html",
+    "score": 5,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-24",
+    "story": "Google Ads adds a branded searches metric for YouTube and Demand Gen (SEL 23 December), beta, reporting only",
+    "primary_source": "https://support.google.com/google-ads/answer/16212033",
+    "score": 5,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-24",
+    "story": "Meta launches Muse Network so users' Muse agents can coordinate plans with friends' agents (22 December)",
+    "primary_source": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-24",
+    "story": "Google Ads is not blocking AI agents yet, only emailing notices on prohibited tools (SER 23 December)",
+    "primary_source": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
   }
 ]
