@@ -1,0 +1,69 @@
+JAMES: [calmly] If your twenty twenty-seven plan has a line for ChatGPT ads, the click rate behind it probably came from the summer. New data from Similarweb says that number has more than halved since July, and the UK is now one of the places those ads are seen most. I'm James Vickers, this is Manual Focus, and Hannah has been through the numbers.
+
+HANNAH: Hi James. There are a lot of them, and most point the same way.
+
+JAMES: Start with where they come from.
+
+HANNAH: Similarweb published its ChatGPT ad stats report on the twentieth of December. It comes from their Ad Intelligence panel, which is real users whose browsing Similarweb tracks anonymously. It covers the Free and Go tiers, the two that carry ads, from the thirtieth of March to the fifth of December. And it measures impressions, so it tells you who's advertising and how often people see ads. It doesn't tell you what anyone paid.
+
+JAMES: How many advertisers?
+
+HANNAH: Six hundred and two brand names in the first two days of tracking. A hundred and eighty-one thousand and forty by the end of November. About ninety thousand were active in November alone, and forty-five thousand of those were new that month.
+
+JAMES: [dryly] So it's busy.
+
+HANNAH: Busy, and less American. In April the US took ninety-five per cent of ChatGPT ad impressions. By November it was nineteen per cent. India had fifteen, Brazil and the UK five each, France four. And the number of US advertisers active each week has sat between about twelve and thirteen thousand for eleven weeks.
+
+JAMES: What about the UK on its own?
+
+HANNAH: Similarweb looks at penetration, which is the share of eligible users who saw at least one ad. In November that was fifty per cent in the UK, fifty-one in Italy, fifty in France. The US was forty-two.
+
+JAMES: [thoughtfully] So a free-tier user in the UK is now more likely to see a sponsored answer than one in the US. That changes the conversation. A lot of UK teams have treated this as an American test they'd copy later.
+
+HANNAH: Fair. And remember this is the free and Go tiers only. Paid plans don't show ads at all.
+
+JAMES: Now the click rate, which is the bit I'd worry about.
+
+HANNAH: Click-through rate peaked in the week of the twenty-seventh of July, at one point three three per cent worldwide and one point three two in the US. By the week of the twenty-third of November it was point eight worldwide and point five one in the US. That's about sixty per cent below the US peak.
+
+JAMES: Why?
+
+HANNAH: Similarweb doesn't say. And they call their click figure directional, because clicks and impressions come from separate pipelines. What the data does show is the fall happened while reach was climbing and tens of thousands of new advertisers were arriving each month.
+
+JAMES: So the planning point is simple. If your business case used July, it assumed more than twice the clicks per answer that US advertisers were getting in November.
+
+HANNAH: And it lines up with something we covered in early November. The first academic study of ChatGPT ad returns found a paid ChatGPT visit earned eighty-nine cents against two dollars forty-five for a paid Google Search visit, in US traffic.
+
+JAMES: Fewer clicks, and each click worth less. Then there's the churn.
+
+HANNAH: About half of each month's advertisers in September and October had gone the following month. And half of November's were new.
+
+JAMES: [thoughtfully] That looks like a lot of brands trying it, struggling to prove it and moving on. Though I'll be careful, Similarweb doesn't give a reason.
+
+HANNAH: No. And the money's real. OpenAI said back in August that ads had passed a one billion dollar annualised run rate in under two hundred days.
+
+JAMES: And the agencies will be quoting the WPP Media forecast we covered on the eighth of December, nine point eight billion dollars of generative search ads this year. So expect pressure in January to move budget. Our view is to keep ChatGPT ads in the plan as a capped test, priced on autumn click rates, and spend the first quarter proving lift before you take money from Google or Meta.
+
+HANNAH: With a holdout, so you see incremental sales, not attributed ones.
+
+JAMES: Right. So, Get AI on this. First, rebuild the forecast. Get AI on this with your own numbers rather than doing it in a spreadsheet at midnight.
+
+HANNAH: Give it your weekly export from the new channel and your twenty twenty-seven plan line. It hands back the forecast at your own latest click rate, at point eight, and at point five one, with the gap to target for each.
+
+JAMES: Second, the parity bid. The cost per click at which a click in the new channel earns as much as a Google Search click.
+
+HANNAH: Give it revenue per click from Google Search and from the new channel, for the same period. It works out the parity price and tells you which campaigns are bidding above it.
+
+JAMES: And third, the prompts your buyers type. A person still has to run them on a free account, because the ads only show there.
+
+HANNAH: So get AI to build the list. Give it your categories and your top search queries, and it gives you twenty prompts to check each week and a log with columns for which brands show as ads and which as answers. Set the review as a weekly routine. The prompts are in the show notes.
+
+JAMES: What don't we know?
+
+HANNAH: These are panel estimates, and OpenAI hasn't confirmed or disputed them. There's no spend, so no cost per click or return on ad spend. Advertisers are counted by brand name, so one parent company with five brands counts five times. The category breakdowns are only in images, so we left them out. And nothing here says whether lower click rates come from weaker ads, more ads per answer, or people learning to skip them.
+
+JAMES: [calmly] So the takeaway. Replace summer benchmarks with autumn ones, set a parity bid, and prove lift before you scale. The full article, with the tables, is on manual-focus dot co dot uk.
+
+JAMES: If you'd like the next episode to turn up on its own, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want help putting a ChatGPT test into your twenty twenty-seven plan, you can book a free working session at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. Happy Christmas, and check the click rate before the budget.
