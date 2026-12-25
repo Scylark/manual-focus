@@ -1,0 +1,69 @@
+JAMES: [thoughtfully] If you check how your brand shows up in ChatGPT by typing questions into your own work account, the answer you get back has probably been shaped by months of your own chats about your brand. OpenAI has now written down how that happens, along with what it says decides which pages ChatGPT search puts first. I'm James Vickers, this is Manual Focus, and Hannah's here to go through OpenAI's page with me.
+
+HANNAH: Hi James. It's a short page that covers a lot.
+
+JAMES: Where did it turn up?
+
+HANNAH: In OpenAI's Help Center, under the title ChatGPT search recommendation, ranking, and personalization. Search Engine Roundtable reported it on the twenty-fourth of December and said it went up the night before. The page has no publication date of its own, so that's our only timing.
+
+JAMES: And what does it say about ranking?
+
+HANNAH: It starts a step earlier, with the query. ChatGPT search reads your prompt and the rest of the conversation, and it may turn one request into several searches. Your location, and Memory if it's on, can shape those searches. Then it names three ranking factors. Relevance, meaning how closely a page matches the subject. Recency, meaning how up to date it is. And intent, meaning how well the page does what the person is trying to do.
+
+JAMES: Any weights? Anything to say which matters most?
+
+HANNAH: None. The intent example is useful though. Ask how to renew your passport and a step-by-step guide may come first. Ask where to apply online and the form itself may come first.
+
+JAMES: [dryly] So the page that does the job beats the page that talks about it.
+
+HANNAH: That's how OpenAI describes it, yes. There's one more line that matters for SEO teams. OpenAI says ChatGPT search may work with other search providers, and their ranking systems can influence the order of links in the Sources panel. It doesn't name them.
+
+JAMES: Let's do Memory, because that's the part I think most teams will have got wrong.
+
+HANNAH: OpenAI's own example is someone asking what to cook tonight. With Memory on, and a remembered preference for vegetarian food, ChatGPT search might look up vegetarian dinner recipes. With Memory off, it might search dinner recipes. So the search itself changes before any ranking happens.
+
+JAMES: And Memory isn't only old chats.
+
+HANNAH: No. Depending on plan, region and settings, it can draw on past chats, saved memories, custom instructions, files stored in Library or a Space, and connected apps. And with Memory off, earlier messages in the same chat, custom instructions, connected apps and location can all still affect results. OpenAI also says Memory is off by default for users in the EEA. The page doesn't say anything separate about the UK.
+
+JAMES: [calmly] So picture the head of brand who opens ChatGPT on a Monday, types the ten questions their customers ask, and screenshots where the brand comes up. That account has been talking about the brand and its competitors for months.
+
+HANNAH: So that result is personalised, and you can't tell by how much.
+
+JAMES: We flagged this when we launched Light Meter back in October. The method note said logged-in users with chat history may see different answers. Now OpenAI has described the mechanism.
+
+HANNAH: And it stacks on top of a variation we'd already measured. In the indoor cycling study, also in October, an engine named exactly the same set of brands across three runs of the same question only twenty per cent of the time. Add a personal history to that and one screenshot tells you very little.
+
+JAMES: So what's the clean way to test?
+
+HANNAH: OpenAI gives one. Start a Temporary Chat, and if you see a personalisation option, pick Unpersonalized before you send the first message. That switches off Memory, custom instructions and plugins for that conversation. Location still counts, because OpenAI says it may estimate your general area from your IP address.
+
+JAMES: Our view is that a ChatGPT visibility number only counts if you can say which personalisation was off when it was taken. The Unpersonalized chat should be the default for anyone running prompts by hand.
+
+JAMES: What about recency? That rings a bell from a week ago.
+
+HANNAH: It should. Last week we covered Google's January core update, aimed at freshness for longer, complex questions. Now OpenAI lists recency as one of three ranking factors for ChatGPT search. So stale prices and old specs cost a page in two places.
+
+JAMES: Right. So what do you hand over to AI here?
+
+JAMES: Get AI on this. First job, the unpersonalised baseline.
+
+HANNAH: Give your AI your list of category questions and ask it to build a tracking sheet with the date, the setting used, the location and the brands named in each answer. A person runs the prompts, and the AI turns the pasted answers into a table and flags what changed. Set it as a monthly routine.
+
+JAMES: Second, the freshness audit.
+
+HANNAH: Give it the thirty pages that answer your most valuable questions. It checks each one for a visible date, a current price and current specs, and ranks them by how out of date they look.
+
+JAMES: And third, intent.
+
+HANNAH: Give it the same questions and your site map. It tags each question as learn, compare or act, and tells you where you've got an article but no page that does the job, like a size guide, a comparison table or a booking form. The prompts are in the show notes.
+
+JAMES: What don't we know yet?
+
+HANNAH: Quite a lot. There are no weights, so nobody outside OpenAI can say whether recency beats relevance for a given question. The other search providers aren't named, and we don't know how often they're used. OpenAI says Memory shapes the final answer as well as the search, but not whether that changes which brands get named or only how it's worded. And shopping, plugins and ads are covered on separate pages with their own rules.
+
+JAMES: [calmly] So the takeaway. Stop measuring ChatGPT visibility from the account you work in, run your questions in an unpersonalised chat and write down how you ran them, and keep your key pages current and built for the job people come to do. The full article, with the ranking factors table, is on manual-focus dot co dot uk.
+
+JAMES: If you'd like the next one to turn up without you hunting for it, follow Manual Focus in Apple Podcasts, Spotify or wherever you listen. And if you want help setting up an AI visibility baseline you can trust, book a free working session with us at manual-focus dot co dot uk. Thanks, Hannah.
+
+HANNAH: Thanks, James. And happy Christmas to anyone listening today.

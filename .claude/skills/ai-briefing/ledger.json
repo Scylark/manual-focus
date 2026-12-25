@@ -2238,5 +2238,45 @@
     "score": 4,
     "decision": "skipped-low-impact",
     "slug": null
+  },
+  {
+    "run_date": "2026-12-25",
+    "story": "OpenAI publishes a Help Center page on ChatGPT search ranking (relevance, recency, intent), Memory personalisation and an Unpersonalized Temporary Chat option (SER 24 December 2026)",
+    "primary_source": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization",
+    "score": 7,
+    "decision": "published",
+    "slug": "chatgpt-search-ranking-memory-ai-visibility"
+  },
+  {
+    "run_date": "2026-12-25",
+    "story": "Google Ads seen testing detailed AI-written ad descriptions above ads in AI Overviews (SER 24 December), no Google statement",
+    "primary_source": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html",
+    "score": 5,
+    "decision": "skipped-unverifiable",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-25",
+    "story": "Google says the undocumented Search Console MCP server will be taken down (SER 24 December)",
+    "primary_source": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-25",
+    "story": "Google Merchant Center image size update and automatic image update guide (SER 24 December)",
+    "primary_source": "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html",
+    "score": 4,
+    "decision": "skipped-low-impact",
+    "slug": null
+  },
+  {
+    "run_date": "2026-12-25",
+    "story": "Sam Altman proposes a new US federal AI safety agency (TechCrunch 23 December)",
+    "primary_source": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "score": 3,
+    "decision": "skipped-low-impact",
+    "slug": null
   }
 ]

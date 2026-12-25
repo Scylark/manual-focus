@@ -1,0 +1,35 @@
+{
+  "slug": "chatgpt-search-ranking-memory-ai-visibility",
+  "title": "What OpenAI's ChatGPT search ranking page means for AI visibility",
+  "url": "https://manual-focus.co.uk/blog/chatgpt-search-ranking-memory-ai-visibility/",
+  "clips": [
+    {
+      "from": "15.1",
+      "to": "18.3",
+      "why": "It opens on a scene any marketing lead will recognise, explains why the result can't be trusted, and ends on a clear verdict about relying on one screenshot.",
+      "hook": "Give AI your pasted ChatGPT answers and it gives you back a table of which brands were named.",
+      "youtube": {
+        "title": "Why your own ChatGPT account misleads you about your brand",
+        "description": "Checking your brand in ChatGPT from your work account can give you a personalised answer, and you can't tell by how much. James and Hannah explain why one screenshot tells you very little about your AI visibility.\n\nFull episode and article: https://manual-focus.co.uk/blog/chatgpt-search-ranking-memory-ai-visibility/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Give AI your pasted ChatGPT answers and it gives you back a table of which brands were named.\n\nThe answers need to be clean first. If you check your brand from your work account, months of your own chats may have shaped what you see. This clip covers why one screenshot from that account tells you very little.\n\nI'd run your buyer questions by hand in a Temporary Chat with personalisation switched off. Then paste the questions and answers into your AI assistant, along with the date and location. Ask for a table showing the brands named, in order, and the sites cited. Add last month's table and it will list what changed.\n\nThe podcast voices are AI-generated, and mine is a clone of my own.\n\nThe full episode and article are at https://manual-focus.co.uk/blog/chatgpt-search-ranking-memory-ai-visibility/",
+      "x": "If you check your brand in ChatGPT from your work account, months of your own chats may have shaped the answer. One screenshot tells you very little. The podcast voices are AI-generated.",
+      "words": 136,
+      "text": "So picture the head of brand who opens ChatGPT on a Monday, types the ten questions their customers ask, and screenshots where the brand comes up. That account has been talking about the brand and its competitors for months. So that result is personalised, and you can't tell by how much. We flagged this when we launched Light Meter back in October. The method note said logged-in users with chat history may see different answers. Now OpenAI has described the mechanism. And it stacks on top of a variation we'd already measured. In the indoor cycling study, also in October, an engine named exactly the same set of brands across three runs of the same question only twenty per cent of the time. Add a personal history to that and one screenshot tells you very little."
+    },
+    {
+      "from": "25.1",
+      "to": "28.2",
+      "why": "It opens by naming a job for AI, then gives two practical tasks with what to hand over and what comes back.",
+      "hook": "Paste this month's ChatGPT answers into AI and get back a table showing what changed since last month.",
+      "youtube": {
+        "title": "Two AI jobs to help you track and improve ChatGPT visibility",
+        "description": "Two jobs a marketing team can hand to AI. The first turns pasted ChatGPT answers into a monthly tracking table, and the second checks your most valuable pages for missing dates, old prices and old specs.\n\nFull episode and article: https://manual-focus.co.uk/blog/chatgpt-search-ranking-memory-ai-visibility/\nListen on Apple Podcasts or Spotify. Search for Manual Focus.\nThe voices are AI-generated. James's is a clone of his own voice.\n\n#Shorts #Marketing #AI"
+      },
+      "linkedin": "Paste this month's ChatGPT answers into AI and get back a table showing what changed since last month.\n\nThat is the first of two jobs in this clip. A person still runs the prompts, in an unpersonalised chat. The AI builds the table with the date, setting, location and brands named, then flags the changes.\n\nThe second job is a freshness audit. Give your AI the thirty pages that answer your most valuable buyer questions. It checks each one for a visible date, a current price and current specs, then ranks them by how out of date they look.\n\nOpenAI now lists recency as one of three ranking factors for ChatGPT search, so I think the audit deserves an owner on your team.\n\nThe podcast voices are AI-generated.\n\nThe full episode, article and prompts are at https://manual-focus.co.uk/blog/chatgpt-search-ranking-memory-ai-visibility/",
+      "x": "Two jobs to hand to AI this month. Turn your pasted ChatGPT answers into a tracking table, then check your thirty most valuable pages for old prices, old specs and missing dates. The podcast voices are AI-generated.",
+      "words": 104,
+      "text": "Get AI on this. First job, the unpersonalised baseline. Give your AI your list of category questions and ask it to build a tracking sheet with the date, the setting used, the location and the brands named in each answer. A person runs the prompts, and the AI turns the pasted answers into a table and flags what changed. Set it as a monthly routine. Second, the freshness audit. Give it the thirty pages that answer your most valuable questions. It checks each one for a visible date, a current price and current specs, and ranks them by how out of date they look."
+    }
+  ]
+}
